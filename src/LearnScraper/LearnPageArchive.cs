@@ -46,6 +46,10 @@ public static class LearnPageArchive
     // Page names come from Learn and become file names, so only these characters and a sane length are admitted.
     public static bool IsPageName(string page) => page.Length is > 0 and <= 200 && page.All(c => char.IsAsciiLetterOrDigit(c) || c == '-');
 
+    // The same cap GraphLens puts on a stored page: the largest real page was 119 KB on 2026-11-26, so anything far larger
+    // is not a Learn page.
+    public const long MaxPageBytes = 1_000_000;
+
     // Mirrors one complete scrape, so a page it lacks is deleted: only ever pass a complete scrape. The night is written
     // whole into <dir>.next and swapped in per version folder. A failure while writing leaves the archive as it was, and a
     // failure during the swap moves the previous folders back, so a data commit never mixes two nights. Other files (the

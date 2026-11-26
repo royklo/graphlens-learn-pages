@@ -173,7 +173,12 @@ public class LearnScraper(HttpClient httpClient, ILogger<LearnScraper> logger, s
             var media = response.Content.Headers.ContentType?.MediaType;
             if (media != "text/markdown") return $"media {media ?? "none"}";
             var markdown = await response.Content.ReadAsStringAsync(ct);
-            pages.Add(new(item.Version, item.Page, LearnPageArchive.Normalise(markdown)));
+            var stored = LearnPageArchive.Normalise(markdown);
+            // GraphLens refuses a stored page over MaxPageBytes, so committing one would fail the consumer every night.
+            // Failing the page here keeps the reason visible in this run's summary instead. The cap applies to the bytes
+            // written, which is what GraphLens measures.
+            if (System.Text.Encoding.UTF8.GetByteCount(stored) > LearnPageArchive.MaxPageBytes) return $"over {LearnPageArchive.MaxPageBytes} bytes";
+            pages.Add(new(item.Version, item.Page, stored));
             return null;
         }
         catch (Exception ex) when (!ct.IsCancellationRequested) { return ex is TaskCanceledException ? "timeout" : ex.GetType().Name; }

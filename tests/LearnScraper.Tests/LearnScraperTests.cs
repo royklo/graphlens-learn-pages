@@ -393,6 +393,19 @@ public class LearnScraperTests
     }
 
     [Fact]
+    public async Task APageOverTheSizeCapFailsTheScrapeWithTheReason()
+    {
+        // GraphLens refuses a stored page over MaxPageBytes, so the scrape fails here with the reason rather than commit it.
+        // The cap counts UTF-8 bytes: 500,001 two-byte characters are over it, 1,000,000 one-byte characters are not.
+        var over = ApiPage + new string('é', 500_001);
+        var handler = new LearnHandler(3, (page, _) => Markdown(page == "p1" ? over : null));
+        var result = await Scrape(handler);
+        result.Complete.Should().BeFalse();
+        result.Summary.Should().Be("1 of 3 Learn pages failed (over 1000000 bytes×1).");
+        (await Scrape(new LearnHandler(1, (_, _) => Markdown(new string('a', (int)LearnPageArchive.MaxPageBytes))))).Complete.Should().BeTrue();
+    }
+
+    [Fact]
     public async Task AnArchiveThatCannotBeWrittenFailsTheScrapeAndKeepsTheStamp()
     {
         // The archive is this repository's only output, so a write failure must fail the run rather than be logged away.
