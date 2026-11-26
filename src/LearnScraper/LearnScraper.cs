@@ -126,6 +126,11 @@ public class LearnScraper(HttpClient httpClient, ILogger<LearnScraper> logger, s
             // The archive mirrors the scrape, so any missing page would be deleted from it: a partial scrape writes nothing.
             if (items.Count == 0 || !failed.IsEmpty)
                 return new(false, $"{Tally(failed.Count, items.Count, failed.Values)}.");
+            // A 404 counts as an absent page, so Learn answering 404 for everything would read as a complete scrape and
+            // wipe the public archive. Real nights store all listed pages (12,187 of 12,187 on 2026-11-26), so fewer than
+            // 90% stored means Learn is broken, not that the pages are gone.
+            if (pages.Count * 10 < items.Count * 9)
+                return new(false, $"Only {pages.Count} of {items.Count} listed Learn pages stored, the rest answered 404; at least 90% are needed.");
             var written = Archive(pagesDir, pages);
             return new(true, $"{pages.Count} Learn pages stored, {written} changed.");
         }

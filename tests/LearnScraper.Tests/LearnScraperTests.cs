@@ -368,12 +368,13 @@ public class LearnScraperTests
     public async Task AReusedFetcherArchivesOnlyItsOwnScrape()
     {
         var dir = Directory.CreateTempSubdirectory().FullName;
-        // p1 is gone (404) on the second scrape, so the second archive must not keep it from the first.
-        var handler = new LearnHandler(2, (page, seen) => page == "p1" && seen > 0 ? new HttpResponseMessage(System.Net.HttpStatusCode.NotFound) : Markdown(ServedPage()));
+        // p1 is gone (404) on the second scrape, so the second archive must not keep it from the first. Ten pages keep the
+        // second scrape above the 90% floor.
+        var handler = new LearnHandler(10, (page, seen) => page == "p1" && seen > 0 ? new HttpResponseMessage(System.Net.HttpStatusCode.NotFound) : Markdown(ServedPage()));
         var fetcher = Fetcher(handler, pagesDir: dir);
         (await fetcher.FetchAsync()).Complete.Should().BeTrue();
         (await fetcher.FetchAsync()).Complete.Should().BeTrue();
-        Directory.GetFiles(Path.Combine(dir, "v1.0")).Select(Path.GetFileName).Should().Equal("p0.md");
+        Directory.GetFiles(Path.Combine(dir, "v1.0")).Select(Path.GetFileName).Should().HaveCount(9).And.NotContain("p1.md");
     }
 
     [Fact]
@@ -403,6 +404,23 @@ public class LearnScraperTests
         result.Complete.Should().BeFalse();
         result.Summary.Should().Be("1 of 3 Learn pages failed (over 1000000 bytes×1).");
         (await Scrape(new LearnHandler(1, (_, _) => Markdown(new string('a', (int)LearnPageArchive.MaxPageBytes))))).Complete.Should().BeTrue();
+    }
+
+    [Fact]
+    public async Task AScrapeStoringUnder90PercentOfTheListedPagesFailsAndKeepsTheArchive()
+    {
+        // Learn answering 404 for most pages must not wipe the archive: one 404 in ten still stores 90%, two do not.
+        var dir = Directory.CreateTempSubdirectory().FullName;
+        HttpResponseMessage Gone() => new(System.Net.HttpStatusCode.NotFound);
+        (await Fetcher(new LearnHandler(10, (page, _) => page == "p0" ? Gone() : Markdown()), pagesDir: dir).FetchAsync()).Complete.Should().BeTrue();
+        var stamp = File.ReadAllBytes(Path.Combine(dir, "SCRAPE.json"));
+
+        var result = await Fetcher(new LearnHandler(10, (page, _) => page is "p0" or "p1" ? Gone() : Markdown()), pagesDir: dir).FetchAsync();
+        result.Complete.Should().BeFalse();
+        result.Summary.Should().Be("Only 8 of 10 listed Learn pages stored, the rest answered 404; at least 90% are needed.");
+        Directory.GetFiles(Path.Combine(dir, "v1.0")).Should().HaveCount(9);
+        File.ReadAllBytes(Path.Combine(dir, "SCRAPE.json")).Should().Equal(stamp);
+        (await Fetcher(new LearnHandler(10, (_, _) => Gone())).FetchAsync()).Complete.Should().BeFalse();
     }
 
     [Fact]
