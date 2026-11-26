@@ -8,7 +8,7 @@ An unofficial nightly mirror of the Microsoft Graph API reference pages on Micro
 
 - `learn-pages/<version>/<page>.md`: one file per Graph API page Learn lists for `v1.0` and `beta`, in its tables of contents or its Graph sitemaps.
 - `learn-pages/SCRAPE.json`: the stamp of the last complete scrape.
-- `src/LearnScraper/`: the scraper. It fetches each page's Markdown form at about six requests a second, waits out one block by Learn, and writes nothing unless every listed page was read.
+- `src/LearnScraper/`: the scraper. It fetches each page's Markdown form at about six requests a second, waits out one block by Learn, and writes nothing unless every listed page was read, none is over 1,000,000 bytes, and at least 90% of them exist (a night of 404s would otherwise empty the archive).
 - `.github/workflows/scrape.yml`: runs the scraper every night at 00:15 UTC and commits the pages.
 
 ### SCRAPE.json
@@ -31,7 +31,7 @@ Pages are stored with LF line endings, the front matter cut to its dating keys (
 
 ## Attribution and licences
 
-The pages in `learn-pages/` are text from the [Microsoft Graph documentation](https://github.com/microsoftgraph/microsoft-graph-docs-contrib), © Microsoft, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). They have been modified: converted from the pages Learn serves to normalised Markdown, with the front matter cut to its dating keys and the SDK snippet tabs removed. This copy is unofficial, and nothing here implies that Microsoft endorses this repository or GraphLens.
+The pages in `learn-pages/` are text from the Microsoft Graph documentation, as published in the [Microsoft Graph API reference on Microsoft Learn](https://learn.microsoft.com/graph/api/overview) from its source repository [microsoftgraph/microsoft-graph-docs-contrib](https://github.com/microsoftgraph/microsoft-graph-docs-contrib), © Microsoft, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). They have been modified: converted from the pages Learn serves to normalised Markdown, with the front matter cut to its dating keys and the SDK snippet tabs removed. This copy is unofficial, and nothing here implies that Microsoft endorses this repository or GraphLens.
 
 The HTTP request examples that remain in the pages come from the same source's code, licensed under the MIT licence:
 
