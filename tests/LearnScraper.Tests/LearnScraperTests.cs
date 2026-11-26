@@ -387,7 +387,24 @@ public class LearnScraperTests
         result.Summary.Should().Be("2 Learn pages stored, 2 changed.");
         Directory.GetFiles(Path.Combine(dir, "v1.0")).Select(Path.GetFileName).Should().BeEquivalentTo("p0.md", "p1.md");
         File.ReadAllText(Path.Combine(dir, "v1.0", "p0.md")).Should().Be(LearnPageArchive.Normalise(ServedPage()));
-        File.Exists(Path.Combine(dir, "SCRAPE.json")).Should().BeTrue();
+        var stamp = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(dir, "SCRAPE.json"))).RootElement.GetProperty("pages");
+        stamp.GetProperty("v1.0").GetInt32().Should().Be(2);
+        stamp.GetProperty("beta").GetInt32().Should().Be(0);
+    }
+
+    [Fact]
+    public async Task AnArchiveThatCannotBeWrittenFailsTheScrapeAndKeepsTheStamp()
+    {
+        // The archive is this repository's only output, so a write failure must fail the run rather than be logged away.
+        var dir = Directory.CreateTempSubdirectory().FullName;
+        File.WriteAllText(Path.Combine(dir, "SCRAPE.json"), "last night");
+        var before = File.ReadAllBytes(Path.Combine(dir, "SCRAPE.json"));
+        // A file where the staging folder goes makes Write throw before anything is swapped in.
+        File.WriteAllText($"{dir}.next", "in the way");
+
+        var result = await Fetcher(new LearnHandler(2, (_, _) => Markdown()), pagesDir: dir).FetchAsync();
+        result.Complete.Should().BeFalse();
+        File.ReadAllBytes(Path.Combine(dir, "SCRAPE.json")).Should().Equal(before);
     }
 
     [Fact]
