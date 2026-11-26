@@ -1,0 +1,6 @@
+bin/
+obj/
+.DS_Store
+# Staging folders of the archive (LearnPageArchive.Write), left behind only by a failed run.
+/learn-pages.next/
+/learn-pages.previous/

@@ -1,0 +1,2 @@
+# The normalise fixtures are compared byte for byte; raw.md keeps the CRLF endings Learn serves.
+tests/LearnScraper.Tests/Fixtures/normalise/* -text
