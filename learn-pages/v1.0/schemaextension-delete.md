@@ -1,0 +1,78 @@
+---
+ms.date: 2024-07-30T00:00:00.0000000Z
+updated_at: 2026-06-19T00:35:00.0000000Z
+git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
+---
+
+# Delete schemaExtension - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Delete the definition of a [schema extension](resources/schemaextension). Only the app that created the schema extension (owner app) can delete the schema extension definition, and only when the extension is in the `InDevelopment` state. Deleting a schema extension definition doesn't affect accessing custom data that has been added to resource instances based on that definition.
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Application.ReadWrite.All | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Application.ReadWrite.All and Directory.ReadWrite.All | Not available. |
+
+Note
+
+Additionally for the delegated flow, the signed-in user can only delete schemaExtensions they own (where the **owner** property of the schemaExtension is the `appId` of an application the signed-in user owns).
+
+## HTTP request
+
+```http
+DELETE /schemaExtensions/{id}
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns `204 No Content` response code. It doesn't return anything in the response body.
+
+## Example
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+DELETE https://graph.microsoft.com/v1.0/schemaExtensions/{id}
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/schemaextension-delete?view=graph-rest-beta&accept=text/markdown)

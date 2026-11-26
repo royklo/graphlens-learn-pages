@@ -1,0 +1,173 @@
+---
+ms.date: 2025-02-01T00:00:00.0000000Z
+updated_at: 2025-07-23T10:06:00.0000000Z
+git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+---
+
+# List delegates - Microsoft Graph beta | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Important
+
+APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
+
+Get a list of all delegates for a user.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | CallDelegation.Read | CallDelegation.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Not supported. | Not supported. |
+
+## HTTP request
+
+To list all delegates for the signed-in user (`/me`) or a specific user (`/users/{userId}/`):
+
+```http
+GET /me/communications/callSettings/delegates
+GET /users/{userId}/communications/callSettings/delegates
+```
+
+## Optional query parameters
+
+This method supports the `filter` and `count` OData query parameters to help customize the response. For general information, see [OData query parameters](/en-us/graph/query-parameters).
+
+| Scenario | Parameter | Example |
+| --- | --- | --- |
+| Get the delegates who granted the signed-in user permission to receive calls. | `$filter` | `GET /me/communications/callSettings/delegates?$filter=allowedActions/receiveCalls eq true` |
+| Get the number of delegates configured for the signed-in user. | `$count` | `GET /me/communications/callSettings/delegates?$count=true` |
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and a collection of [delegationSettings](resources/delegationsettings) objects in the response body.
+
+## Examples
+
+### Example 1: Get all delegates
+
+The following example shows how to get all delegates for the signed-in user (`me`).
+
+#### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+GET https://graph.microsoft.com/beta/me/communications/callSettings/delegates
+```
+
+---
+
+#### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "value": [
+    {
+      "@odata.type": "#microsoft.graph.delegationSettings",
+      "id": "62de48e1-a72c-40db-9193-a3bd8cf167c9",
+      "createdDateTime": "2025-01-01T00:00:00Z",
+      "isActive": true,
+      "allowedActions": {
+        "@odata.type": "microsoft.graph.delegateAllowedActions",
+        "makeCalls": true,
+        "receiveCalls": true,
+        "manageCallAndDelegateSettings": true,
+        "pickUpHeldCalls": true,
+        "joinActiveCalls": false
+      }
+    },
+    {
+      "@odata.type": "#microsoft.graph.delegationSettings",
+      "id": "739cfec7-7956-409a-a1c8-a76daab23c2a",
+      "createdDateTime": "2025-02-01T00:00:00Z",
+      "isActive": true,
+      "allowedActions": {
+        "@odata.type": "microsoft.graph.delegateAllowedActions",
+        "makeCalls": false,
+        "receiveCalls": true,
+        "manageCallAndDelegateSettings": true,
+        "pickUpHeldCalls": true,
+        "joinActiveCalls": false
+      }
+    }
+  ]
+}
+```
+
+### Example 2: Get all delegates who are able to receive calls
+
+The following example shows how to get all delegates who are able to receive calls.
+
+#### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+GET https://graph.microsoft.com/beta/me/communications/callSettings/delegates?filter=allowedActions/receiveCalls eq true 
+```
+
+---
+
+#### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "value": [
+    {
+      "@odata.type": "#microsoft.graph.delegationSettings",
+      "id": "62de48e1-a72c-40db-9193-a3bd8cf167c9",
+      "createdDateTime": "2025-01-01T00:00:00Z",
+      "isActive": true,
+      "allowedActions": {
+        "@odata.type": "microsoft.graph.delegateAllowedActions",
+        "makeCalls": true,
+        "receiveCalls": true,
+        "manageCallAndDelegateSettings": true,
+        "pickUpHeldCalls": true,
+        "joinActiveCalls": false
+      }
+    }
+  ]
+}
+```

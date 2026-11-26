@@ -1,0 +1,113 @@
+---
+ms.date: 2024-09-10T00:00:00.0000000Z
+updated_at: 2026-11-10T23:40:00.0000000Z
+git_commit_id: 67345af5ad2a414998f12aa0ae6dda4031d35b32
+---
+
+# Get protectionUnitBase - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Read the properties and relationships of a [protectionUnitBase](resources/protectionunitbase) object.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | BackupRestore-Configuration.Read.All | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | BackupRestore-Configuration.Read.All | Not available. |
+
+## HTTP request
+
+```http
+GET /solutions/backupRestore/protectionUnits/{protectionUnitBaseId}
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and a [protectionUnitBase](resources/protectionunitbase) object in the response body.
+
+For a list of possible error responses, see [Backup Storage API error responses](/en-us/graph/backup-storage-error-codes).
+
+## Examples
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```msgraph
+GET https://graph.microsoft.com/v1.0/solutions/backupRestore/protectionUnits/89014d8c-71fe-4d00-a01a-31850bc5b32c
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 200 OK
+
+{
+  "id": "89014d8c-71fe-4d00-a01a-31850bc5b32c",
+  "siteId": "contoso-jpn.sharepoint.com,da60e844-ba1d-49bc-b4d4-d5e36bae9019,0271110f-634f-4300-a841-3a8a2e900900",
+  "policyId": "845457dc-4bb2-4815-bef3-8628ebd1952e",
+  "status": "protectRequested",
+  "protectionSources": "manual",
+  "createdBy": {
+    "application": {
+      "id": "1fec8e78-bce4-4aaf-ab1b-5451cc387264",
+      "displayName": "Microsoft Enhanced Restore"
+    },
+    "user": {
+      "email": "rian@contoso.com",
+      "id": "845457dc-4bb2-4815-bef3-8628ebd1952e",
+      "displayName": "Rian"
+    }
+  },
+  "createdDateTime": "2015-06-19T12:01:03.45Z",
+  "lastModifiedBy": {
+    "application": {
+      "id": "1fec8e78-bce4-4aaf-ab1b-5451cc387264",
+      "displayName": "Microsoft Enhanced Restore"
+    },
+    "user": {
+      "email": "ryan@contoso.com",
+      "id": "845457dc-4bb2-4815-bef3-8628ebd1952e",
+      "displayName": "Ryan"
+    }
+  },
+  "lastModifiedDateTime": "2015-06-19T12:01:03.45Z",
+  "offboardRequestedDateTime": "0001-01-01T00:00:00.0000000Z",
+  "backupRetentionPeriodInDays": 365,
+  "pendingRetentionPeriodChange": null
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/protectionunitbase-get?view=graph-rest-beta&accept=text/markdown)

@@ -1,0 +1,108 @@
+---
+ms.date: 2024-04-05T00:00:00.0000000Z
+updated_at: 2025-11-13T10:32:00.0000000Z
+git_commit_id: b22910642f2464336204104c2a6863d4b0a7b4d9
+---
+
+# Get trainingLanguageDetail - Microsoft Graph beta | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Important
+
+APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
+
+Get the [language details](resources/traininglanguagedetail) about an attack simulation training for a tenant.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
+
+## Permissions
+
+One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [Permissions](/en-us/graph/permissions-reference).
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | AttackSimulation.Read.All, AttackSimulation.ReadWrite.All |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | AttackSimulation.Read.All, AttackSimulation.ReadWrite.All |
+
+## HTTP request
+
+```http
+GET /security/attackSimulation/trainings/{trainingId}/languageDetails/{trainingLanguageDetailId}?$filter=locale eq 'locale'
+```
+
+## Optional query parameters
+
+This method doesn't currently support the [OData query parameters](/en-us/graph/query-parameters) to customize the response.
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and a [trainingLanguageDetail](resources/traininglanguagedetail) object in the response body.
+
+## Examples
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```msgraph
+GET https://graph.microsoft.com/beta/security/attackSimulation/trainings/3f5548d1-0dd8-4cc8-9de0-e0d6ec7ea3dc/languageDetails/2f5548d1-0dd8-4cc8-9de0-e0d6ec7ea3dc?$filter=locale eq 'en'
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id": "1cdfcb49-1065-46a6-b1c3-672071e20a6b",
+  "displayName": "Email phish prevention training",
+  "description": "Email phish prevention training",
+  "locale": "en-us",
+  "createdBy": {
+    "email": "alexwaber@contoso.com",
+    "id": "1rdfcb49-1065-46a6-b1c3-672071e20a6b",
+    "displayName": "Alex Waber"
+  },
+  "createdDateTime": "2022-01-12T03:15:01.5906699Z",
+  "lastModifiedBy": {
+    "email": "alexwaber@contoso.com",
+    "id": "1rdfcb49-1065-46a6-b1c3-672071e20a6b",
+    "displayName": "Alex Waber"
+  },
+  "lastModifiedDateTime": "2021-10-07T12:23:18.8157586Z",
+  "isDefaultLangauge": true
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-1.0](https://learn.microsoft.com/en-us/graph/api/traininglanguagedetail-get?view=graph-rest-1.0&accept=text/markdown)

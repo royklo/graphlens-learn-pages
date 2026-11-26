@@ -1,0 +1,128 @@
+---
+ms.date: 2024-04-04T00:00:00.0000000Z
+updated_at: 2025-07-23T10:06:00.0000000Z
+git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+---
+
+# chatMessage: softDelete - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Delete a single [chatMessage](resources/chatmessage) or a [chat message reply](resources/chatmessage) in a [channel](resources/channel) or a [chat](resources/chat).
+
+> 
+> **Note:** This API works differently in one or more national clouds. For details, see [Implementation differences in national clouds](/en-us/graph/teamwork-national-cloud-differences).
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [Permissions](/en-us/graph/permissions-reference).
+
+### Permissions for channel
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | ChannelMessage.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | Not supported. |
+
+### Permissions for chat
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | Chat.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | Not supported. |
+
+## HTTP request
+
+To delete a **chatMessage** in a **channel**:
+
+```http
+POST /teams/{teamsId}/channels/{channelId}/messages/{chatMessageId}/softDelete
+POST /teams/{teamId}/channels/{channelId}/messages/{messageId}/replies/{replyId}/softDelete
+```
+
+To delete a **chatMessage** in a **chat**:
+
+```http
+POST /users/{userId}/chats/{chatsId}/messages/{chatMessageId}/softDelete
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this action returns a `204 No Content` response code.
+
+## Examples
+
+### Example 1: Soft-delete message in a chat
+
+#### Request
+
+# [HTTP](#tab/http)
+```http
+POST https://graph.microsoft.com/v1.0/users/8f98f01d-1a73-401a-b9e9-9fd1e6f5e5ar/chats/19:22273db3497f4b32bue61f6e82be21c5@thread.tacv2/messages/1649864053377/softDelete
+```
+
+---
+
+#### Response
+
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 2: Soft-delete message in a channel
+
+#### Request
+
+# [HTTP](#tab/http)
+```http
+POST https://graph.microsoft.com/v1.0/teams/172b0cce-e65d-44ce-9a49-91d9f2e8593a/channels/19:22273db3497f4b32bue61f6e82be21c5@thread.tacv2/messages/1649864053377/softDelete
+```
+
+---
+
+#### Response
+
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 3: Soft-delete message of a reply
+
+#### Request
+
+# [HTTP](#tab/http)
+```http
+POST https://graph.microsoft.com/v1.0/teams/172b0cce-e65d-44ce-9a49-91d9f2e8593a/channels/19:22273db3497f4b32bue61f6e82be21c5@thread.tacv2/messages/1649864053377/replies/1649852161658/softDelete
+```
+
+---
+
+#### Response
+
+```http
+HTTP/1.1 204 No Content
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/chatmessage-softdelete?view=graph-rest-beta&accept=text/markdown)

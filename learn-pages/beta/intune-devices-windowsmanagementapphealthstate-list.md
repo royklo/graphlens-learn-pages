@@ -1,0 +1,88 @@
+---
+ms.date: 2024-08-01T00:00:00.0000000Z
+updated_at: 2026-03-14T00:49:00.0000000Z
+git_commit_id: 2ee80d5295056dbe835047da030d10511c40b152
+---
+
+# List windowsManagementAppHealthStates - Microsoft Graph beta | Microsoft Learn
+
+Namespace: microsoft.graph
+
+> 
+> **Important:** Microsoft supports Intune /beta APIs, but they are subject to more frequent change. Microsoft recommends using version v1.0 when possible. Check an API's availability in version v1.0 using the Version selector.
+
+> 
+> **Note:** The Microsoft Graph API for Intune requires an [active Intune license](https://go.microsoft.com/fwlink/?linkid=839381) for the tenant.
+
+List properties and relationships of the [windowsManagementAppHealthState](resources/intune-devices-windowsmanagementapphealthstate) objects.
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [Permissions](/en-us/graph/permissions-reference).
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | DeviceManagementApps.Read.All, DeviceManagementApps.ReadWrite.All |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | DeviceManagementApps.Read.All, DeviceManagementApps.ReadWrite.All |
+
+## HTTP Request
+
+```http
+GET /deviceAppManagement/windowsManagementApp/healthStates
+```
+
+## Request headers
+
+| Header | Value |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+| Accept | application/json |
+
+## Request body
+
+Do not supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and a collection of [windowsManagementAppHealthState](resources/intune-devices-windowsmanagementapphealthstate) objects in the response body.
+
+## Example
+
+### Request
+
+Here is an example of the request.
+
+```http
+GET https://graph.microsoft.com/beta/deviceAppManagement/windowsManagementApp/healthStates
+```
+
+### Response
+
+Here is an example of the response. Note: The response object shown here may be truncated for brevity. All of the properties will be returned from an actual call.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 410
+
+{
+  "value": [
+    {
+      "@odata.type": "#microsoft.graph.windowsManagementAppHealthState",
+      "id": "5c7e50fb-50fb-5c7e-fb50-7e5cfb507e5c",
+      "healthState": "healthy",
+      "installedVersion": "Installed Version value",
+      "lastCheckInDateTime": "2016-12-31T23:59:56.413532-08:00",
+      "deviceName": "Device Name value",
+      "deviceOSVersion": "Device OSVersion value"
+    }
+  ]
+}
+```

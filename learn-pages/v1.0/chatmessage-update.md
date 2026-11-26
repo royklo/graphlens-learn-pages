@@ -1,0 +1,624 @@
+---
+ms.date: 2024-04-04T00:00:00.0000000Z
+updated_at: 2026-04-03T00:31:00.0000000Z
+git_commit_id: 973f5ae0170ffe5688997e287389ff001bb4709b
+---
+
+# Update chatMessage - Microsoft Graph v1.0 | Microsoft Learn
+
+Update a [chatMessage](resources/chatmessage) object. Except for the **policyViolation** property, all properties of a **chatMessage** can be updated in delegated permissions scenarios. Only the **policyViolation** property of a **chatMessage** can be updated in application permissions scenarios.
+
+The update only works for chats where members are Microsoft Teams users. If one of the participants is using Skype, the operation fails.
+
+This method doesn't support federation. Only the user in the tenant who sent the message can perform data loss prevention (DLP) updates on the specified chat message.
+
+Note
+
+When used with application permissions, a [license](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-365-security-compliance-licensing-guidance#microsoft-purview-data-loss-prevention-graph-apis-for-teams-data-loss-prevention-dlp-and-for-teams-export) that includes the Microsoft Communications DLP [service plan](/en-us/azure/active-directory/enterprise-users/licensing-service-plan-reference) is required.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
+
+## Permissions
+
+One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [Permissions](/en-us/graph/permissions-reference).
+
+### Permissions for channel
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | ChannelMessage.ReadWrite, Group.ReadWrite.All |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | ChannelMessage.UpdatePolicyViolation.All, Group.ReadWrite.All\*\* |
+
+Note
+
+The Group.ReadWrite.All permission is supported only for backward compatibility. We recommend that you update your solutions to use an alternative permission listed in the previous table and avoid using these permissions going forward.
+
+### Permissions for chat
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | Chat.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | Chat.UpdatePolicyViolation.All, Chat.ReadWrite.All |
+
+## HTTP request
+
+To update a **chatMessage** in a **channel**:
+
+```http
+PATCH /teams/(team-id)/channels/{channel-id}/messages/{message-id}
+PATCH /teams/(team-id)/channels/{channel-id}/messages/{message-id}/replies/{reply-id}
+```
+
+To update a **chatMessage** in a **chat**:
+
+```http
+PATCH /chats/{chatThread-id}/messages/{message-id}
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+| Content-Type | application/json. Required. |
+
+## Request body
+
+For applications that use delegated permissions: In the request body, supply a JSON representation of a [chatMessage](resources/chatmessage) object, specifying the properties that need to be changed.
+
+For applications that use application permissions: In the request body, supply a JSON representation of a [chatMessage](resources/chatmessage) object, specifying only the **policyViolation** property.
+
+## Response body
+
+For applications that use delegated permissions: If successful, this method returns a `204 No Content` response.
+
+For applications that use application permissions: If successful, this method returns a `200 OK` response.
+
+### Errors
+
+The following table lists other response codes that this API can return.
+
+| Sample error type | Status code | Sample error messages |
+| --- | --- | --- |
+| E5 license or Microsoft Communications service plan requirement not met. | 402 Payment Required | `"...needs a valid license to access this API..."``"...tenant needs a valid license to access this API..."` |
+
+## Examples
+
+### Example 1: Update policyViolation property using application permissions
+
+#### Request
+
+The following example shows a request to update the **policyViolation** property on a Microsoft Teams channel message by using application permissions.
+
+# [HTTP](#tab/http)
+```http
+PATCH https://graph.microsoft.com/v1.0/teams/e1234567-e123-4276-55555-6232b0e3a89a/channels/a7654321-e321-0000-0000-123b0e3a00a/messages/19%3Aa21b0b0c05194ebc9e30000000000f61%40thread.skype
+Content-Type: application/json
+
+{
+  "policyViolation": {
+    "policyTip": {
+      "generalText" : "This item has been blocked by the administrator.",
+      "complianceUrl" : "https://contoso.com/dlp-policy-page",
+      "matchedConditionDescriptions" : ["Credit Card Number"]
+    },
+    "verdictDetails" : "AllowOverrideWithoutJustification,AllowFalsePositiveOverride",
+    "dlpAction" : "BlockAccess"
+  }
+}
+```
+
+---
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 200 OK
+
+```
+
+### Example 2: Update any property of a message using delegated permissions
+
+#### Request
+
+The following example shows a request to update the properties on a Microsoft Teams channel message by using delegated permissions.
+
+# [HTTP](#tab/http)
+```http
+PATCH https://graph.microsoft.com/v1.0/teams/e1234567-e123-4276-55555-6232b0e3a89a/channels/a7654321-e321-0000-0000-123b0e3a00a/messages/19%3Aa21b0b0c05194ebc9e30000000000f61%40thread.skype
+Content-Type: application/json
+
+{
+  "messageType": "message",
+  "subject": null,
+  "summary": null,
+  "importance": "normal",
+  "locale": "en-us",
+  "from": {
+    "application": null,
+    "device": null,
+    "user": {
+      "id": "3b102402-813e-4e17-a6b2-f841aef1fdfc",
+      "displayName": "Lam Cong",
+      "userIdentityType": "aadUser"
+    },
+    "conversation": null
+  },
+  "body": {
+    "contentType": "text",
+    "content": "Edit text only"
+  },
+  "attachments": [],
+  "mentions": [],
+  "reactions": [],
+  "messageHistory": []
+}
+```
+
+---
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 3: Update the mentions of a message using delegated permissions
+
+#### Request
+
+The following example shows a request to update the mentions on a Microsoft Teams channel message by using delegated permissions.
+
+# [HTTP](#tab/http)
+```http
+PATCH https://graph.microsoft.com/v1.0/teams/e1234567-e123-4276-55555-6232b0e3a89a/channels/a7654321-e321-0000-0000-123b0e3a00a/messages/19%3Aa21b0b0c05194ebc9e30000000000f61%40thread.skype
+Content-Type: application/json
+
+{
+  "messageType": "message",
+  "deletedDateTime": null,
+  "subject": null,
+  "summary": null,
+  "importance": "normal",
+  "locale": "en-us",
+  "from": {
+    "application": null,
+    "device": null,
+    "conversation": null,
+    "user": {
+      "id": "6b3f3c54-d09c-4fdd-b146-9b514a8a4f40",
+      "displayName": "Lam Cong",
+      "userIdentityType": "aadUser"
+    }
+  },
+  "body": {
+    "contentType": "html",
+    "content": "<div><div>\n<div>\n<div>\n<div>\n<div><at id=\"0\">Raghav</at><at id=\"1\">TestGlobalBot</at> YEAH"
+  },
+  "attachments": [],
+  "mentions": [
+    {
+      "id": 0,
+      "mentionText": "Raghav",
+      "mentioned": {
+        "application": null,
+        "device": null,
+        "conversation": null,
+        "user": {
+          "id": "f1b66449-b46d-49b0-9c3c-53c10234c818e",
+          "displayName": "Lam Cong",
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "id": 1,
+      "mentionText": "TestGlobalBot",
+      "mentioned": {
+        "application": {
+          "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+          "displayName": "TestGlobalBot",
+          "applicationIdentityType": "bot"
+        },
+        "device": null,
+        "conversation": null,
+        "user": null
+      }
+    }
+  ],
+  "reactions": [],
+  "messageHistory": []
+}
+```
+
+---
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 4: Update the content with attachments of a message using delegated permissions
+
+#### Request
+
+The following example shows a request to update the attachments on a Microsoft Teams channel message by using delegated permissions.
+
+# [HTTP](#tab/http)
+```http
+PATCH https://graph.microsoft.com/v1.0/teams/e1234567-e123-4276-55555-6232b0e3a89a/channels/a7654321-e321-0000-0000-123b0e3a00a/messages/19%3Aa21b0b0c05194ebc9e30000000000f61%40thread.skype
+Content-Type: application/json
+
+{
+  "messageType": "message",
+  "subject": null,
+  "summary": null,
+  "importance": "normal",
+  "locale": "en-us",
+  "from": {
+    "application": null,
+    "device": null,
+    "user": {
+      "id": "3b102402-813e-4e17-a6b2-f841aef1fdfc",
+      "displayName": "Lam Cong",
+      "userIdentityType": "aadUser"
+    },
+    "conversation": null
+  },
+  "body": {
+    "contentType": "html",
+    "content": "<p><em>text</em></p><attachment id=\"e8f78756199240b88448ae0fc6db112d\"></attachment><attachment id=\"638464e32834471ea202007da60a5ae6\"></attachment>"
+  },
+  "attachments": [
+    {
+      "id": "e8f78756199240b88448ae0fc6db112d",
+      "contentType": "application/vnd.microsoft.card.hero",
+      "contentUrl": null,
+      "content": "{\r\n  \"title\": \"*title*\",\r\n  \"subtitle\": \"*subtitle*\",\r\n  \"text\": \"Have you found yourself scratching your head trying to figure these questions out? Frustrated trying to access some of the goodies unique to the Microsoft Teams platform?  Well, fear not, Bot Builder SDK Extension for Teams in .NET and Node flavors is here!  Just head on over to Nuget or NPM to download our tasty helpers, sure to speed up your prep time so you can spend more time maximizing the flavor of the bots you're cooking up.Here’s a small sample of some recipes to whet your appetite.\",\r\n  \"images\": [\r\n    {\r\n      \"url\": \"https://us-api.asm.skype.com/v1/objects/0-eus-d8-ced0c9567ee7b0b233b987bd32f9eacd/views/img_preview\"\r\n    }\r\n  ],\r\n  \"buttons\": [\r\n    {\r\n      \"type\": \"openUrl\",\r\n      \"image\": \"https://urlp.asm.skype.com/v1/url/content?url=https%3a%2f%2fcdn2.iconfinder.com%2fdata%2ficons%2fsocial-icons-33%2f128%2fTrello-128.png\",\r\n      \"title\": \"😃😃 click me 😃😃\",\r\n      \"value\": \"http://microsoft.com\"\r\n    },\r\n    {\r\n      \"type\": \"imback\",\r\n      \"title\": \"&i am back& <>= \\\"\",\r\n      \"value\": \"&i am back& <>= \\\"\"\r\n    },\r\n    {\r\n      \"type\": \"openUrl\",\r\n      \"title\": \"Open URL\",\r\n      \"value\": \"http://google.com\"\r\n    }\r\n  ]\r\n}",
+      "name": null,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "638464e32834471ea202007da60a5ae6",
+      "contentType": "application/vnd.microsoft.card.hero",
+      "contentUrl": null,
+      "content": "{\r\n  \"title\": \"*title*\",\r\n  \"subtitle\": \"*subtitle*\",\r\n  \"text\": \"Have you found yourself scratching your head trying to figure these questions out? Frustrated trying to access some of the goodies unique to the Microsoft Teams platform?  Well, fear not, Bot Builder SDK Extension for Teams in .NET and Node flavors is here!  Just head on over to Nuget or NPM to download our tasty helpers, sure to speed up your prep time so you can spend more time maximizing the flavor of the bots you're cooking up.Here’s a small sample of some recipes to whet your appetite.\",\r\n  \"images\": [\r\n    {\r\n      \"url\": \"https://us-api.asm.skype.com/v1/objects/0-eus-d8-ced0c9567ee7b0b233b987bd32f9eacd/views/img_preview\"\r\n    }\r\n  ],\r\n  \"buttons\": [\r\n    {\r\n      \"type\": \"messageBack\",\r\n      \"title\": \"&message back& <>= \\\"\",\r\n      \"text\": \"text = &message back& <>= \\\"\",\r\n      \"displayText\": \"displayText = &message back& <>= \\\"\",\r\n      \"value\": {\r\n        \"text\": \"some text 2\"\r\n      }\r\n    }\r\n  ]\r\n}",
+      "name": null,
+      "thumbnailUrl": null
+    }
+  ],
+  "mentions": [],
+  "reactions": [],
+  "messageHistory": []
+}
+```
+
+---
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 5: Update the reactions in a message using delegated permissions
+
+#### Request
+
+The following example shows a request to update the reactions property on a Microsoft Teams channel message by using delegated permissions.
+
+# [HTTP](#tab/http)
+```http
+PATCH https://graph.microsoft.com/v1.0/teams/e1234567-e123-4276-55555-6232b0e3a89a/channels/a7654321-e321-0000-0000-123b0e3a00a/messages/19%3Aa21b0b0c05194ebc9e30000000000f61%40thread.skype
+Content-Type: application/json
+
+{
+  "messageType": "message",
+  "subject": null,
+  "summary": null,
+  "importance": "normal",
+  "locale": "en-us",
+  "from": {
+    "application": null,
+    "device": null,
+    "user": {
+      "id": "3b102402-813e-4e17-a6b2-f841aef1fdfc",
+      "displayName": "Lam Cong",
+      "userIdentityType": "aadUser"
+    },
+    "conversation": null
+  },
+  "body": {
+    "contentType": "html",
+    "content": "<p><em>text</em></p><attachment id=\"e8f78756199240b88448ae0fc6db112d\"></attachment><attachment id=\"638464e32834471ea202007da60a5ae6\"></attachment>"
+  },
+  "attachments": [
+    {
+      "id": "e8f78756199240b88448ae0fc6db112d",
+      "contentType": "application/vnd.microsoft.card.hero",
+      "contentUrl": null,
+      "content": "{\r\n  \"title\": \"*title*\",\r\n  \"subtitle\": \"*subtitle*\",\r\n  \"text\": \"Have you found yourself scratching your head trying to figure these questions out? Frustrated trying to access some of the goodies unique to the Microsoft Teams platform?  Well, fear not, Bot Builder SDK Extension for Teams in .NET and Node flavors is here!  Just head on over to Nuget or NPM to download our tasty helpers, sure to speed up your prep time so you can spend more time maximizing the flavor of the bots you're cooking up.Here’s a small sample of some recipes to whet your appetite.\",\r\n  \"images\": [\r\n    {\r\n      \"url\": \"https://us-api.asm.skype.com/v1/objects/0-eus-d8-ced0c9567ee7b0b233b987bd32f9eacd/views/img_preview\"\r\n    }\r\n  ],\r\n  \"buttons\": [\r\n    {\r\n      \"type\": \"openUrl\",\r\n      \"image\": \"https://urlp.asm.skype.com/v1/url/content?url=https%3a%2f%2fcdn2.iconfinder.com%2fdata%2ficons%2fsocial-icons-33%2f128%2fTrello-128.png\",\r\n      \"title\": \"😃😃 click me 😃😃\",\r\n      \"value\": \"http://microsoft.com\"\r\n    },\r\n    {\r\n      \"type\": \"imback\",\r\n      \"title\": \"&i am back& <>= \\\"\",\r\n      \"value\": \"&i am back& <>= \\\"\"\r\n    },\r\n    {\r\n      \"type\": \"openUrl\",\r\n      \"title\": \"Open URL\",\r\n      \"value\": \"http://google.com\"\r\n    }\r\n  ]\r\n}",
+      "name": null,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "638464e32834471ea202007da60a5ae6",
+      "contentType": "application/vnd.microsoft.card.hero",
+      "contentUrl": null,
+      "content": "{\r\n  \"title\": \"*title*\",\r\n  \"subtitle\": \"*subtitle*\",\r\n  \"text\": \"Have you found yourself scratching your head trying to figure these questions out? Frustrated trying to access some of the goodies unique to the Microsoft Teams platform?  Well, fear not, Bot Builder SDK Extension for Teams in .NET and Node flavors is here!  Just head on over to Nuget or NPM to download our tasty helpers, sure to speed up your prep time so you can spend more time maximizing the flavor of the bots you're cooking up.Here’s a small sample of some recipes to whet your appetite.\",\r\n  \"images\": [\r\n    {\r\n      \"url\": \"https://us-api.asm.skype.com/v1/objects/0-eus-d8-ced0c9567ee7b0b233b987bd32f9eacd/views/img_preview\"\r\n    }\r\n  ],\r\n  \"buttons\": [\r\n    {\r\n      \"type\": \"messageBack\",\r\n      \"title\": \"&message back& <>= \\\"\",\r\n      \"text\": \"text = &message back& <>= \\\"\",\r\n      \"displayText\": \"displayText = &message back& <>= \\\"\",\r\n      \"value\": {\r\n        \"text\": \"some text 2\"\r\n      }\r\n    }\r\n  ]\r\n}",
+      "name": null,
+      "thumbnailUrl": null
+    }
+  ],
+  "mentions": [],
+  "reactions": [
+    {
+      "reactionType": "angry",
+      "createdDateTime": "2018-10-21T08:10:30.489Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "f1b66449-b46d-49b0-9c3c-53c10a5c818e",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "reactionType": "laugh",
+      "createdDateTime": "2018-10-21T08:10:32.489Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "reactionType": "like",
+      "createdDateTime": "2018-10-21T02:17:14.67Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "f1b66449-b46d-49b0-9c3c-53c10a5c818e",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "reactionType": "like",
+      "createdDateTime": "2018-10-21T02:34:40.3Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "4c9041b7-449a-40f7-8855-56da239b9fd1",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "reactionType": "like",
+      "createdDateTime": "2018-10-21T08:10:25.489Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "reactionType": "heart",
+      "createdDateTime": "2018-10-21T08:10:31.489Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "reactionType": "sad",
+      "createdDateTime": "2018-10-21T08:10:33.489Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    },
+    {
+      "reactionType": "surprised",
+      "createdDateTime": "2018-10-21T08:10:34.489Z",
+      "user": {
+        "application": null,
+        "device": null,
+        "user": {
+          "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+          "displayName": null,
+          "userIdentityType": "aadUser"
+        }
+      }
+    }
+  ],
+  "messageHistory": [
+    {
+      "modifiedDateTime": "2018-10-21T08:10:30.489Z",
+      "actions": "reactionAdded",
+      "reaction": {
+        "reactionType": "angry",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "f1b66449-b46d-49b0-9c3c-53c10a5c818e",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    },
+    {
+      "modifiedDateTime": "2018-10-21T08:10:32.489Z",
+      "actions": "reactionAdded",
+      "reaction": {
+        "reactionType": "laugh",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    },
+    {
+      "modifiedDateTime": "2018-10-21T02:17:14.67Z",
+      "actions": "reactionAdded",
+      "reaction": {
+        "reactionType": "like",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "f1b66449-b46d-49b0-9c3c-53c10a5c818e",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    },
+    {
+      "modifiedDateTime": "2018-10-21T02:34:40.3Z",
+      "actions": "reactionAdded",
+      "reaction": {
+        "reactionType": "like",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "4c9041b7-449a-40f7-8855-56da239b9fd1",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    },
+    {
+      "modifiedDateTime": "2018-10-21T08:10:25.489Z",
+      "actions": "reactionAdded",
+      "reaction": {
+        "reactionType": "like",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    },
+    {
+      "modifiedDateTime": "2018-10-21T08:10:31.489Z",
+      "actions": "reactionAdded",
+      "reaction": {
+        "reactionType": "heart",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    },
+    {
+      "modifiedDateTime": "2018-10-21T08:10:33.489Z",
+      "actions": "reactionAdded",
+      "reaction": {
+        "reactionType": "sad",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    },
+    {
+      "modifiedDateTime": "2018-10-21T08:10:34.489Z",
+      "actions": "surprised",
+      "reaction": {
+        "reactionType": "sad",
+        "user": {
+          "application": null,
+          "device": null,
+          "user": {
+            "id": "03a02232-d8f5-4970-a77e-6e8c76ce7a4e",
+            "displayName": null,
+            "userIdentityType": "aadUser"
+          }
+        }
+      }
+    }
+  ]
+}
+```
+
+---
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/chatmessage-update?view=graph-rest-beta&accept=text/markdown)

@@ -1,0 +1,189 @@
+---
+ms.date: 2026-05-25T00:00:00.0000000Z
+updated_at: 2026-11-13T00:36:00.0000000Z
+git_commit_id: 4c41b0d39399ba286991ef54871cb7afcc3b25dc
+---
+
+# Update detectionRule - Microsoft Graph beta | Microsoft Learn
+
+Namespace: microsoft.graph.security
+
+Important
+
+APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
+
+Update the properties of a [detectionRule](resources/security-detectionrule) object.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | CustomDetection.ReadWrite.All | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | CustomDetection.ReadWrite.All | Not available. |
+
+Important
+
+For delegated access using work or school accounts, the signed-in user must be assigned a role that grants the permissions required for this operation. Custom detection rules use the Microsoft Defender XDR Unified role-based access control (RBAC) model. The following roles are supported:
+
+- **Detection tuning (Manage)** - A [Microsoft Defender XDR Unified RBAC](/en-us/defender-xdr/custom-permissions-details) permission that grants manage access to detections in the Microsoft Defender portal, including custom detections, alert tuning, and threat indicators of compromise.
+- **Security Administrator** - A [Microsoft Entra role](/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json#security-administrator) that grants manage permissions across Microsoft Defender portals and services.
+- **Security Operator** - A [Microsoft Entra role](/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json#security-operator). Sufficient for managing custom detection rules only when role-based access control is turned off in Microsoft Defender for Endpoint. If RBAC is configured, the **Manage Security Settings** permission for Defender for Endpoint is also required.
+
+Additional workload-specific permissions might be required to manage rules that target data from specific Defender workloads (for example, Defender for Endpoint, Defender for Office 365). For more information, see [Required permissions for managing custom detections](/en-us/defender-xdr/custom-detection-rules#required-permissions-for-managing-custom-detections).
+
+## HTTP request
+
+```http
+PATCH /security/rules/detectionRules/{detectionRuleId}
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+| Content-Type | application/json. Required. |
+
+## Request body
+
+In the request body, supply *only* the values for properties to update. Existing properties that aren't included in the request body maintain their previous values or are recalculated based on changes to other property values.
+
+The following table specifies the properties that can be updated.
+
+| Property | Type | Description |
+| --- | --- | --- |
+| description | String | A user-supplied description of the detection rule. |
+| detectionAction | [microsoft.graph.security.detectionAction](resources/security-detectionaction) | The actions taken when a detection is made by this rule, including the alert that is created and any automated response actions. |
+| displayName | String | The display name of the rule. |
+| isEnabled | Boolean | **Deprecated.** Use **status** instead. The `isEnabled` property will be removed from this resource on 2026-10-01. |
+| queryCondition | [microsoft.graph.security.queryCondition](resources/security-querycondition) | The advanced hunting query that defines the detection logic of this rule. |
+| schedule | [microsoft.graph.security.ruleSchedule](resources/security-ruleschedule) | The triggering schedule of this rule. |
+| status | [microsoft.graph.security.detectionRuleStatus](resources/enums-security#detectionrulestatus-values) | The current run status of the rule. The possible values are: `enabled`, `disabled`, `autoDisabled`, `unknownFutureValue`. |
+
+To update the incident correlation setting, specify `true` or `false` for **detectionAction**/**incidentConfiguration**/**isExcludedFromIncidentCorrelation**. A `null` or omitted value leaves the existing setting unchanged.
+
+To change the lookback window, update **schedule**/**lookback** with an ISO 8601 duration that is at least **schedule**/**frequency**. To change event grouping, update **detectionAction**/**alertTemplate**/**eventGroupingKind** with `alertPerEvent` or `singleAlert`. The `singleAlert` setting groups matching events within one scheduled execution, not across executions.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and a [microsoft.graph.security.detectionRule](resources/security-detectionrule) object in the response body.
+
+## Examples
+
+### Request
+
+The following example updates the lookback window to four hours, groups matching events from each scheduled execution into a single alert, and excludes the rule's alerts from incident correlation.
+
+# [HTTP](#tab/http)
+```http
+PATCH https://graph.microsoft.com/beta/security/rules/detectionRules/office-encoded-powershell
+Content-Type: application/json
+
+{
+  "schedule": {
+    "frequency": "PT1H",
+    "lookback": "PT4H"
+  },
+  "detectionAction": {
+    "alertTemplate": {
+      "eventGroupingKind": "singleAlert"
+    },
+    "incidentConfiguration": {
+      "isExcludedFromIncidentCorrelation": true
+    }
+  }
+}
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.type": "#microsoft.graph.security.detectionRule",
+  "id": "office-encoded-powershell",
+  "displayName": "Suspicious encoded PowerShell from Office",
+  "description": "Detects encoded PowerShell processes launched by Office applications, a common phishing payload pattern.",
+  "status": "enabled",
+  "createdBy": "alice@contoso.com",
+  "createdDateTime": "2026-05-25T10:15:00Z",
+  "lastModifiedBy": "alice@contoso.com",
+  "lastModifiedDateTime": "2026-05-28T14:30:00Z",
+  "queryCondition": {
+    "queryText": "DeviceProcessEvents | where InitiatingProcessFileName in~ ('winword.exe','excel.exe','outlook.exe') | where FileName == 'powershell.exe' | where ProcessCommandLine has '-enc'"
+  },
+  "schedule": {
+    "frequency": "PT1H",
+    "lookback": "PT4H"
+  },
+  "detectionAction": {
+    "alertTemplate": {
+      "title": "Suspicious encoded PowerShell from Office",
+      "description": "An Office app launched an encoded PowerShell command, which may indicate phishing-driven code execution.",
+      "severity": "high",
+      "eventGroupingKind": "singleAlert",
+      "recommendedActions": "Investigate the parent Office document, isolate the device, and review the user's recent email activity.",
+      "entityMappings": {
+        "accounts": [
+          {
+            "nameColumn": "AccountName",
+            "sidColumn": "AccountSid"
+          }
+        ]
+      },
+      "tactics": [
+        {
+          "tactic": "Execution",
+          "techniques": [
+            {
+              "technique": "T1059.001"
+            }
+          ]
+        }
+      ]
+    },
+    "automatedActions": {
+      "isolateDevices": [
+        {
+          "deviceIdColumn": "DeviceId",
+          "isolationType": "full"
+        }
+      ],
+      "initiateInvestigations": [
+        {
+          "deviceIdColumn": "DeviceId"
+        }
+      ]
+    },
+    "incidentConfiguration": {
+      "isExcludedFromIncidentCorrelation": true
+    }
+  }
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-1.0](https://learn.microsoft.com/en-us/graph/api/security-detectionrule-update?view=graph-rest-1.0&accept=text/markdown)

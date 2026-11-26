@@ -1,0 +1,167 @@
+---
+ms.date: 2024-08-01T00:00:00.0000000Z
+updated_at: 2026-04-07T22:18:00.0000000Z
+git_commit_id: 21697e2b8a5734da63402b5298de0ee1d7230641
+---
+
+# Delete subscription - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Delete a subscription.
+
+For the list of resources that support subscribing to change notifications, see the table in the Permissions section.
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+Depending on the resource and the permission type (delegated or application) requested, the permission specified in the following table is the least privileged required to call this API. To learn more, including [taking caution](/en-us/graph/auth/auth-concepts#best-practices-for-requesting-permissions) before choosing more privileged permissions, search for the following permissions in [Permissions](/en-us/graph/permissions-reference).
+
+| Supported resource | Delegated (work or school account) | Delegated (personal Microsoft account) | Application |
+| --- | --- | --- | --- |
+| [aiInteraction](/en-us/microsoft-365-copilot/extensibility/api/ai-services/interaction-export/resources/aiinteraction)`copilot/users/{userId}/interactionHistory/getAllEnterpriseInteractions` Copilot AI interactions that a particular user is part of. | AiEnterpriseInteraction.Read | Not supported. | AiEnterpriseInteraction.Read.All, AiEnterpriseInteraction.Read.User |
+| [aiInteraction](/en-us/microsoft-365-copilot/extensibility/api/ai-services/interaction-export/resources/aiinteraction)`copilot/interactionHistory/getAllEnterpriseInteractions` Copilot AI interactions in an organization. | Not supported. | Not supported. | AiEnterpriseInteraction.Read.All |
+| [callRecord](resources/callrecords-callrecord) | Not supported. | Not supported. | CallRecords.Read.All |
+| [callRecording](resources/callrecording)`communications/onlineMeetings/getAllRecordings` All recordings in an organization. | Not supported. | Not supported. | OnlineMeetingRecording.Read.All |
+| [callRecording](resources/callrecording)`communications/onlineMeetings/{onlineMeetingId}/recordings` All recordings for a specific meeting. | OnlineMeetingRecording.Read.All | Not supported. | OnlineMeetingRecording.Read.All |
+| [callRecording](resources/callrecording)`users/{userId}/onlineMeetings/getAllRecordings` A call recording that becomes available in a meeting organized by a specific user. | OnlineMeetingRecording.Read.All | Not supported. | OnlineMeetingRecording.Read.All |
+| [callTranscript](resources/calltranscript)`communications/onlineMeetings/getAllTranscripts` All transcripts in an organization. | Not supported. | Not supported. | OnlineMeetingTranscript.Read.All |
+| [callTranscript](resources/calltranscript)`communications/onlineMeetings/{onlineMeetingId}/transcripts` All transcripts for a specific meeting. | OnlineMeetingTranscript.Read.All | Not supported. | OnlineMeetingTranscript.Read.All |
+| [callTranscript](resources/calltranscript)`users/{userId}/onlineMeetings/getAllTranscripts` A call transcript that becomes available in a meeting organized by a specific user. | OnlineMeetingTranscript.Read.All | Not supported. | OnlineMeetingTranscript.Read.All |
+| [channel](resources/channel) (/teams/getAllChannels – all channels in an organization) | Not supported | Not supported | Channel.ReadBasic.All, ChannelSettings.Read.All |
+| [channel](resources/channel) (/teams/{id}/channels) | Channel.ReadBasic.All, ChannelSettings.Read.All | Not supported | Channel.ReadBasic.All, ChannelSettings.Read.All |
+| [chat](resources/chat) (/chats – all chats in an organization) | Not supported | Not supported | Chat.ReadBasic.All, Chat.Read.All, Chat.ReadWrite.All |
+| [chat](resources/chat) (/chats/{id}) | Chat.ReadBasic, Chat.Read, Chat.ReadWrite | Not supported | ChatSettings.Read.Chat\*, ChatSettings.ReadWrite.Chat\*, Chat.Manage.Chat\*, Chat.ReadBasic.All, Chat.Read.All, Chat.ReadWrite.All |
+| [chat](resources/chat)/appCatalogs/teamsApps/{id}/installedToChats All chats in an organization where a particular Teams app is installed. | Not supported | Not supported | Chat.ReadBasic.WhereInstalled, Chat.Read.WhereInstalled, Chat.ReadWrite.WhereInstalled |
+| [chat](resources/chat)`/users/{id}/chats` All chats that a particular user is part of. | Chat.ReadBasic, Chat.Read, Chat.ReadWrite | Not supported. | Chat.ReadBasic.All, Chat.Read.All, Chat.ReadWrite.All |
+| [chatMessage](resources/chatmessage) (/teams/{id}/channels/{id}/messages) | ChannelMessage.Read.All | Not supported. | ChannelMessage.Read.Group\*, ChannelMessage.Read.All |
+| [chatMessage](resources/chatmessage) (/teams/getAllMessages -- all channel messages in organization) | Not supported. | Not supported. | ChannelMessage.Read.All |
+| [chatMessage](resources/chatmessage) (/chats/{id}/messages) | Not supported. | Not supported. | Chat.Read.All |
+| [chatMessage](resources/chatmessage) (/chats/getAllMessages -- all chat messages in organization) | Not supported. | Not supported. | Chat.Read.All |
+| [chatMessage](resources/chatmessage) (/users/{id}/chats/getAllMessages -- chat messages for all chats a particular user is part of) | Chat.Read, Chat.ReadWrite | Not supported | Chat.Read.All, Chat.ReadWrite.All |
+| [chatMessage](resources/chatmessage)/appCatalogs/teamsApps/{id}/installedToChats/getAllMessages Chat messages for all chats in an organization where a particular Teams app is installed. | Not supported | Not supported | Chat.Read.WhereInstalled, Chat.ReadWrite.WhereInstalled |
+| [contact](resources/contact) | Contacts.Read | Contacts.Read | Contacts.Read |
+| [conversationMember](resources/conversationmember) (/chats/getAllMembers) | Not supported | Not supported | ChatMember.Read.All, ChatMember.ReadWrite.All, Chat.ReadBasic.All, Chat.Read.All, Chat.ReadWrite.All |
+| [conversationMember](resources/conversationmember) (/chats/{id}/members) | ChatMember.Read, ChatMember.ReadWrite, Chat.ReadBasic, Chat.Read, Chat.ReadWrite | Not supported | ChatMember.Read.Chat\*, Chat.Manage.Chat\*, ChatMember.Read.All, ChatMember.ReadWrite.All, Chat.ReadBasic.All, Chat.Read.All, Chat.ReadWrite.All |
+| [conversationMember](resources/conversationmember)/appCatalogs/teamsApps/{id}/installedToChats/getAllMembers Chat members for all chats in an organization where a particular Teams app is installed. | Not supported. | Not supported. | ChatMember.Read.WhereInstalled, ChatMember.ReadWrite.WhereInstalled, Chat.ReadBasic.WhereInstalled, Chat.Read.WhereInstalled, Chat.ReadWrite.WhereInstalled |
+| [conversationMember](resources/conversationmember) (/teams/{id}/members) | TeamMember.Read.All | Not supported | TeamMember.Read.All |
+| [conversationMember](resources/conversationmember) (/teams/{id}/channels/getAllMembers) | Not supported | Not supported | ChannelMember.Read.All |
+| [driveItem](resources/driveitem) (user's personal OneDrive) | Not supported. | Files.ReadWrite | Not supported. |
+| [driveItem](resources/driveitem) (OneDrive for Business) | Files.ReadWrite.All | Not supported. | Files.ReadWrite.All |
+| [event](resources/event) | Calendars.Read | Calendars.Read | Calendars.Read |
+| [group](resources/group) | Group.Read.All | Not supported. | Group.Read.All |
+| [group conversation](resources/conversation) | Group.Read.All | Not supported. | Not supported. |
+| [list](resources/list) | Sites.ReadWrite.All | Not supported. | Sites.ReadWrite.All |
+| [message](resources/message) | Mail.ReadBasic, Mail.Read | Mail.ReadBasic, Mail.Read | Mail.Read |
+| [offerShiftRequest](resources/offershiftrequest)(/teams/{id}/schedule/offerShiftRequests)Changes to any offer shift request in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
+| [openShiftChangeRequest](resources/openshiftchangerequest)(/teams/{id}/schedule/openShiftChangeRequests)Changes to any open shift request in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
+| [printer](resources/printer) | Not supported. | Not supported. | Printer.Read.All, Printer.ReadWrite.All |
+| [printTaskDefinition](resources/printtaskdefinition) | Not supported. | Not supported. | PrintTaskDefinition.ReadWrite.All |
+| [security alert](resources/alert) | SecurityEvents.ReadWrite.All | Not supported. | SecurityEvents.ReadWrite.All |
+| [shift](resources/shift)(/teams/{id}/schedule/shifts)Changes to any shift in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
+| [swapShiftsChangeRequest](resources/swapshiftschangerequest)(/teams/{id}/schedule/swapShiftsChangeRequests) Changes to any swap shift request in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
+| [team](resources/team) (/teams – all teams in an organization) | Not supported. | Not supported. | Team.ReadBasic.All, TeamSettings.Read.All |
+| [team](resources/team) (/teams/{id}) | Team.ReadBasic.All, TeamSettings.Read.All | Not supported. | Team.ReadBasic.All, TeamSettings.Read.All |
+| [timeOffRequest](resources/timeoffrequest)(/teams/{id}/schedule/timeOffRequests)Changes to any time off request in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
+| [todoTask](resources/todotask) | Tasks.ReadWrite | Tasks.ReadWrite | Not supported. |
+| [user](resources/user) | User.Read.All | User.Read.All | User.Read.All |
+| [virtualEventWebinar](resources/virtualeventwebinar) | VirtualEvent.Read | Not supported. | VirtualEvent.Read.All |
+
+> 
+> **Note**: Permissions marked with \* use [resource-specific consent](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent).
+
+### chatMessage
+
+**chatMessage** subscriptions can be specified to include resource data (**includeResourceData** set to `true`). In that case, encryption is required and the subscription creation fails if an **encryptionCertificate** isn't specified for such subscriptions.
+
+Use the `Prefer: include-unknown-enum-members` request header to get the following values in **chatMessage** **messageType**[evolvable enum](/en-us/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations): `systemEventMessage` for `/teams/{id}/channels/{id}/messages` and `/chats/{id}/messages` resource.
+
+### conversationMember
+
+**conversationMember** subscriptions can be specified to include resource data (**includeResourceData** set to `true`). In that case, encryption is required and the subscription creation fails if an **encryptionCertificate** isn't specified for such subscriptions.
+
+### team, channel, and chat
+
+**team**, **channel**, and **chat** subscriptions can be specified to include resource data (**includeResourceData** set to `true`). In that case, encryption is required and the subscription creation fails if an **encryptionCertificate** isn't specified for such subscriptions.
+
+You can use the **notifyOnUserSpecificProperties** query string parameter when you subscribe to changes in a particular chat or at user level. When you set the query string parameter **notifyOnUserSpecificProperties** to `true` during subscription creation, two types of payloads are sent to the subscriber. One type contains user-specific properties, and the other is sent without them. For more information, see [Get change notifications for chats using Microsoft Graph](/en-us/graph/teams-changenotifications-chat).
+
+### driveItem
+
+Additional limitations apply for subscriptions on OneDrive items. The limitations apply to creating as well as managing (getting, updating, and deleting) subscriptions.
+
+On a personal OneDrive, you can subscribe to the root folder or any subfolder in that drive. On OneDrive for Business, you can subscribe to only the root folder. Change notifications are sent for the requested types of changes on the subscribed folder, or any file, folder, or other **driveItem** instances in its hierarchy. You can't subscribe to **drive** or **driveItem** instances that aren't folders, such as individual files.
+
+### contact, event, and message
+
+You can subscribe to changes in Outlook **contact**, **event**, or **message** resources.
+
+Creating and managing (getting, updating, and deleting) a subscription requires a read scope to the resource. For example, to get change notifications on messages, your app needs the Mail.Read permission. Outlook change notifications support delegated and application permission scopes. Note the following limitations:
+
+- Delegated permission supports subscribing to items in folders in only the signed-in user's mailbox. For example, you can't use the delegated permission Calendars.Read to subscribe to events in another user’s mailbox.
+- To subscribe to change notifications of Outlook contacts, events, or messages in *shared or delegated* folders:
+
+    - Use the corresponding application permission to subscribe to changes of items in a folder or mailbox of *any* user in the tenant.
+    - Don't use the Outlook sharing permissions (Contacts.Read.Shared, Calendars.Read.Shared, Mail.Read.Shared, and their read/write counterparts), as they do **not** support subscribing to change notifications on items in shared or delegated folders.
+
+### presence
+
+Subscriptions on **presence** **chatMessage** subscriptions can be specified to include resource data (**includeResourceData** set to `true`). In that case, encryption is required and the subscription creation fails if an **encryptionCertificate** and **encryptionCertificateId** aren't specified. For details about presence subscriptions, see [Get change notifications for presence updates in Microsoft Teams](/en-us/graph/changenotifications-for-presence).
+
+### virtualEventWebinar
+
+Subscriptions on virtual events support only basic notifications and are limited to a few entities of a virtual event. For more information about the supported subscription types, see [Get change notifications for Microsoft Teams virtual event updates](/en-us/graph/changenotifications-for-virtualevent).
+
+## HTTP request
+
+```http
+DELETE /subscriptions/{subscription-id}
+```
+
+## Request headers
+
+| Name | Type | Description |
+| --- | --- | --- |
+| Authorization | string | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `204 No Content` response code.
+
+For details about how errors are returned, see [Error responses](/en-us/graph/errors).
+
+## Example
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+DELETE https://graph.microsoft.com/v1.0/subscriptions/7f105c7d-2dc5-4530-97cd-4e7ae6534c07
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/subscription-delete?view=graph-rest-beta&accept=text/markdown)

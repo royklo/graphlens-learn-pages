@@ -1,0 +1,156 @@
+---
+ms.date: 2025-05-22T00:00:00.0000000Z
+updated_at: 2025-07-23T10:06:00.0000000Z
+git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+---
+
+# List mailboxProtectionUnitsBulkAdditionJobs - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Get a list of [mailboxProtectionUnitsBulkAdditionJobs](resources/mailboxprotectionunitsbulkadditionjob) objects associated with an [exchangeProtectionPolicy](resources/exchangeprotectionpolicy).
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | BackupRestore-Configuration.Read.All | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | BackupRestore-Configuration.Read.All | Not available. |
+
+## HTTP request
+
+```http
+GET /solutions/backupRestore/exchangeProtectionPolicies/{exchangeProtectionPolicyId}/mailboxProtectionUnitsBulkAdditionJobs
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and a list of [mailboxProtectionUnitsBulkAdditionJob](resources/mailboxprotectionunitsbulkadditionjob) objects in the response body. The `mailboxes` and `directoryObjectIds` fields are omitted from the response body in order to limit the response size.
+
+## Examples
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+GET https://graph.microsoft.com/v1.0/solutions/backupRestore/exchangeProtectionPolicies/71633878-8321-4950-bfaf-ed285bdd1461/mailboxProtectionUnitsBulkAdditionJobs
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 200 OK
+Content-Location: https://graph.microsoft.com/v1.0/solutions/backupRestore/exchangeProtectionPolicies/71633878-8321-4950-bfaf-ed285bdd1461/mailboxProtectionUnitsBulkAdditionJobs
+
+{
+   "@odata.type": "#collection(microsoft.graph.mailboxProtectionUnitsBulkAdditionJob)",
+   "@odata.context": "/solutions/backupRestore/exchangeProtectionPolicies('71633878-8321-4950-bfaf-ed285bdd1461')/mailboxProtectionUnitsBulkAdditionJobs",
+   "@odata.nextLink": "/solutions/backupRestore/exchangeProtectionPolicies/71633878-8321-4950-bfaf-ed285bdd1461/mailboxProtectionUnitsBulkAdditionJobs?$top=3&$skiptoken=M2UyZDAwMDAwMDMxMzkzYTMyNjQ2MTM0NjMzMjM5NjYzNjY0MzczMDM0MzE2NTYzNjEzNzMwNjIzNjMzMzg2MjM0MzM2NDM0MzUzNDMzMzc0MDc0Njg3MjY1NjE2NDJlNzYzMjAxZThmYjY4M2Y3ODAxMDAwMDg4NjA5ODdhNzgwMTAwMDB8MTYxNjk2NDUwOTgzMg%3d%3d",
+   "value":
+   [
+      {
+         "@odata.type": "#microsoft.graph.mailboxProtectionUnitsBulkAdditionJob",
+         "displayName" : "Mailbox-I",
+         "id":"61633878-8321-4950-bfaf-ed285bdd1461",
+         "status" : "Completed",
+         "createdBy":{
+            "application":{
+               "id":"1fec8e78-bce4-4aaf-ab1b-5451cc387264"
+            },
+            "user":{
+               "id":"845457dc-4bb2-4815-bef3-8628ebd1952e"
+            }
+         },
+         "createdDateTime":"2015-06-19T12-01-03.45Z",
+         "lastModifiedBy":{
+            "application":{
+               "id":"1fec8e78-bce4-4aaf-ab1b-5451cc387264"
+            },
+            "user":{
+               "id":"845457dc-4bb2-4815-bef3-8628ebd1952e"
+            }
+         },
+         "lastModifiedDateTime":"2015-06-19T12-01-03.45Z"
+      },
+      {
+         "@odata.type": "#microsoft.graph.mailboxProtectionUnitsBulkAdditionJob",
+         "id":"61633878-8321-4950-bfaf-ed285bdd1461",
+         "displayName" : "Mailbox-II",
+         "status" : "CompletedWithErrors",
+         "createdBy":{
+            "application":{
+               "id":"1fec8e78-bce4-4aaf-ab1b-5451cc387264"
+            },
+            "user":{
+               "id":"845457dc-4bb2-4815-bef3-8628ebd1952e"
+            }
+         },
+         "createdDateTime":"2015-06-19T12-01-03.45Z",
+         "lastModifiedBy":{
+            "application":{
+               "id":"1fec8e78-bce4-4aaf-ab1b-5451cc387264"
+            },
+            "user":{
+               "id":"845457dc-4bb2-4815-bef3-8628ebd1952e"
+            }
+         },
+         "lastModifiedDateTime":"2015-06-19T12-01-03.45Z",
+         "error":{
+          "code" : "ProtectionResourcesNotFound",
+          "message": "Errors while resolving protection resources",
+          "details": 
+              [
+                  {
+                      "code": "EmailNotFound",
+                      "message": "Email address 'test1@microsoft.com' not found in directory",
+                      "target" : "test1@microsoft.com"
+                  },
+                  {
+                      "code": "EmailNotFound",
+                      "message": "Email address 'test2@microsoft.com' not found in directory",
+                      "target" : "test2@microsoft.com"
+                  },
+                  {
+                      "code": "EmailNotFound",
+                      "message": "Email address 'test3@microsoft.com' not found in directory",
+                      "target" : "test3@microsoft.com"
+                  }
+              ]   
+          }
+      }
+   ]
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/exchangeprotectionpolicy-list-mailboxprotectionunitsbulkadditionjobs?view=graph-rest-beta&accept=text/markdown)

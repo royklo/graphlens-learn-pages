@@ -1,0 +1,119 @@
+---
+ms.date: 2024-04-04T00:00:00.0000000Z
+updated_at: 2025-07-23T10:06:00.0000000Z
+git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+---
+
+# callRecord: getDirectRoutingCalls - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph.callRecords
+
+Get a log of direct routing calls as a collection of [directRoutingLogRow](resources/callrecords-directroutinglogrow) entries.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ❌ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Not supported. | Not supported. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | CallRecords.Read.All | Not available. |
+
+## HTTP request
+
+```http
+GET /communications/callRecords/getDirectRoutingCalls(fromDateTime={fromDateTime},toDateTime={toDateTime})
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Function parameters
+
+In the request URL, provide the following query parameters with values. The following table shows the parameters that can be used with this function.
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fromDateTime | DateTimeOffset | Start of time range to query. UTC, inclusive.Time range is based on the call start time. |
+| toDateTime | DateTimeOffset | End of time range to query. UTC, exclusive. |
+
+## Response
+
+If successful, this function returns a `200 OK` response code and a collection of [directRoutingLogRow](resources/callrecords-directroutinglogrow) entries in the response body.
+
+If there are more than 1,000 entries in the date range, the body also includes an `@odata.nextLink` with a URL to query the next page of call entries. The last page in the date range doesn't have `@odata.nextLink`. For more information, see [paging Microsoft Graph data in your app](/en-us/graph/paging).
+
+## Example
+
+The following example shows getting a collection of records for direct routing calls that occurred in the specified date range. The response includes `"@odata.count": 1000` to enumerate the number of records in this first response, and `@odata.nextLink` to get records beyond the first 1,000. For readability, the response shows only a collection of one record. Assume there are more than 1,000 calls in that date range.
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+GET https://graph.microsoft.com/v1.0/communications/callRecords/getDirectRoutingCalls(fromDateTime=2019-11-01,toDateTime=2019-12-01)
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+
+{
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#Collection(microsoft.graph.callRecords.directRoutingLogRow)",
+    "@odata.count": 1000,
+    "value": [
+        {
+            "id": "9e8bba57-dc14-533a-a7dd-f0da6575eed1",
+            "correlationId": "c98e1515-a937-4b81-b8a8-3992afde64e0",
+            "userId": "db03c14b-06eb-4189-939b-7cbf3a20ba27",
+            "userPrincipalName": "richard.malk@contoso.com",
+            "userDisplayName": "Richard Malk",
+            "startDateTime": "2019-11-01T00:00:25.105Z",
+            "inviteDateTime": "2019-11-01T00:00:21.949Z",
+            "failureDateTime": "0001-01-01T00:00:00Z",
+            "endDateTime": "2019-11-01T00:00:30.105Z",
+            "duration": 5,
+            "callType": "ByotIn",
+            "successfulCall": true,
+            "callerNumber": "+12345678***",
+            "calleeNumber": "+01234567***",
+            "mediaPathLocation": "USWE",
+            "signalingLocation": "EUNO",
+            "finalSipCode": 0,
+            "callEndSubReason": 540000,
+            "finalSipCodePhrase": "BYE",
+            "trunkFullyQualifiedDomainName": "tll-audiocodes01.adatum.biz",
+            "mediaBypassEnabled": false
+        }
+    ],
+    "@odata.nextLink": "https://graph.microsoft.com/v1.0/communications/callRecords/getDirectRoutingCalls(fromDateTime=2019-11-01,toDateTime=2019-12-01)?$skip=1000"
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/callrecords-callrecord-getdirectroutingcalls?view=graph-rest-beta&accept=text/markdown)

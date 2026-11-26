@@ -1,0 +1,91 @@
+---
+ms.date: 2024-04-16T00:00:00.0000000Z
+updated_at: 2025-12-20T00:40:00.0000000Z
+git_commit_id: 7f73c8fb2dae20435f5a2c8ffa474308543ec767
+---
+
+# Get teamwork. - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Get the properties and relationships of a [teamwork](resources/teamwork) object, such as the region of the organization and whether Microsoft Teams is enabled.
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Teamwork.Read.All | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Teamwork.Read.All | Not available. |
+
+## HTTP request
+
+```http
+GET /teamwork
+```
+
+## Request headers
+
+| Header | Value |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code along with a [teamwork](resources/teamwork) object in the response body.
+
+Note
+
+- The **region** property represents the organization's or the user's region. For users with multigeo licenses, the property contains the user's region (if available). For users without multigeo licenses, the property contains the organization's region.
+- The **region** value can be any region supported by the Teams payload. The possible values are: `Americas`, `Europe and MiddleEast`, `Asia Pacific`, `UAE`, `Australia`, `Brazil`, `Canada`, `Switzerland`, `Germany`, `France`, `India`, `Japan`, `South Korea`, `Norway`, `Singapore`, `United Kingdom`, `South Africa`, `Sweden`, `Qatar`, `Poland`, `Italy`, `Israel`, `Spain`, `Mexico`, `USGov Community Cloud`, `USGov Community Cloud High`, `USGov Department of Defense`, and `China`.
+- The **locale** property represents the location that a user has selected in Microsoft Teams and it doesn't follow the Office's locale setting. A user’s locale is represented by their preferred language and country or region. For example, `en-us`. The language component follows two letter codes as defined in [ISO 639-1](https://www.iso.org/iso/home/standards/language_codes.htm), and the country component follows two letter codes as defined in [ISO 3166-1 alpha-2](https://www.iso.org/iso/country_codes.htm).
+
+## Examples
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```msgraph
+GET https://graph.microsoft.com/v1.0/teamwork
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-type: application/json
+
+{
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#teamwork",
+    "id": "teamwork",
+    "isTeamsEnabled": true,
+    "region": "Americas"
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/teamwork-get?view=graph-rest-beta&accept=text/markdown)

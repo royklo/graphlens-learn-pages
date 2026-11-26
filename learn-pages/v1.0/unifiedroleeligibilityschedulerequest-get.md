@@ -1,0 +1,116 @@
+---
+ms.date: 2024-04-04T00:00:00.0000000Z
+updated_at: 2025-11-13T10:32:00.0000000Z
+git_commit_id: b22910642f2464336204104c2a6863d4b0a7b4d9
+---
+
+# Get unifiedRoleEligibilityScheduleRequest - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+In PIM, read the details of a request for for a role eligibility request made through the [unifiedRoleEligibilityScheduleRequest](resources/unifiedroleeligibilityschedulerequest) object.
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | RoleEligibilitySchedule.ReadWrite.Directory | RoleManagement.ReadWrite.Directory |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | RoleEligibilitySchedule.ReadWrite.Directory | RoleManagement.ReadWrite.Directory |
+
+Important
+
+For delegated access using work or school accounts, the signed-in user must be assigned a supported [Microsoft Entra role](/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json) or a custom role that grants the permissions required for this operation. This operation supports the following built-in roles, which provide only the least privilege necessary:
+
+- For read operations: *Global Reader*, *Security Operator*, *Security Reader*, *Security Administrator*, or *Privileged Role Administrator*
+- For write operations: *Privileged Role Administrator*
+
+## HTTP request
+
+```http
+GET /roleManagement/directory/roleEligibilityScheduleRequests/{unifiedRoleEligibilityScheduleRequestId}
+```
+
+## Optional query parameters
+
+This method supports the `$select` and `$expand` OData query parameters to help customize the response. All supported relationships can be expanded. For general information, see [OData query parameters](/en-us/graph/query-parameters).
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and an [unifiedRoleEligibilityScheduleRequest](resources/unifiedroleeligibilityschedulerequest) object in the response body.
+
+## Examples
+
+### Request
+
+# [HTTP](#tab/http)
+```msgraph
+GET https://graph.microsoft.com/v1.0/roleManagement/directory/roleEligibilityScheduleRequests/f341269e-c926-41fa-a905-cef3b01b2a67
+```
+
+---
+
+### Response
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#roleManagement/directory/roleEligibilityScheduleRequests/$entity",
+    "id": "f341269e-c926-41fa-a905-cef3b01b2a67",
+    "status": "Revoked",
+    "createdDateTime": "2022-04-12T09:12:18.187Z",
+    "completedDateTime": null,
+    "approvalId": null,
+    "customData": null,
+    "action": "adminRemove",
+    "principalId": "071cc716-8147-4397-a5ba-b2105951cc0b",
+    "roleDefinitionId": "8424c6f0-a189-499e-bbd0-26c1753c96d4",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "isValidationOnly": false,
+    "targetScheduleId": null,
+    "justification": null,
+    "scheduleInfo": null,
+    "createdBy": {
+        "application": null,
+        "device": null,
+        "user": {
+            "displayName": null,
+            "id": "3fbd929d-8c56-4462-851e-0eb9a7b3a2a5"
+        }
+    },
+    "ticketInfo": {
+        "ticketNumber": null,
+        "ticketSystem": null
+    }
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/unifiedroleeligibilityschedulerequest-get?view=graph-rest-beta&accept=text/markdown)

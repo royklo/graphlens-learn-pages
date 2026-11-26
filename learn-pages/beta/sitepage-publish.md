@@ -1,0 +1,58 @@
+---
+ms.date: 2024-04-05T00:00:00.0000000Z
+updated_at: 2024-12-10T05:32:00.0000000Z
+git_commit_id: eade462481c2dfe62064b0ab3d82b2f346e876c2
+---
+
+# sitePage: publish - Microsoft Graph beta | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Important
+
+APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
+
+Publish the latest version of a [sitePage](resources/sitepage) resource, which makes the version of the page available to all users. If the page is checked out, check in the page and publish it. If the page is checked out to the caller of this API, the page is automatically checked in and then published.
+
+> 
+> If a page approval flow has been activated in the page library, the page is not published until the approval flow is completed.
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Files.ReadWrite | Files.ReadWrite.All, Sites.ReadWrite.All |
+| Delegated (personal Microsoft account) | Files.ReadWrite | Files.ReadWrite.All |
+| Application | Files.ReadWrite.All | Sites.ReadWrite.All |
+
+## HTTP request
+
+```http
+POST /sites/{siteId}/pages/{pageId}/microsoft.graph.sitePage/publish
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `204 No Content`. It doesn't return anything in the response body.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-1.0](https://learn.microsoft.com/en-us/graph/api/sitepage-publish?view=graph-rest-1.0&accept=text/markdown)

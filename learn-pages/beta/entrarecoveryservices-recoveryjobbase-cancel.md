@@ -1,0 +1,85 @@
+---
+ms.date: 2026-03-04T00:00:00.0000000Z
+updated_at: 2026-10-22T00:39:00.0000000Z
+git_commit_id: 1a41fe1d73e794ae4221c2a7293795d70f0674b3
+---
+
+# recoveryJobBase: cancel - Microsoft Graph beta | Microsoft Learn
+
+Namespace: microsoft.graph.entraRecoveryServices
+
+Important
+
+APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
+
+Cancel a running [recoveryJobBase](resources/entrarecoveryservices-recoveryjobbase) object (either a preview or recovery job). The job must be in a non-terminal state (`initialized`, `calculating`, `loadingData`, or `running`). After cancellation, the job status changes to `abandoned`.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ❌ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permission | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Not supported. | Not supported. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Not supported. | Not supported. |
+
+Important
+
+For delegated access using work or school accounts, the signed-in user must be assigned a supported [Microsoft Entra role](/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json) or a custom role that grants the permissions required for this operation. *Entra Backup Administrator* is the least privileged role supported for this operation.
+
+## HTTP request
+
+```http
+POST /directory/recovery/jobs/{job-id}/cancel
+```
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `202 Accepted` response code with a `Location` header pointing to the job resource.
+
+## Examples
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+POST https://graph.microsoft.com/beta/directory/recovery/jobs/3f4a6b60-7c1e-4e7c-9c7b-13f8d44b20c4/cancel
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 202 Accepted
+Location: https://graph.microsoft.com/beta/directory/recovery/jobs/3f4a6b60-7c1e-4e7c-9c7b-13f8d44b20c4
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-1.0](https://learn.microsoft.com/en-us/graph/api/entrarecoveryservices-recoveryjobbase-cancel?view=graph-rest-1.0&accept=text/markdown)

@@ -1,0 +1,120 @@
+---
+ms.date: 2024-10-23T00:00:00.0000000Z
+updated_at: 2026-01-29T00:35:00.0000000Z
+git_commit_id: 9db5e23f7be05487d20b19fa3f1200cf9683a2b4
+---
+
+# List userSources - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph.security
+
+Get a list of the [userSource](resources/security-usersource) objects associated with an [ediscoveryHoldPolicy](resources/security-ediscoveryholdpolicy).
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ❌ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | eDiscovery.Read.All | eDiscovery.ReadWrite.All |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | eDiscovery.Read.All | eDiscovery.ReadWrite.All |
+
+Important
+
+For delegated access using work or school accounts, the signed-in user must be assigned a supported [Microsoft Purview role](/en-us/purview/edisc-permissions) through one of the following options:
+
+- **eDiscovery Manager**. Allows members to view and access eDiscovery cases they create, including searching and accessing case data. However, eDiscovery Managers can only access and manage the cases they create. **This is the least privileged option for managing their own cases**.
+- **eDiscovery Administrator**. Provides all the permissions of eDiscovery Manager, plus the ability to view and access all eDiscovery cases in the organization.
+
+Additional roles that provide read access to eDiscovery cases:
+
+- **Compliance Administrator**. Includes Case Management and Compliance Search permissions.
+- **Organization Management**. Includes Case Management and Compliance Search permissions.
+- **Reviewer**. Provides read-only access to review sets within eDiscovery cases where the user is a member.
+
+The eDiscovery Manager and eDiscovery Administrator roles are part of the Microsoft Purview role groups and provide access to eDiscovery features through [role-based access control (RBAC)](/en-us/purview/edisc-permissions#rbac-roles-related-to-ediscovery).
+
+For more information about eDiscovery permissions and roles, see [Assign permissions in eDiscovery](/en-us/purview/edisc-permissions).
+
+## HTTP request
+
+```http
+GET /security/cases/ediscoveryCases/{ediscoveryCaseId}/legalHolds/{ediscoveryHoldPolicyId}/userSources
+```
+
+## Optional query parameters
+
+This method supports the `$filter`, `$orderby`, `$top`, and `$skip` OData query parameters to help customize the response. For general information, see [OData query parameters](/en-us/graph/query-parameters).
+
+## Request headers
+
+| Name | Description |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Request body
+
+Don't supply a request body for this method.
+
+## Response
+
+If successful, this method returns a `200 OK` response code and a collection of [microsoft.graph.security.userSource](resources/security-usersource) objects in the response body.
+
+## Examples
+
+### Request
+
+The following example shows a request.
+
+```http
+GET https://graph.microsoft.com/v1.0/security/cases/ediscoveryCases/b0073e4e-4184-41c6-9eb7-8c8cc3e2288b/legalholds/0053a61a3b6c42738f7606791716a22a/userSources
+```
+
+### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#security/cases/ediscoveryCases('b0073e4e-4184-41c6-9eb7-8c8cc3e2288b')/legalholds('0053a61a3b6c42738f7606791716a22a')/userSources",
+  "value": [
+    {
+      "displayName": "Alex Wilber",
+      "createdDateTime": "2022-05-23T00:58:19.0702524Z",
+      "holdStatus": "applied",
+      "id": "43434642-3137-3138-3432-374142313639",
+      "email": "AlexW@contoso.com",
+      "includedSources": "mailbox,site",
+      "siteWebUrl": "https://m365x809305-my.sharepoint.com/personal/alexw_m365x809305_onmicrosoft_com/",
+      "createdBy": {
+        "application": null,
+        "user": {
+          "id": "c25c3914-f9f7-43ee-9cba-a25377e0cec6",
+          "displayName": null
+        }
+      }
+    }
+  ]
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/security-ediscoveryholdpolicy-list-usersources?view=graph-rest-beta&accept=text/markdown)

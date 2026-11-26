@@ -1,0 +1,109 @@
+---
+ms.date: 2024-08-01T00:00:00.0000000Z
+updated_at: 2025-12-03T00:23:00.0000000Z
+git_commit_id: e8eace7fa9bfa9e7afacfe9f5dec1ba42ffd493f
+---
+
+# Create deviceComplianceUserStatus - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+> 
+> **Note:** The Microsoft Graph API for Intune requires an [active Intune license](https://go.microsoft.com/fwlink/?linkid=839381) for the tenant.
+
+Create a new [deviceComplianceUserStatus](resources/intune-deviceconfig-devicecomplianceuserstatus) object.
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [Permissions](/en-us/graph/permissions-reference).
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | DeviceManagementConfiguration.ReadWrite.All |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | DeviceManagementConfiguration.ReadWrite.All |
+
+## HTTP Request
+
+```http
+POST /deviceManagement/deviceCompliancePolicies/{deviceCompliancePolicyId}/userStatuses
+```
+
+## Request headers
+
+| Header | Value |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+| Accept | application/json |
+
+## Request body
+
+In the request body, supply a JSON representation for the deviceComplianceUserStatus object.
+
+The following table shows the properties that are required when you create the deviceComplianceUserStatus.
+
+| Property | Type | Description |
+| --- | --- | --- |
+| id | String | Key of the entity. |
+| userDisplayName | String | User name of the DevicePolicyStatus. |
+| devicesCount | Int32 | Devices count for that user. |
+| status | [complianceStatus](resources/intune-shared-compliancestatus) | Compliance status of the policy report. The possible values are: `unknown`, `notApplicable`, `compliant`, `remediated`, `nonCompliant`, `error`, `conflict`, `notAssigned`. |
+| lastReportedDateTime | DateTimeOffset | Last modified date time of the policy report. |
+| userPrincipalName | String | UserPrincipalName. |
+
+## Response
+
+If successful, this method returns a `201 Created` response code and a [deviceComplianceUserStatus](resources/intune-deviceconfig-devicecomplianceuserstatus) object in the response body.
+
+## Example
+
+### Request
+
+Here is an example of the request.
+
+```http
+POST https://graph.microsoft.com/v1.0/deviceManagement/deviceCompliancePolicies/{deviceCompliancePolicyId}/userStatuses
+Content-type: application/json
+Content-length: 287
+
+{
+  "@odata.type": "#microsoft.graph.deviceComplianceUserStatus",
+  "userDisplayName": "User Display Name value",
+  "devicesCount": 12,
+  "status": "notApplicable",
+  "lastReportedDateTime": "2017-01-01T00:00:17.7769392-08:00",
+  "userPrincipalName": "User Principal Name value"
+}
+```
+
+### Response
+
+Here is an example of the response. Note: The response object shown here may be truncated for brevity. All of the properties will be returned from an actual call.
+
+```http
+HTTP/1.1 201 Created
+Content-Type: application/json
+Content-Length: 336
+
+{
+  "@odata.type": "#microsoft.graph.deviceComplianceUserStatus",
+  "id": "a0b566cd-66cd-a0b5-cd66-b5a0cd66b5a0",
+  "userDisplayName": "User Display Name value",
+  "devicesCount": 12,
+  "status": "notApplicable",
+  "lastReportedDateTime": "2017-01-01T00:00:17.7769392-08:00",
+  "userPrincipalName": "User Principal Name value"
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/intune-deviceconfig-devicecomplianceuserstatus-create?view=graph-rest-beta&accept=text/markdown)

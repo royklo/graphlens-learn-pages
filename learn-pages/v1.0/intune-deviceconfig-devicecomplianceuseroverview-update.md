@@ -1,0 +1,115 @@
+---
+ms.date: 2024-08-01T00:00:00.0000000Z
+updated_at: 2025-11-08T00:36:00.0000000Z
+git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
+---
+
+# Update deviceComplianceUserOverview - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+> 
+> **Note:** The Microsoft Graph API for Intune requires an [active Intune license](https://go.microsoft.com/fwlink/?linkid=839381) for the tenant.
+
+Update the properties of a [deviceComplianceUserOverview](resources/intune-deviceconfig-devicecomplianceuseroverview) object.
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [Permissions](/en-us/graph/permissions-reference).
+
+| Permission type | Permissions (from least to most privileged) |
+| --- | --- |
+| Delegated (work or school account) | DeviceManagementConfiguration.ReadWrite.All |
+| Delegated (personal Microsoft account) | Not supported. |
+| Application | DeviceManagementConfiguration.ReadWrite.All |
+
+## HTTP Request
+
+```http
+PATCH /deviceManagement/deviceCompliancePolicies/{deviceCompliancePolicyId}/userStatusOverview
+```
+
+## Request headers
+
+| Header | Value |
+| --- | --- |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+| Accept | application/json |
+
+## Request body
+
+In the request body, supply a JSON representation for the [deviceComplianceUserOverview](resources/intune-deviceconfig-devicecomplianceuseroverview) object.
+
+The following table shows the properties that are required when you create the [deviceComplianceUserOverview](resources/intune-deviceconfig-devicecomplianceuseroverview).
+
+| Property | Type | Description |
+| --- | --- | --- |
+| id | String | Key of the entity. |
+| pendingCount | Int32 | Number of pending Users |
+| notApplicableCount | Int32 | Number of not applicable users |
+| successCount | Int32 | Number of succeeded Users |
+| errorCount | Int32 | Number of error Users |
+| failedCount | Int32 | Number of failed Users |
+| lastUpdateDateTime | DateTimeOffset | Last update time |
+| configurationVersion | Int32 | Version of the policy for that overview |
+
+## Response
+
+If successful, this method returns a `200 OK` response code and an updated [deviceComplianceUserOverview](resources/intune-deviceconfig-devicecomplianceuseroverview) object in the response body.
+
+## Example
+
+### Request
+
+Here is an example of the request.
+
+```http
+PATCH https://graph.microsoft.com/v1.0/deviceManagement/deviceCompliancePolicies/{deviceCompliancePolicyId}/userStatusOverview
+Content-type: application/json
+Content-length: 279
+
+{
+  "@odata.type": "#microsoft.graph.deviceComplianceUserOverview",
+  "pendingCount": 12,
+  "notApplicableCount": 2,
+  "successCount": 12,
+  "errorCount": 10,
+  "failedCount": 11,
+  "lastUpdateDateTime": "2016-12-31T23:58:21.6459442-08:00",
+  "configurationVersion": 4
+}
+```
+
+### Response
+
+Here is an example of the response. Note: The response object shown here may be truncated for brevity. All of the properties will be returned from an actual call.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 328
+
+{
+  "@odata.type": "#microsoft.graph.deviceComplianceUserOverview",
+  "id": "2d4f5bf4-5bf4-2d4f-f45b-4f2df45b4f2d",
+  "pendingCount": 12,
+  "notApplicableCount": 2,
+  "successCount": 12,
+  "errorCount": 10,
+  "failedCount": 11,
+  "lastUpdateDateTime": "2016-12-31T23:58:21.6459442-08:00",
+  "configurationVersion": 4
+}
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/intune-deviceconfig-devicecomplianceuseroverview-update?view=graph-rest-beta&accept=text/markdown)

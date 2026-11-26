@@ -1,0 +1,82 @@
+---
+ms.date: 2024-06-21T00:00:00.0000000Z
+updated_at: 2025-07-23T10:06:00.0000000Z
+git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+---
+
+# event: dismissReminder - Microsoft Graph v1.0 | Microsoft Learn
+
+Namespace: microsoft.graph
+
+Dismiss a reminder that has been triggered for an [event](resources/event) in a user [calendar](resources/calendar).
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ✅ |
+
+## Permissions
+
+Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Calendars.ReadWrite | Not available. |
+| Delegated (personal Microsoft account) | Calendars.ReadWrite | Not available. |
+| Application | Calendars.ReadWrite | Not available. |
+
+## HTTP request
+
+```http
+POST /me/events/{id}/dismissReminder
+POST /users/{id | userPrincipalName}/events/{id}/dismissReminder
+
+POST /me/calendar/events/{id}/dismissReminder
+POST /users/{id | userPrincipalName}/calendar/events/{id}/dismissReminder
+
+POST /me/calendars/{id}/events/{id}/dismissReminder
+POST /users/{id | userPrincipalName}/calendars/{id}/events/{id}/dismissReminder
+
+POST /me/calendarGroups/{id}/calendars/{id}/events/{id}/dismissReminder
+POST /users/{id | userPrincipalName}/calendarGroups/{id}/calendars/{id}/events/{id}/dismissReminder
+```
+
+## Request headers
+
+| Name | Type | Description |
+| --- | --- | --- |
+| Authorization | string | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+
+## Response
+
+If successful, this method returns `200 OK` response code. It doesn't return anything in the response body.
+
+## Example
+
+Here is an example of how to call this API.
+
+### Request
+
+The following example shows a request.
+
+# [HTTP](#tab/http)
+```http
+POST https://graph.microsoft.com/v1.0/me/events/{id}/dismissReminder
+```
+
+---
+
+### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 200 OK
+```
+
+---
+
+## Other Supported Versions
+
+- [graph-rest-beta](https://learn.microsoft.com/en-us/graph/api/event-dismissreminder?view=graph-rest-beta&accept=text/markdown)
