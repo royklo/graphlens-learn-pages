@@ -1,2 +1,4 @@
 # The normalise fixtures are compared byte for byte; raw.md keeps the CRLF endings Learn serves.
 tests/LearnScraper.Tests/Fixtures/normalise/* -text
+# The pages are stored exactly as Normalise wrote them, and GraphLens checks them by hash, so git must never convert them.
+learn-pages/** -text

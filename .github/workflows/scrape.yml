@@ -1,7 +1,9 @@
 name: Scrape Microsoft Learn
 on:
   schedule:
-    - cron: '15 0 * * *'   # done by about 01:10 UTC, before GraphLens at 02:00/03:00 UTC
+    # Usually done by about 01:00 UTC and by about 01:40 after a Learn block, before GraphLens at 02:00/03:00 UTC.
+    # GraphLens accepts a stamp up to 36 hours old, so a late or missed night only delays it.
+    - cron: '15 0 * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,6 +12,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   scrape:
+    # The job pushes to main, so a manual run from another branch must not push that branch's tree there.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     permissions:
@@ -17,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: main
           persist-credentials: false
       - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
         with:
@@ -32,4 +37,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add learn-pages
           git commit -q -m "Learn pages $(date -u +%F)"
+          # A merge to main during the scrape (about 40 minutes) would reject the push and lose the night, so the
+          # night is replayed on top of it first. The repository is public, so the pull needs no token.
+          git pull -q --rebase "https://github.com/${GITHUB_REPOSITORY}.git" main
           git push -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
