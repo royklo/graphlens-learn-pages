@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
 ---
 
 # chatMessage: undoSoftDelete - Microsoft Graph beta | Microsoft Learn
@@ -43,6 +43,14 @@ One of the following permissions is required to call this API. To learn more, in
 | Delegated (personal Microsoft account) | Not supported |
 | Application | Not supported |
 
+### Permissions for chat replies
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Chat.ReadWrite | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Not supported. | Not supported. |
+
 ## HTTP request
 
 To undo soft deletion of a **chatMessage** in a **channel**:
@@ -57,6 +65,18 @@ To undo soft deletion of a **chatMessage** in a **chat**:
 ```http
 POST /users/{userId}/chats/{chatsId}/messages/{chatMessageId}/undoSoftDelete
 ```
+
+To undo soft deletion of a reply to a message in a **chat**:
+
+```http
+POST /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/undoSoftDelete
+```
+
+Use the root message ID as `{message-id}` and the deleted reply ID as `{reply-id}`. Use the chat-scoped URL; the user-scoped reply undo-soft-delete URL isn't supported.
+
+Note
+
+Chat reply endpoints are currently supported only for bot sessions (bot conversations).
 
 ## Request headers
 
@@ -120,6 +140,26 @@ POST https://graph.microsoft.com/beta/teams/172b0cce-e65d-44ce-9a49-91d9f2e8593a
 ---
 
 #### Response
+
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 4: Restore a reply to a message in a chat
+
+The following example shows how to restore a soft-deleted reply to a message in a chat.
+
+#### Request
+
+The following example shows a request.
+
+```http
+POST https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies/1757077260000/undoSoftDelete
+```
+
+#### Response
+
+The following example shows the response.
 
 ```http
 HTTP/1.1 204 No Content

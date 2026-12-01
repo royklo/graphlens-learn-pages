@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: ae305aa39ebb3f296da2e9c713b0f72badc9e6e5
 ---
 
 # Update retentionEventType - Microsoft Graph beta | Microsoft Learn
@@ -65,12 +65,11 @@ If successful, this method returns a `200 OK` response code and an updated [micr
 ```http
 PATCH https://graph.microsoft.com/beta/security/labels/retentionLabels/{retentionLabelId}/eventType
 Content-Type: application/json
-Content-length: 199
 
 {
   "@odata.type": "#microsoft.graph.security.retentionEventType",
   "displayName": "String",
-  "description": "String",
+  "description": "String"
 }
 ```
 
@@ -87,7 +86,7 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.security.retentionEventType",
   "id": "dd689e79-9e79-dd68-799e-68dd799e68dd",
   "displayName": "String",
-  "description": "String",
+  "description": "String"
 }
 ```
 

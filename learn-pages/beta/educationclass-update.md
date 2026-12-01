@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-05-11T23:47:00.0000000Z
-git_commit_id: 53adb336f94c204292156c8ea2b7114e1663b550
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 16968f63e6301ad814fd8d9e8088f886977dbc5e
 ---
 
 # Update educationclass properties - Microsoft Graph beta | Microsoft Learn
@@ -69,18 +69,15 @@ If successful, this method returns a `200 OK` response code and an updated [educ
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/education/classes/11014
 Content-type: application/json
 
 {
   "description": "History - World History 1",
-  "displayName": "World History Level 1",
+  "displayName": "World History Level 1"
 }
 ```
-
----
 
 ### Response
 

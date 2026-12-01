@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-07-23T00:00:00.0000000Z
-updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: e3541b6190a3533077f0f9b7009d17d6bfeab853
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 005ccc256c42735ef42b0f46ede6ae9d04728a22
 ---
 
 # numberAssignment: updateNumber - Microsoft Graph beta | Microsoft Learn
@@ -12,7 +12,7 @@ Important
 
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
-This method is used to update an existing number with optional attributes. Currently supported attributes are `locationId`, `networkSiteId`, and `reverseNumberLookupOptions`.
+This method is used to update an existing number with optional attributes. Currently supported attributes are **locationId**, **networkSiteId**, and **reverseNumberLookupOptions**.
 
 ## API availability
 
@@ -68,20 +68,17 @@ If successful, this method returns a `200 OK` response code.
 
 #### Request
 
-The following example shows a request to update `locationId` of a telephone number.
+The following example shows a request to update **locationId** of a telephone number.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "locationId": "93cb8a70-b4af-41df-9928-d07607e21776",
+  "locationId": "93cb8a70-b4af-41df-9928-d07607e21776"
 }
 ```
-
----
 
 #### Response
 
@@ -98,20 +95,17 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `networkSiteId` of a telephone number.
+The following example shows a request to update **networkSiteId** of a telephone number.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "networkSiteId": "fff21455-0f84-4a6b-babd-0a9b46971a62",
+  "networkSiteId": "fff21455-0f84-4a6b-babd-0a9b46971a62"
 }
 ```
-
----
 
 #### Response
 
@@ -128,20 +122,17 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `reverseNumberLookupOptions` for telephone number associated with resource account.
+The following example shows a request to update **reverseNumberLookupOptions** for telephone number associated with resource account.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "reverseNumberLookupOptions": ["skipInternalVoip"],
+  "reverseNumberLookupOptions": ["skipInternalVoip"]
 }
 ```
-
----
 
 #### Response
 
@@ -158,20 +149,17 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `locationId` of a telephone number.
+The following example shows a request to update **locationId** of a telephone number.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "locationId": "",
+  "locationId": ""
 }
 ```
-
----
 
 #### Response
 

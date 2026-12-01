@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-08-02T00:00:00.0000000Z
-updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
 ---
 
 # List hostedContents - Microsoft Graph beta | Microsoft Learn
@@ -46,6 +46,14 @@ Note
 
 The ChannelMessage.Read.Group and ChatMessage.Read.Chat permissions use [resource-specific consent](https://aka.ms/teams-rsc).
 
+### Permissions for chat replies
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Chat.Read | Chat.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | ChatMessage.Read.Chat | ChatMessage.Read.All, Chat.Read.All, Chat.ReadWrite.All |
+
 ## HTTP request
 
 **Get hostedContents in a channel message**
@@ -61,6 +69,18 @@ GET /teams/{team-id}/channels/{channel-id}/messages/{message-id}/replies/{reply-
 GET /chats/{chat-id}/messages/{message-id}/hostedContents
 GET /users/{user-id | user-principal-name}/chats/{chat-id}/messages/{message-id}/hostedContents
 ```
+
+**List hosted content in a chat reply**
+
+```http
+GET /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/hostedContents
+```
+
+Use the root message ID as `{message-id}` and the reply ID as `{reply-id}`. To retrieve reply IDs, use [List replies](chatmessage-list-replies).
+
+Note
+
+Chat reply endpoints are currently supported only for bot sessions (bot conversations).
 
 ## Optional query parameters
 
@@ -184,7 +204,7 @@ GET https://graph.microsoft.com/beta/chats/19:2da4c29f6d7041eca70b638b43d45437@t
 The following example shows the response.
 
 > 
-> **Note:**`contentBytes` and `contentType` are always set to null.
+> **Note:** **contentBytes** and **contentType** are always set to `null`.
 
 ```http
 HTTP/1.1 200 OK
@@ -200,6 +220,38 @@ Content-type: application/json
             "contentType": null
         }
     ]
+}
+```
+
+### Example 4: List hosted content in a chat reply
+
+The following example shows how to list the hosted content items in a reply.
+
+#### Request
+
+The following example shows a request.
+
+```http
+GET https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies/1757077380000/hostedContents
+```
+
+#### Response
+
+The following example shows the response. The **contentBytes** and **contentType** properties aren't populated by this metadata request.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#Collection(chatMessageHostedContent)",
+  "value": [
+    {
+      "id": "aWQ9aW1hZ2UtMQ==",
+      "contentBytes": null,
+      "contentType": null
+    }
+  ]
 }
 ```
 

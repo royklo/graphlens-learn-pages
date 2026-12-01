@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-06-25T00:00:00.0000000Z
-updated_at: 2026-05-14T00:20:00.0000000Z
-git_commit_id: ebcc90c614c965aed201b7442bf7cc9bec8571cf
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 16968f63e6301ad814fd8d9e8088f886977dbc5e
 ---
 
 # Update educationClass - Microsoft Graph v1.0 | Microsoft Learn
@@ -68,18 +68,15 @@ If successful, this method returns a `200 OK` response code and an updated [educ
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
-PATCH https://graph.microsoft.com/v1.0/education/classes/{class-id}
+PATCH https://graph.microsoft.com/v1.0/education/classes/11014
 Content-type: application/json
 
 {
   "description": "History - World History 1",
-  "displayName": "World History Level 1",
+  "displayName": "World History Level 1"
 }
 ```
-
----
 
 ### Response
 

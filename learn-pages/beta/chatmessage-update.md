@@ -1,10 +1,12 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-04-03T00:31:00.0000000Z
-git_commit_id: 3ddf0c2a4c1c89fa313a5d6e10518986272c1e56
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
 ---
 
 # Update chatMessage - Microsoft Graph beta | Microsoft Learn
+
+Namespace: microsoft.graph
 
 Important
 
@@ -12,7 +14,7 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 Update a [chatMessage](resources/chatmessage) object.
 
-You can update all the properties of **chatMessage** in delegated permissions scenarios, except for the **policyViolation** property and read-only properties. The **policyViolation** property is the only property that can be updated in application permissions scenarios.
+You can update all the properties of **chatMessage** in delegated permissions scenarios, except for the **policyViolation** property and read-only properties. The **policyViolation** property is the only property that can be updated in application permissions scenarios, except for supported chat reply migration updates.
 
 Updating works only for chats where conversation members are Microsoft Teams users. If one of the members is using Skype, the operation fails.
 
@@ -20,7 +22,7 @@ This method doesn't support federation. Only the user in the tenant who sent the
 
 Note
 
-When used with application permissions, a [license](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-365-security-compliance-licensing-guidance#microsoft-purview-data-loss-prevention-graph-apis-for-teams-data-loss-prevention-dlp-and-for-teams-export) that includes the Microsoft Communications DLP [service plan](/en-us/azure/active-directory/enterprise-users/licensing-service-plan-reference) is required.
+Application requests that update **policyViolation** require a [license](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-365-security-compliance-licensing-guidance#microsoft-purview-data-loss-prevention-graph-apis-for-teams-data-loss-prevention-dlp-and-for-teams-export) that includes the Microsoft Communications DLP [service plan](/en-us/azure/active-directory/enterprise-users/licensing-service-plan-reference).
 
 ## API availability
 
@@ -54,6 +56,14 @@ The Group.ReadWrite.All permission is supported only for backward compatibility.
 | Delegated (personal Microsoft account) | Not supported. |
 | Application | Chat.UpdatePolicyViolation.All, Chat.ReadWrite.All |
 
+### Permissions for chat replies
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Chat.ReadWrite | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Chat.UpdatePolicyViolation.All, Teamwork.Migrate.All | Not available. |
+
 ## HTTP request
 
 To update a **chatMessage** in a **channel**:
@@ -69,6 +79,18 @@ To update a **chatMessage** in a **chat**:
 PATCH /chats/{chatThread-id}/messages/{message-id}
 ```
 
+To update a reply to a message in a **chat**:
+
+```http
+PATCH /chats/{chat-id}/messages/{message-id}/replies/{reply-id}
+```
+
+Use the root message ID as `{message-id}` and the reply ID as `{reply-id}`. Use [List replies](chatmessage-list-replies) to retrieve the reply IDs.
+
+Note
+
+Chat reply endpoints are currently supported only for bot sessions (bot conversations).
+
 ## Request headers
 
 | Name | Description |
@@ -82,9 +104,11 @@ For applications that use delegated permissions:
 
 In the request body, supply a JSON representation of a [chatMessage](resources/chatmessage) object, specifying the properties that need to be changed.
 
-For applications that use application permissions:
+For applications that use application permissions for data loss prevention (DLP) updates:
 
 In the request body, supply a JSON representation of a [chatMessage](resources/chatmessage) object, specifying only the **policyViolation** property.
+
+For chat replies, `Chat.UpdatePolicyViolation.All` permits updates to **policyViolation**, not ordinary edits to the reply body. `Teamwork.Migrate.All` permits non-DLP updates only in supported [message-migration scenarios](/en-us/graph/teams-import-messages), not normal message editing. Supply only the properties supported by the message-import flow for migration updates. Don't supply **id** or **replyToId**.
 
 ## Response
 
@@ -92,9 +116,9 @@ For applications that use delegated permissions:
 
 If successful, this method returns a `204 No Content` response.
 
-For applications that use application permissions:
+For applications that use application permissions for DLP updates:
 
-If successful, this method returns a `200 OK` response.
+If successful, this method returns a `200 OK` response. Successful chat reply updates return no response body. Non-DLP chat reply migration updates return `204 No Content`.
 
 ### Errors
 
@@ -628,6 +652,69 @@ The following example shows the response.
 
 ```http
 HTTP/1.1 204 NoContent
+```
+
+### Example 6: Edit a reply by using delegated permissions
+
+The following example shows how to update the body of a reply in a chat.
+
+#### Request
+
+The following example shows a request.
+
+```http
+PATCH https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies/1757077260000
+Content-Type: application/json
+
+{
+  "body": {
+    "contentType": "text",
+    "content": "The deployment is approved."
+  }
+}
+```
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 7: Update policy violation information by using application permissions
+
+The following example uses `Chat.UpdatePolicyViolation.All` to block access to a reply.
+
+#### Request
+
+The following example shows a request.
+
+```http
+PATCH https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies/1757077260000
+Content-Type: application/json
+
+{
+  "policyViolation": {
+    "policyTip": {
+      "generalText": "This reply contains sensitive information.",
+      "complianceUrl": "https://contoso.com/dlp-policy",
+      "matchedConditionDescriptions": [
+        "Credit Card Number"
+      ]
+    },
+    "verdictDetails": "AllowOverrideWithoutJustification,AllowFalsePositiveOverride",
+    "dlpAction": "BlockAccess"
+  }
+}
+```
+
+#### Response
+
+The following example shows the response. The response has no body.
+
+```http
+HTTP/1.1 200 OK
 ```
 
 ---

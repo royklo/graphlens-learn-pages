@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-08-15T00:32:00.0000000Z
-git_commit_id: 5d294aba8f3fde94a7ae676134078c7cc232d850
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
 ---
 
 # List messages in a chat - Microsoft Graph beta | Microsoft Learn
@@ -58,8 +58,12 @@ This method supports the following [OData query parameters](/en-us/graph/query-p
 | Name | Description |
 | --- | --- |
 | [$top](/en-us/graph/query-parameters#top-parameter) | Controls the number of items per response. Maximum allowed `$top` value is 50. |
-| [$orderby](/en-us/graph/query-parameters#orderby-parameter) | Currently supports the **lastModifiedDateTime** (default) and **createdDateTime** properties in descending order. The ascending order is currently not supported. |
+| [$orderby](/en-us/graph/query-parameters#orderby-parameter) | Currently supports the **lastModifiedDateTime** and **createdDateTime** properties in descending order. For chats that aren't threaded, **lastModifiedDateTime** is the default. The ascending order is currently not supported. |
 | [$filter](/en-us/graph/query-parameters#filter-parameter) | Sets the date range filter for the **lastModifiedDateTime** and **createdDateTime** properties. The **lastModifiedDateTime** property supports the `gt` and `lt` operators. The **createdDateTime** property supports the `lt` operator. You can only filter results if the request URL contains the `$orderby` and `$filter` query parameters configured for the same property; otherwise, the `$filter` query option is ignored. |
+
+Note
+
+For threaded (conversational) chats, messages are sorted by message ID by default, rather than message version.
 
 The other [OData query parameters](/en-us/graph/query-parameters) aren't currently supported.
 
@@ -76,6 +80,14 @@ Don't supply a request body for this method.
 ## Response
 
 If successful, this method returns a `200 OK` response code and a collection of [chatMessage](resources/chatmessage) objects in the response body.
+
+For threaded (conversational) chats, this method returns root messages rather than individual replies. To retrieve the replies to a root message, use [List replies](chatmessage-list-replies).
+
+When you order or filter threaded chat messages by **lastModifiedDateTime**, a change to a reply can cause its parent root message to be returned. The **lastModifiedDateTime** value of the root message doesn't necessarily fall within the requested filter range.
+
+If the response includes an **@odata.nextLink** property, use the complete URL to retrieve the next page. Continue until **@odata.nextLink** is absent, even if an intermediate page contains an empty **value** collection. Treat continuation tokens as opaque; don't parse or modify the `$skiptoken` value. An existing pagination sequence retains its original retrieval behavior when the chat is converted to a threaded chat. For a conversion-aware pagination sequence that started in a non-threaded chat, the service starts a fixed seven-day grace period when it first detects the conversion during pagination. Continuation tokens for that sequence expire at the end of the grace period; retrieving another page doesn't extend it. This isn't a general seven-day expiration policy for all continuation tokens.
+
+If a request returns `400 Bad Request` with an error that indicates the continuation token is invalid or expired, restart the operation from the initial request without a continuation token. Don't retry the rejected **@odata.nextLink** URL.
 
 ## Examples
 

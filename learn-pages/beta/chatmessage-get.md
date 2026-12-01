@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-10-29T00:00:00.0000000Z
-updated_at: 2026-08-15T00:32:00.0000000Z
-git_commit_id: 5d294aba8f3fde94a7ae676134078c7cc232d850
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
 ---
 
 # Get chatMessage in a channel or chat - Microsoft Graph beta | Microsoft Learn
@@ -47,6 +47,14 @@ Note
 
 The ChannelMessage.Read.Group and ChatMessage.Read.Chat permissions use [resource-specific consent](https://aka.ms/teams-rsc).
 
+### Permissions for chat replies
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Chat.Read | Chat.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | ChatMessage.Read.Chat | ChatMessage.Read.All, Chat.Read.All, Chat.ReadWrite.All |
+
 ## HTTP request
 
 **Get message in a channel**
@@ -64,9 +72,25 @@ GET /users/{user-id | user-principal-name}/chats/{chat-id}/messages/{message-id}
 GET /me/chats/{chat-id}/messages/{message-id}
 ```
 
+**Get a reply to a message in a chat**
+
+```http
+GET /chats/{chat-id}/messages/{message-id}/replies/{reply-id}
+```
+
+Use the root message ID as `{message-id}` and the ID of the reply as `{reply-id}`. To retrieve reply IDs, use [List replies to a chat message](chatmessage-list-replies).
+
+The reply must belong to the specified root message. If you specify a root message as the reply or specify a different parent message, the request returns a `400 Bad Request` error. Use the nested reply URL rather than the root-message GET URL to retrieve a reply.
+
+Note
+
+Chat reply endpoints are currently supported only for bot sessions (bot conversations).
+
 ## Optional query parameters
 
-This method doesn't support the [OData query parameters](/en-us/graph/query-parameters) to customize the response.
+For messages and channel message replies, this method doesn't support the [OData query parameters](/en-us/graph/query-parameters) to customize the response.
+
+For chat replies, this method supports `$select` to customize the response.
 
 ## Request headers
 
@@ -692,6 +716,37 @@ Content-type: application/json
   "attachments": [],
   "mentions": [],
   "reactions": []
+}
+```
+
+### Example 9: Get a reply to a message in a chat
+
+The following example shows how to retrieve a reply and selects its ID, root message ID, and body.
+
+#### Request
+
+The following example shows a request.
+
+```http
+GET https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies/1757077260000?$select=id,replyToId,body
+```
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#chats('19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2')/messages('1757077200000')/replies/$entity",
+  "id": "1757077260000",
+  "replyToId": "1757077200000",
+  "body": {
+    "contentType": "text",
+    "content": "The deployment is ready for review."
+  }
 }
 ```
 

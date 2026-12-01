@@ -1,10 +1,10 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-08-15T00:32:00.0000000Z
-git_commit_id: 5d294aba8f3fde94a7ae676134078c7cc232d850
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
 ---
 
-# List channel message replies - Microsoft Graph beta | Microsoft Learn
+# List replies - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 
@@ -12,9 +12,9 @@ Important
 
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
-List all the replies to a [message](resources/chatmessage) in a [channel](resources/channel) of a team.
+List all the replies to a [message](resources/chatmessage) in a [channel](resources/channel) of a team or in a [chat](resources/chat).
 
-This method lists only the replies of the specified message, if any. To get the message itself, call [get channel message](chatmessage-get).
+This method lists only the replies of the specified message, if any. To get the message itself, call [Get chatMessage](chatmessage-get).
 
 > 
 > **Note**: This API supports subscribing to changes (create, update, and delete) using [change notifications](resources/change-notifications-api-overview). This allows callers to subscribe and get changes in real time. For details, see [Get notifications for messages](/en-us/graph/teams-changenotifications-chatmessage).
@@ -29,6 +29,8 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
+### Permissions for channel replies
+
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
 | Delegated (work or school account) | ChannelMessage.Read.All | Group.Read.All, Group.ReadWrite.All |
@@ -37,7 +39,15 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 Note
 
-The ChannelMessage.Read.Group permission uses [resource-specific consent](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent).
+The ChannelMessage.Read.Group and ChatMessage.Read.Chat permissions use [resource-specific consent](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent).
+
+### Permissions for chat replies
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | Chat.Read | Chat.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | ChatMessage.Read.Chat | ChatMessage.Read.All, Chat.Read.All, Chat.ReadWrite.All |
 
 ## HTTP request
 
@@ -45,9 +55,25 @@ The ChannelMessage.Read.Group permission uses [resource-specific consent](/en-us
 GET /teams/{team-id}/channels/{channel-id}/messages/{message-id}/replies
 ```
 
+**List replies to a message in a chat**
+
+```http
+GET /chats/{chat-id}/messages/{message-id}/replies
+```
+
+Use the **id** of the root message as `{message-id}`.
+
+Note
+
+Chat reply endpoints are currently supported only for bot sessions (bot conversations).
+
 ## Optional query parameters
 
-You can use the [$top](/en-us/graph/query-parameters#top-parameter) query parameter to control the number of items per response. Maximum allowed `$top` value is 50. The other [OData query parameters](/en-us/graph/query-parameters) aren't currently supported.
+**For channel message replies:** You can use the [$top](/en-us/graph/query-parameters#top-parameter) query parameter to control the number of items per response. Maximum allowed `$top` value is 50. The other [OData query parameters](/en-us/graph/query-parameters) aren't currently supported for channel message replies.
+
+**For chat replies:** This method supports `$select`, `$top`, and `$skipToken`. The maximum value of `$top` is 50. For general information, see [OData query parameters](/en-us/graph/query-parameters).
+
+If the response includes **@odata.nextLink**, use the entire URL to request the next page. Don't construct or modify the skip token. Continue following **@odata.nextLink** until it's absent, even when an intermediate page has an empty **value** array.
 
 ## Request headers
 
@@ -63,11 +89,15 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and a collection of [chatmessage](resources/chatmessage) objects in the response body.
 
-## Example
+## Examples
 
-### Request
+### Example 1: List replies to a message in a channel
 
-In this example, the specified message has three replies.
+The following example shows how to list replies to a message in a channel. The specified message has three replies.
+
+#### Request
+
+The following example shows a request.
 
 # [HTTP](#tab/http)
 ```msgraph
@@ -76,7 +106,7 @@ GET https://graph.microsoft.com/beta/teams/fbe2bf47-16c8-47cf-b4a5-4b9b187c508b/
 
 ---
 
-### Response
+#### Response
 
 The following example shows the response.
 
@@ -218,6 +248,69 @@ Content-type: application/json
             "messageHistory": []
         }
     ]
+}
+```
+
+### Example 2: List replies and select their content
+
+The following example shows how to list one reply per page and selects its ID, root message ID, and body.
+
+#### Request
+
+The following example shows a request.
+
+```http
+GET https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies?$top=1&$select=id,replyToId,body
+```
+
+#### Response
+
+The following example shows the response.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#Collection(chatMessage)",
+  "@odata.nextLink": "https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies?$top=1&$select=id,replyToId,body&$skiptoken=eyJvZmZzZXQiOjF9",
+  "value": [
+    {
+      "id": "1757077260000",
+      "replyToId": "1757077200000",
+      "body": {
+        "contentType": "text",
+        "content": "The deployment is ready for review."
+      }
+    }
+  ]
+}
+```
+
+### Example 3: Continue paging after an empty page
+
+The following example shows how to request the next page by using the complete **@odata.nextLink** from the preceding response.
+
+#### Request
+
+The following example shows a request.
+
+```http
+GET https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies?$top=1&$select=id,replyToId,body&$skiptoken=eyJvZmZzZXQiOjF9
+```
+
+#### Response
+
+The following response has an empty **value** array and another **@odata.nextLink**. Request that URL to continue retrieving replies.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#Collection(chatMessage)",
+  "@odata.nextLink": "https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies?$top=1&$select=id,replyToId,body&$skiptoken=eyJvZmZzZXQiOjJ9",
+  "value": []
 }
 ```
 

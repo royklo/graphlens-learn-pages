@@ -1,14 +1,14 @@
 ---
 ms.date: 2025-07-23T00:00:00.0000000Z
-updated_at: 2026-04-15T04:41:00.0000000Z
-git_commit_id: 6aa6205757d4f15507375c60f4a442f6a2381b9a
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 005ccc256c42735ef42b0f46ede6ae9d04728a22
 ---
 
 # numberAssignment: updateNumber - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph.teamsAdministration
 
-This method is used to update an existing number with optional attributes. Currently supported attributes are `locationId`, `networkSiteId`, and `reverseNumberLookupOptions`.
+This method is used to update an existing number with optional attributes. Currently supported attributes are **locationId**, **networkSiteId**, and **reverseNumberLookupOptions**.
 
 ## API availability
 
@@ -64,20 +64,17 @@ If successful, this method returns a `200 OK` response code.
 
 #### Request
 
-The following example shows a request to update `locationId` of a telephone number.
+The following example shows a request to update **locationId** of a telephone number.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "locationId": "93cb8a70-b4af-41df-9928-d07607e21776",
+  "locationId": "93cb8a70-b4af-41df-9928-d07607e21776"
 }
 ```
-
----
 
 #### Response
 
@@ -94,20 +91,17 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `networkSiteId` of a telephone number.
+The following example shows a request to update **networkSiteId** of a telephone number.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "networkSiteId": "fff21455-0f84-4a6b-babd-0a9b46971a62",
+  "networkSiteId": "fff21455-0f84-4a6b-babd-0a9b46971a62"
 }
 ```
-
----
 
 #### Response
 
@@ -124,20 +118,17 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `reverseNumberLookupOptions` for telephone number associated with resource account.
+The following example shows a request to update **reverseNumberLookupOptions** for telephone number associated with resource account.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "reverseNumberLookupOptions": ["skipInternalVoip"],
+  "reverseNumberLookupOptions": ["skipInternalVoip"]
 }
 ```
-
----
 
 #### Response
 
@@ -154,20 +145,17 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `locationId` of a telephone number.
+The following example shows a request to update **locationId** of a telephone number.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/admin/teams/telephoneNumberManagement/numberAssignments/updateNumber
 Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "locationId": "",
+  "locationId": ""
 }
 ```
-
----
 
 #### Response
 

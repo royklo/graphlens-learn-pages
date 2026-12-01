@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-08-13T00:00:00.0000000Z
-updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 83cd078ab3548175272d85374fc42b7e58c377bd
 ---
 
 # Create question - Microsoft Graph beta | Microsoft Learn
@@ -76,11 +76,12 @@ If successful, this method returns a `201 Created` response code and either a [v
 
 ### Example 1: Add a custom registration question to a webinar registration
 
+The following example shows how to add a custom registration question to a webinar registration.
+
 #### Request
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/solutions/virtualEvents/webinars/f4b39f1c-520e-4e75-805a-4b0f2016a0c6@a1a56d21-a8a6-4a6b-97f8-ced53d30f143/registrationConfiguration/questions
 Content-Type: application/json
@@ -93,11 +94,9 @@ Content-Type: application/json
     "Software Engineer",
     "Engineer Manager",
     "Product Manager"
-  ],
+  ]
 }
 ```
-
----
 
 #### Response
 
@@ -126,18 +125,14 @@ Content-type: application/json
 
 ### Example 2: Add a predefined registration question to a webinar registration
 
+The following example shows how to add a predefined registration question to a webinar registration.
+
 #### Request
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/solutions/virtualEvents/webinars/f4b39f1c-520e-4e75-805a-4b0f2016a0c6@a1a56d21-a8a6-4a6b-97f8-ced53d30f143/registrationConfiguration/questions
-```
-
----
-
-```http
 Content-Type: application/json
 
 {

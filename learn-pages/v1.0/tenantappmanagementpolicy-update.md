@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-09-13T00:00:00.0000000Z
-updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 16968f63e6301ad814fd8d9e8088f886977dbc5e
 ---
 
 # Update tenantAppManagementPolicy - Microsoft Graph v1.0 | Microsoft Learn
@@ -76,7 +76,6 @@ If successful, this method returns a `204 No Content` response code. It doesn't 
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```msgraph
 PATCH https://graph.microsoft.com/v1.0/policies/defaultAppManagementPolicy
 Content-Type: application/json
@@ -116,13 +115,11 @@ Content-Type: application/json
                 "restrictionType": "asymmetricKeyLifetime",
                 "maxLifetime": "P30D",
                 "restrictForAppsCreatedAfterDateTime": "2015-01-01T10:37:00Z"
-            },
+            }
         ]
     }
 }
 ```
-
----
 
 ### Response
 

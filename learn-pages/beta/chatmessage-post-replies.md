@@ -1,10 +1,10 @@
 ---
 ms.date: 2024-06-22T00:00:00.0000000Z
-updated_at: 2026-05-16T16:53:00.0000000Z
-git_commit_id: 4021e4fff4ba01d4a57375faf9d983c40e413ee6
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
 ---
 
-# Send replies to a message in a channel - Microsoft Graph beta | Microsoft Learn
+# Send replies to a message in a channel or chat - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 
@@ -12,7 +12,7 @@ Important
 
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
-Send a new reply to a [chatMessage](resources/chatmessage) in a specified [channel](resources/channel).
+Send a new reply to a [chatMessage](resources/chatmessage) in a specified [channel](resources/channel) or [chat](resources/chat).
 
 > 
 > **Notes**:
@@ -31,6 +31,8 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
+### Permissions for channel replies
+
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
 | Delegated (work or school account) | ChannelMessage.Send | Group.ReadWrite.All |
@@ -42,21 +44,49 @@ Note
 - The Group.ReadWrite.All permission is supported only for backward compatibility. We recommend that you update your solutions to use an alternative permission listed in the previous table and avoid using these permissions going forward.
 - Application permissions are only supported for [migration](/en-us/microsoftteams/platform/graph-api/import-messages/import-external-messages-to-teams). In the future, Microsoft may require you or your customers to pay additional fees based on the amount of data imported.
 
+### Permissions for chat replies
+
+| Permission type | Least privileged permissions | Higher privileged permissions |
+| --- | --- | --- |
+| Delegated (work or school account) | ChatMessage.Send | Chat.ReadWrite |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Teamwork.Migrate.All | Not available. |
+
 ## HTTP request
+
+**Send a reply to a message in a channel**
 
 ```http
 POST /teams/{team-id}/channels/{channel-id}/messages/{message-id}/replies
 ```
+
+**Send a reply to a message in a chat**
+
+```http
+POST /chats/{chat-id}/messages/{message-id}/replies
+POST /users/{user-id | user-principal-name}/chats/{chat-id}/messages/{message-id}/replies
+```
+
+Use the **id** of the root message as `{message-id}`. The service sets the **replyToId** of the reply from this ID; don't supply **replyToId** in the request body.
+
+For delegated requests to the user-scoped route, the specified user must be the signed-in user. This create route doesn't imply support for user-scoped reply reads, updates, soft deletion, or restoration. Use the chat-scoped URLs for those operations.
+
+Note
+
+Chat reply endpoints are currently supported only for bot sessions (bot conversations).
 
 ## Request headers
 
 | Name | Type | Description |
 | --- | --- | --- |
 | Authorization | string | Bearer {token}. Required. Learn more about [authentication and authorization](/en-us/graph/auth/auth-concepts). |
+| Content-Type | string | application/json. Required. |
 
 ## Request body
 
 In the request body, supply a JSON representation of a [message](resources/chatmessage) object. Only the body property is mandatory. Other properties are optional.
+
+For chat replies, use **body.contentType** to specify `text` or `html`, and **body.content** for the reply content. For HTML that references inline images, include the image data in **hostedContents** and reference the `@microsoft.graph.temporaryId` of each item in the HTML. The service assigns the persisted hosted content IDs. Don't supply server-populated properties such as **id** or **replyToId**.
 
 ## Response
 
@@ -216,6 +246,123 @@ HTTP/1.1 200 OK
    "mentions":[],
    "reactions":[],
    "messageHistory": []
+}
+```
+
+### Example 3: Send a text reply
+
+The following example shows how to reply to a message in a chat.
+
+#### Request
+
+The following example shows a request.
+
+```http
+POST https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies
+Content-Type: application/json
+
+{
+  "body": {
+    "contentType": "text",
+    "content": "The deployment is ready for review."
+  }
+}
+```
+
+#### Response
+
+The following response shows selected properties of the created reply.
+
+```http
+HTTP/1.1 201 Created
+Content-Type: application/json
+
+{
+  "id": "1757077260000",
+  "replyToId": "1757077200000",
+  "body": {
+    "contentType": "text",
+    "content": "The deployment is ready for review."
+  }
+}
+```
+
+### Example 4: Send a reply by using the user-scoped URL
+
+The following example shows how to send a reply on behalf of the signed-in user.
+
+#### Request
+
+The following example shows a request.
+
+```http
+POST https://graph.microsoft.com/beta/users/8f2670f1-5d1a-4c45-8b2f-994db1139e65/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies
+Content-Type: application/json
+
+{
+  "body": {
+    "contentType": "text",
+    "content": "I reviewed the deployment plan."
+  }
+}
+```
+
+#### Response
+
+The following response shows selected properties of the created reply.
+
+```http
+HTTP/1.1 201 Created
+Content-Type: application/json
+
+{
+  "id": "1757077320000",
+  "replyToId": "1757077200000",
+  "body": {
+    "contentType": "text",
+    "content": "I reviewed the deployment plan."
+  }
+}
+```
+
+### Example 5: Send a reply with inline hosted content
+
+The following example shows how to include a PNG image in an HTML reply. The temporary ID connects the image in the HTML to the **hostedContents** item.
+
+#### Request
+
+The following example shows a request.
+
+```http
+POST https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies
+Content-Type: application/json
+
+{
+  "body": {
+    "contentType": "html",
+    "content": "<p>Here is the status image.</p><img src=\"../hostedContents/1/$value\" alt=\"Status image\">"
+  },
+  "hostedContents": [
+    {
+      "@microsoft.graph.temporaryId": "1",
+      "contentBytes": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aBv0AAAAASUVORK5CYII=",
+      "contentType": "image/png"
+    }
+  ]
+}
+```
+
+#### Response
+
+The following response shows selected properties of the created reply. To retrieve the persisted image ID, [list the hosted content for the reply](chatmessage-list-hostedcontents).
+
+```http
+HTTP/1.1 201 Created
+Content-Type: application/json
+
+{
+  "id": "1757077380000",
+  "replyToId": "1757077200000"
 }
 ```
 

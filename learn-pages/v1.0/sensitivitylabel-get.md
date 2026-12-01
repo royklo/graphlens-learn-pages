@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-04-21T00:00:00.0000000Z
-updated_at: 2026-11-26T00:40:00.0000000Z
-git_commit_id: 4e0fc72e3534046b781f28d448d9909ae7fb5b51
+updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 60d48d902827a146c67633f0a5495024f7526365
 ---
 
 # Get sensitivityLabel - Microsoft Graph v1.0 | Microsoft Learn
@@ -16,7 +16,7 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ✅ | ✅ | ❌ |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 
