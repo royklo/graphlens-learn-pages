@@ -14,21 +14,11 @@ Update the properties of a [lifecyclePolicy](resources/identitygovernance-lifecy
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
-### Agent identity policies
-
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | LifecyclePolicies-AgentId.ReadWrite.All | Not available. |
+| Delegated (work or school account) | LifecyclePolicies-AgentId.ReadWrite.All | LifecyclePolicies-Guests.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | LifecyclePolicies-AgentId.ReadWrite.All | Not available. |
-
-### Guest policies
-
-| Permission type | Least privileged permissions | Higher privileged permissions |
-| --- | --- | --- |
-| Delegated (work or school account) | LifecyclePolicies-Guests.ReadWrite.All | Not available. |
-| Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | LifecyclePolicies-Guests.ReadWrite.All | Not available. |
+| Application | LifecyclePolicies-AgentId.ReadWrite.All | LifecyclePolicies-Guests.ReadWrite.All |
 
 Important
 

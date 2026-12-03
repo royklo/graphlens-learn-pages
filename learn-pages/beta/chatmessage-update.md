@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
 # Update chatMessage - Microsoft Graph beta | Microsoft Learn
@@ -62,7 +62,7 @@ The Group.ReadWrite.All permission is supported only for backward compatibility.
 | --- | --- | --- |
 | Delegated (work or school account) | Chat.ReadWrite | Not available. |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | Chat.UpdatePolicyViolation.All, Teamwork.Migrate.All | Not available. |
+| Application | Chat.UpdatePolicyViolation.All | Teamwork.Migrate.All |
 
 ## HTTP request
 

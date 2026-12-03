@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-12-19T00:00:00.0000000Z
-updated_at: 2026-11-24T00:41:00.0000000Z
-git_commit_id: c1767d726b9b68c43ca280c570bb50c6ddd12060
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 6e01866aad220c69b7edb1e4d86b745cda8d61a8
 ---
 
 # List recurrences - Microsoft Graph v1.0 | Microsoft Learn
@@ -27,9 +27,6 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated (work or school account) | Calendars.Read | Calendars.ReadWrite |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
 | Application | Not supported. | Not supported. |
-
-> 
-> **Note:** Application permissions are supported only when using the `/users/{id}` endpoint.
 
 ## HTTP request
 

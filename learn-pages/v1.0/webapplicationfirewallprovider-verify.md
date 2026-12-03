@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-10-14T00:00:00.0000000Z
-updated_at: 2026-03-21T00:39:00.0000000Z
-git_commit_id: ac8623553c5627e7bdf1daa25d1173d60fd64d81
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 2908ecc066cc4e8290a57a1016834b9631f569e8
 ---
 
 # webApplicationFirewallProvider: verify - Microsoft Graph v1.0 | Microsoft Learn
@@ -150,16 +150,13 @@ Content-Type: application/json
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/identity/riskPrevention/webApplicationFirewallProviders/{webApplicationFirewallProviderId}/verify?$expand=provider
 
 {
-    hostName: "www.contoso.com"
+    "hostName": "www.contoso.com"
 }
 ```
-
----
 
 #### Response
 

@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
 # List replies - Microsoft Graph beta | Microsoft Learn
@@ -27,7 +27,7 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 ## Permissions
 
-Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
+The following tables show the least privileged permission or permissions required to call this API on each supported resource type. Follow [best practices](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions) to request least privileged permissions. For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
 ### Permissions for channel replies
 
@@ -47,7 +47,7 @@ The ChannelMessage.Read.Group and ChatMessage.Read.Chat permissions use [resourc
 | --- | --- | --- |
 | Delegated (work or school account) | Chat.Read | Chat.ReadWrite |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | ChatMessage.Read.Chat | ChatMessage.Read.All, Chat.Read.All, Chat.ReadWrite.All |
+| Application | ChatMessage.Read.Chat | Chat.Read.All, Chat.ReadWrite.All, ChatMessage.Read.All |
 
 ## HTTP request
 

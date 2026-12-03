@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-06-30T00:00:00.0000000Z
-updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: b8745d22086c211545221c47b883df671ef2b436
 ---
 
 # Create fileStorageContainerTypeRegistration - Microsoft Graph beta | Microsoft Learn
@@ -13,6 +13,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Create or replace a [fileStorageContainerTypeRegistration](resources/filestoragecontainertyperegistration) object. This method registers a [fileStorageContainerType](resources/filestoragecontainertype) in the tenant.
+
+For container type registration and application permission grant limits, see [SharePoint Embedded limits](/en-us/sharepoint/dev/embedded/plan/limits-calling-patterns#size-limits).
 
 For standard containers, [billing](/en-us/sharepoint/dev/embedded/administration/billing/billing) must be valid for the registration to complete successfully.
 

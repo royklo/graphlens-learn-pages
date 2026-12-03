@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-04-16T00:00:00.0000000Z
-updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
 # Create or Update qrCode - Microsoft Graph beta | Microsoft Learn
@@ -28,9 +28,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-QR.ReadWrite, UserAuthMethod-QR.ReadWrite.All, UserAuthenticationMethod.ReadWrite |
+| Delegated (work or school account) | UserAuthMethod-QR.ReadWrite | UserAuthMethod-QR.ReadWrite.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-QR.ReadWrite.All |
+| Application | UserAuthMethod-QR.ReadWrite.All | UserAuthenticationMethod.ReadWrite.All |
 
 Important
 
@@ -93,7 +93,6 @@ If successful, this method returns a `201 Created` response code and an updated 
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/users/7c4999f7-9c25-4f8e-8b84-766eb28a1b49/authentication/qrCodePinMethod/standardQRCode
 Content-Type: application/json
@@ -101,11 +100,9 @@ Content-Type: application/json
 {
   "@odata.type": "#microsoft.graph.qrCode",
   "expireDateTime": "2025-12-19T12:00:00Z",
-  "startDateTime": "2025-01-01T12:00:00Z",
+  "startDateTime": "2025-01-01T12:00:00Z"
 }
 ```
-
----
 
 ### Response
 
@@ -141,18 +138,15 @@ Content-Type: application/json
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/me/authentication/qrCodePinMethod/standardQRCode
 Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.qrCode",
-  "expireDateTime": "2025-12-01T12:00:00Z",
+  "expireDateTime": "2025-12-01T12:00:00Z"
 }
 ```
-
----
 
 ### Response
 

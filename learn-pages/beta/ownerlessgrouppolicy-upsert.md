@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-02-12T00:00:00.0000000Z
-updated_at: 2026-05-12T23:36:00.0000000Z
-git_commit_id: 63321991c228e7570eb447ad259aab21f367716b
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 19e468a3bd803addc154f0259323e7c19f346b2b
 ---
 
 # Create or update ownerlessGroupPolicy - Microsoft Graph beta | Microsoft Learn
@@ -80,11 +80,12 @@ If successful, this method returns a `200 OK` response code and an updated [owne
 
 ### Example 1: Create or update the ownerless group policy
 
+The following example shows how to create or update the ownerless group policy.
+
 #### Request
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/policies/ownerlessGroupPolicy
 Content-Type: application/json
@@ -108,12 +109,10 @@ Content-Type: application/json
   "emailInfo": {
     "senderEmailAddress": "admin@contoso.com",
     "subject": "Need your help with $Group.Name group",
-    "body": "Hi $User.DisplayName, \n\nYou'\''re receiving this email because you'\''ve been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization'\''s policy, the group requires an owner.\n\nThank you"
+    "body": "Hi $User.DisplayName, \n\nYou're receiving this email because you've been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization's policy, the group requires an owner.\n\nThank you"
   }
 }
 ```
-
----
 
 #### Response
 
@@ -139,7 +138,7 @@ Content-Type: application/json
     "@odata.type": "microsoft.graph.emailDetails",
     "senderEmailAddress": "admin@contoso.com",
     "subject": "Need your help with $Group.Name group",
-    "body": "Hi $User.DisplayName, \n\nYou'\''re receiving this email because you'\''ve been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization'\''s policy, the group requires an owner.\n\nThank you"
+    "body": "Hi $User.DisplayName, \n\nYou're receiving this email because you've been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization's policy, the group requires an owner.\n\nThank you"
   },
   "policyWebUrl": "https://contoso.com/policies/ownerless-groups",
   "targetOwners": {

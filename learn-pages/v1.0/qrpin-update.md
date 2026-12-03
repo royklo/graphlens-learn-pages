@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-03-04T00:00:00.0000000Z
-updated_at: 2026-02-13T00:35:00.0000000Z
-git_commit_id: 1235f5a3faef1fc88f501344db5a161ea03291a9
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
 # Update qrPin - Microsoft Graph v1.0 | Microsoft Learn
@@ -16,9 +16,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-QR.ReadWrite, UserAuthMethod-QR.ReadWrite.All, UserAuthenticationMethod.ReadWrite |
+| Delegated (work or school account) | UserAuthMethod-QR.ReadWrite | UserAuthMethod-QR.ReadWrite.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-QR.ReadWrite.All |
+| Application | UserAuthMethod-QR.ReadWrite.All | UserAuthenticationMethod.ReadWrite.All |
 
 Important
 
@@ -84,7 +84,7 @@ Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.qrPin",
-  "code": "09599786",
+  "code": "09599786"
 }
 ```
 

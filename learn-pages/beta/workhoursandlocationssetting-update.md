@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-12-10T00:00:00.0000000Z
-updated_at: 2026-10-03T00:46:00.0000000Z
-git_commit_id: fbe7ee229c390fedd2a2a1245b40b21221796c71
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 6e01866aad220c69b7edb1e4d86b745cda8d61a8
 ---
 
 # Update workHoursAndLocationsSetting - Microsoft Graph beta | Microsoft Learn
@@ -31,9 +31,6 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated (work or school account) | Calendars.ReadWrite | MailboxSettings.ReadWrite |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
 | Application | Not supported. | Not supported. |
-
-> 
-> **Note:** Application permissions are supported only when using the `/users/{id}` endpoint.
 
 ## HTTP request
 

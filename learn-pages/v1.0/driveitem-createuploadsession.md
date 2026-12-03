@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-10-15T00:00:00.0000000Z
-updated_at: 2026-08-11T00:43:00.0000000Z
-git_commit_id: b45fbd8922236982b1f5558996aba2ad8a6ceb0a
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 9380066ad9b924c5a49671dc5c530ddee37d7a05
 ---
 
 # driveItem: createUploadSession - Microsoft Graph v1.0 | Microsoft Learn
@@ -262,7 +262,7 @@ Content-Type: application/json
 }
 ```
 
-### Example 4: Completing a file (deferCommit is false)
+### Example 4: Completing a file (deferCommit is true)
 
 If **deferCommit** is `true`, you can explicitly complete the upload in two ways:
 

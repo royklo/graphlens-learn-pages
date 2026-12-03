@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-06-10T00:00:00.0000000Z
-updated_at: 2026-01-29T00:35:00.0000000Z
-git_commit_id: 1478bb07be9eec101dd03aefee4140e694321a15
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
 # Create custodians - Microsoft Graph v1.0 | Microsoft Learn
@@ -72,17 +72,14 @@ If successful, this method returns a `201 Created` response code and an [microso
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/security/cases/ediscoveryCases/{ediscoveryCaseId}/custodians
 Content-Type: application/json
 
 {
-    "email":"AdeleV@contoso.com",
+    "email":"AdeleV@contoso.com"
 }
 ```
-
----
 
 ### Response
 

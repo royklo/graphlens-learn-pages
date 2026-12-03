@@ -28,9 +28,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | CloudPC.Read.All | Not available. |
+| Delegated (work or school account) | CloudPC.ReadWrite.All | Not available. |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | CloudPC.Read.All | Not available. |
+| Application | CloudPC.ReadWrite.All | Not available. |
 
 ## HTTP request
 

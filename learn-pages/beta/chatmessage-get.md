@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-10-29T00:00:00.0000000Z
-updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: 63cdaa1acb68bcf9ae6fb584f6296e916c890d37
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
 # Get chatMessage in a channel or chat - Microsoft Graph beta | Microsoft Learn
@@ -53,7 +53,7 @@ The ChannelMessage.Read.Group and ChatMessage.Read.Chat permissions use [resourc
 | --- | --- | --- |
 | Delegated (work or school account) | Chat.Read | Chat.ReadWrite |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | ChatMessage.Read.Chat | ChatMessage.Read.All, Chat.Read.All, Chat.ReadWrite.All |
+| Application | ChatMessage.Read.Chat | Chat.Read.All, Chat.ReadWrite.All, ChatMessage.Read.All |
 
 ## HTTP request
 

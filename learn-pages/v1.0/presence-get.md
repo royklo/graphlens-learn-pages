@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-04T00:00:00.0000000Z
-updated_at: 2025-12-19T01:12:00.0000000Z
-git_commit_id: 01604c56c159c7844e27c349881b6f3a104c5f46
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 28736242403a674a08077ed942930171d7db38d9
 ---
 
 # Get presence - Microsoft Graph v1.0 | Microsoft Learn
@@ -81,7 +81,6 @@ GET https://graph.microsoft.com/v1.0/me/presence
 ```http
 HTTP/1.1 200 OK
 Content-Type: application/json
-Content-Length: 1574
 
 {
   "id": "fa8bf3dc-eca7-46b7-bad1-db199b62afc3",
@@ -100,9 +99,9 @@ Content-Length: 1574
 }
 ```
 
-### Example 2: Get the presence information of another user
+### Example 2: Get another user's presence using the users endpoint
 
-The following example shows how to get the presence information for another user. This operation requires the Presence.Read.All permission.
+The following example shows how to get the presence information for another user using `/users/{id}/presence`. This operation requires the `Presence.Read.All` permission.
 
 #### Request
 
@@ -118,7 +117,6 @@ GET https://graph.microsoft.com/v1.0/users/66825e03-7ef5-42da-9069-724602c31f6b/
 ```http
 HTTP/1.1 200 OK
 Content-Type: application/json
-Content-Length: 1574
 
 {
   "id": "66825e03-7ef5-42da-9069-724602c31f6b",
@@ -132,9 +130,9 @@ Content-Length: 1574
 }
 ```
 
-### Example 3: Get the presence information of another user
+### Example 3: Get another user's presence using the communications endpoint
 
-The following example shows how to get the presence information for another user. This operation requires the Presence.Read.All permission.
+The following example shows how to get the presence information for another user using `/communications/presences/{id}`. This operation requires the `Presence.Read.All` permission.
 
 #### Request
 
@@ -151,18 +149,14 @@ GET https://graph.microsoft.com/v1.0/communications/presences/dc74d9bb-6afe-433d
 HTTP/1.1 200 OK
 
 {
-  "value": [
-    {
-      "id": "dc74d9bb-6afe-433d-8eaa-e39d80d3a647",
-      "availability": "Away",
-      "activity": "BeRightBack",
-      "outOfOfficeSettings": {
-        "message": null,
-        "isOutOfOffice": false
-      },
-      "sequenceNumber": "A0129311063"
-    }
-  ]
+  "id": "dc74d9bb-6afe-433d-8eaa-e39d80d3a647",
+  "availability": "Away",
+  "activity": "BeRightBack",
+  "outOfOfficeSettings": {
+    "message": null,
+    "isOutOfOffice": false
+  },
+  "sequenceNumber": "A0129311063"
 }
 ```
 

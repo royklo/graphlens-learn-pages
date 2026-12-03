@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-08-08T00:00:00.0000000Z
-updated_at: 2026-07-29T00:35:00.0000000Z
-git_commit_id: 12a1a2fe692a496aac0bf67daad9ce97def96209
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 6fec901240ae4bf1a43a3ad52f9cb8b63da26d87
 ---
 
 # Create virtualEventWebinar - Microsoft Graph v1.0 | Microsoft Learn
@@ -68,30 +68,29 @@ If successful, this method returns a `201 Created` response code and a [virtualE
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/solutions/virtualEvents/webinars
 Content-Type: application/json
 
-{     
-    "displayName": "The Impact of Tech on Our Lives",
-    "description": {
+{
+    "displayName": "The Impact of Tech on Our Lives",
+    "description": {
       "contentType": "text",
       "content": "Discusses how technology has changed the way we communicate."
     },
-    "startDateTime": {
-      "dateTime": "2024-03-30T10:00:00", 
-      "timeZone": "Pacific Standard Time" 
+    "startDateTime": {
+      "dateTime": "2024-03-30T10:00:00", 
+      "timeZone": "Pacific Standard Time" 
     },
-    "endDateTime": {
-      "dateTime": "2024-03-30T17:00:00", 
-      "timeZone": "Pacific Standard Time" 
+    "endDateTime": {
+      "dateTime": "2024-03-30T17:00:00", 
+      "timeZone": "Pacific Standard Time" 
     },
-    "audience": "organization",
-    "coOrganizers": [
+    "audience": "organization",
+    "coOrganizers": [
       {
-        "id": "7b7e1acd-a3e0-4533-8c1d-c1a4ca0b2e2b", 
-        "tenantId": "77229959-e479-4a73-b6e0-ddac27be315c" 
+        "id": "7b7e1acd-a3e0-4533-8c1d-c1a4ca0b2e2b", 
+        "tenantId": "77229959-e479-4a73-b6e0-ddac27be315c" 
       }
     ],
     "settings": {
@@ -100,8 +99,6 @@ Content-Type: application/json
     "isRegistrationRequired": true
 }
 ```
-
----
 
 ### Response
 

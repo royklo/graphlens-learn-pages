@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-04T00:00:00.0000000Z
-updated_at: 2026-05-19T00:43:00.0000000Z
-git_commit_id: f9adaa163d2a616d8ce45266eda1b098ed1eabc9
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
 # Update educationUser - Microsoft Graph v1.0 | Microsoft Learn
@@ -87,7 +87,6 @@ If successful, this method returns a `200 OK` response code and updated [educati
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/v1.0/education/users/{user-id}
 Content-type: application/json
@@ -96,11 +95,9 @@ Content-type: application/json
   "displayName": "Rogelio Cazares",
   "givenName": "Rogelio",
   "middleName": "Fernando",
-  "surname": "Cazares",
+  "surname": "Cazares"
 }
 ```
-
----
 
 ### Response
 

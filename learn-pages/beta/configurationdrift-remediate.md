@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-11-02T00:00:00.0000000Z
-updated_at: 2026-11-17T23:31:00.0000000Z
-git_commit_id: 6758aa45bdfc35df293b7aa745c099a4219eba1d
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
 # configurationDrift: remediate - Microsoft Graph beta | Microsoft Learn
@@ -24,7 +24,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | --- | --- | --- |
 | Delegated (work or school account) | ConfigurationMonitoring.ReadWrite.All | Not available. |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | Not supported. | Not supported. |
+| Application | ConfigurationMonitoring.ReadWrite.All | Not available. |
 
 Remediation supports delegated permissions only. In addition to the calling app's delegated `ConfigurationMonitoring.ReadWrite.All` permission, the TCM service principal needs delegated permissions for the target workload, and the signed-in user needs the appropriate resource-management role. See [Set up permissions for remediation and applyOnce](/en-us/graph/utcm-authentication-setup#set-up-permissions-for-remediation-and-applyonce-preview).
 

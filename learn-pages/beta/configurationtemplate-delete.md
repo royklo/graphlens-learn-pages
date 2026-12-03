@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-11-02T00:00:00.0000000Z
-updated_at: 2026-11-24T00:41:00.0000000Z
-git_commit_id: c1767d726b9b68c43ca280c570bb50c6ddd12060
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
 # Delete configurationTemplate - Microsoft Graph beta | Microsoft Learn

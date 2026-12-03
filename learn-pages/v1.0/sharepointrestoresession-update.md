@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-09-30T00:00:00.0000000Z
-updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: b9941239d498cda2c3339737a475772d648bdc95
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 4eeccb563cfcf0c25b63bd8319b4e7529e33a95c
 ---
 
 # Update sharePointRestoreSession - Microsoft Graph v1.0 | Microsoft Learn
@@ -67,6 +67,8 @@ For a list of possible error responses, see [Backup Storage API error responses]
 
 ### Example 1: Update a standard restore session
 
+The following example shows a request that creates a new site restore artifact and adds it to the restore session.
+
 #### Request
 
 The following example shows a request.
@@ -79,7 +81,7 @@ Content-Type: application/json
   "policyId": "99999999-aaaa-bbbb-cccc-dddddddddddd",
   "siteRestoreArtifacts@delta": [
     {
-      "restorePoint": { "id": "1b014d8c-71fe-4d00-a01a-31850bc5b32c" }, //Create a new site restore artifact and add it under the Restore Session.
+      "restorePoint": { "id": "1b014d8c-71fe-4d00-a01a-31850bc5b32c" },
       "destinationType": "new"
     },
     {

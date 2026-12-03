@@ -1,14 +1,14 @@
 ---
 ms.date: 2025-11-12T00:00:00.0000000Z
-updated_at: 2026-03-21T00:39:00.0000000Z
-git_commit_id: ac8623553c5627e7bdf1daa25d1173d60fd64d81
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: b8745d22086c211545221c47b883df671ef2b436
 ---
 
 # Create fileStorageContainerType - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 
-Create a new [fileStorageContainerType](resources/filestoragecontainertype) in the owning tenant. The number of container types in a tenant is [limited](/en-us/sharepoint/dev/embedded/development/limits-calling).
+Create a new [fileStorageContainerType](resources/filestoragecontainertype) in the owning tenant. The number of container types in a tenant is [limited](/en-us/sharepoint/dev/embedded/plan/limits-calling-patterns#size-limits).
 
 Important
 

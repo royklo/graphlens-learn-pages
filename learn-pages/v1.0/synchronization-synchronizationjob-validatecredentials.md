@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-08-13T00:00:00.0000000Z
-updated_at: 2026-07-03T00:37:00.0000000Z
-git_commit_id: 2c24426c4f536be26be202ec7b5b4faaa9833683
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 2908ecc066cc4e8290a57a1016834b9631f569e8
 ---
 
 # synchronizationJob: validateCredentials - Microsoft Graph v1.0 | Microsoft Learn
@@ -66,20 +66,17 @@ If validation is successful, this method returns a `204, No Content` response co
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/servicePrincipals/{id}/synchronization/jobs/{id}/validateCredentials
 Content-type: application/json
 
 { 
-    credentials: [ 
-        { key: "UserName", value: "user@domain.com" },
-        { key: "Password", value: "password-value" }
+    "credentials": [ 
+        { "key": "UserName", "value": "user@domain.com" },
+        { "key": "Password", "value": "password-value" }
     ]
 }
 ```
-
----
 
 ### Response
 

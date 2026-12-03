@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-03-21T00:39:00.0000000Z
-git_commit_id: ac8623553c5627e7bdf1daa25d1173d60fd64d81
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 28736242403a674a08077ed942930171d7db38d9
 ---
 
 # Get presence - Microsoft Graph beta | Microsoft Learn
@@ -84,7 +84,6 @@ GET https://graph.microsoft.com/beta/me/presence
 ```http
 HTTP/1.1 200 OK
 Content-Type: application/json
-Content-Length: 1574
 
 {
   "id": "fa8bf3dc-eca7-46b7-bad1-db199b62afc3",
@@ -103,9 +102,9 @@ Content-Length: 1574
 }
 ```
 
-### Example 2: Get the presence information of another user
+### Example 2: Get another user's presence using the users endpoint
 
-The following example shows how to get the presence information for another user. This operation requires the Presence.Read.All permission.
+The following example shows how to get the presence information for another user using `/users/{id}/presence`. This operation requires the `Presence.Read.All` permission.
 
 #### Request
 
@@ -121,7 +120,6 @@ GET https://graph.microsoft.com/beta/users/66825e03-7ef5-42da-9069-724602c31f6b/
 ```http
 HTTP/1.1 200 OK
 Content-Type: application/json
-Content-Length: 1574
 
 {
   "id": "66825e03-7ef5-42da-9069-724602c31f6b",
@@ -135,9 +133,9 @@ Content-Length: 1574
 }
 ```
 
-### Example 3: Get the presence information of another user
+### Example 3: Get another user's presence using the communications endpoint
 
-The following example shows how to get the presence information for another user. This operation requires the Presence.Read.All permission.
+The following example shows how to get the presence information for another user using `/communications/presences/{id}`. This operation requires the `Presence.Read.All` permission.
 
 #### Request
 

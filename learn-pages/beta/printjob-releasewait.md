@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-08-05T00:00:00.0000000Z
-updated_at: 2026-11-24T00:41:00.0000000Z
-git_commit_id: c1767d726b9b68c43ca280c570bb50c6ddd12060
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
 # printJob: releaseWait - Microsoft Graph beta | Microsoft Learn
@@ -26,11 +26,11 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
-| Permission type | Least privileged permission | Higher privileged permissions |
+| Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
 | Delegated (work or school account) | PrintJob.ReadBasic | PrintJob.Read, PrintJob.Read.All, PrintJob.ReadBasic.All, PrintJob.ReadWrite, PrintJob.ReadWrite.All, PrintJob.ReadWriteBasic, PrintJob.ReadWriteBasic.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | Not supported. | Not supported. |
+| Application | PrintJob.ReadBasic.All | PrintJob.Read.All, PrintJob.ReadWrite.All, PrintJob.ReadWriteBasic.All |
 
 ## HTTP request
 

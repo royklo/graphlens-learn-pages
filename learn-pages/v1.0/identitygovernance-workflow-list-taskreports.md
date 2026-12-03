@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-04T00:00:00.0000000Z
-updated_at: 2026-02-06T20:02:00.0000000Z
-git_commit_id: 3e46064b965650a60a7ee664b258c55234d5f1f9
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: d0e0afb0cca6cbaf3021a0cec13dd4d0cbf30a29
 ---
 
 # List taskReports - Microsoft Graph v1.0 | Microsoft Learn
@@ -57,6 +57,8 @@ If successful, this method returns a `200 OK` response code and a collection of 
 ## Examples
 
 ### Example 1: List the task reports for a workflow
+
+The following example lists the task reports for a workflow.
 
 #### Request
 
@@ -136,18 +138,17 @@ Content-Type: application/json
 }
 ```
 
-### Example 2: List the task reports for a workflow
+### Example 2: List task reports with selected properties
+
+The following example uses `$select` to specify the properties returned for each task report.
 
 #### Request
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
-GET https://graph.microsoft.com/v1.0/identityGovernance/lifecycleWorkflows/workflows/15239232-66ed-445b-8292-2f5bbb2eb833/taskReports?$select=id,failedUsersCount,processingStatus,successfulUsersCount,totalUsersCount,unprocessedUsersCount,taskDefinition,taskProcessingResults
+GET https://graph.microsoft.com/v1.0/identityGovernance/lifecycleWorkflows/workflows/15239232-66ed-445b-8292-2f5bbb2eb833/taskReports?$select=id,failedUsersCount,processingStatus,successfulUsersCount,totalUsersCount,unprocessedUsersCount
 ```
-
----
 
 #### Response
 
@@ -161,7 +162,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identityGovernance/lifecycleWorkflows/workflows('15239232-66ed-445b-8292-2f5bbb2eb833')/taskReports(id,failedUsersCount,processingStatus,successfulUsersCount,totalUsersCount,unprocessedUsersCount,taskDefinition,taskProcessingResults)",
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identityGovernance/lifecycleWorkflows/workflows('15239232-66ed-445b-8292-2f5bbb2eb833')/taskReports(id,failedUsersCount,processingStatus,successfulUsersCount,totalUsersCount,unprocessedUsersCount)",
     "value": [
         {
             "id": "443c7611-45df-48c0-bf5e-dc6068c402f0",
