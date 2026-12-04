@@ -1,7 +1,7 @@
 ---
 ms.date: 2025-06-23T00:00:00.0000000Z
-updated_at: 2025-12-16T03:36:00.0000000Z
-git_commit_id: b29e237ff6cdb0da0e2ba186c1718188b2a8845d
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
 # Update certificateBasedAuthPki - Microsoft Graph v1.0 | Microsoft Learn
@@ -66,17 +66,14 @@ If successful, this method returns a `200 OK` response code and an updated [cert
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/v1.0/directory/publicKeyInfrastructure/certificateBasedAuthConfigurations/{certificateBasedAuthPkiId}
 Content-Type: application/json
 
 {
-  "displayName": "Contoso PKI",
+  "displayName": "Contoso PKI"
 }
 ```
-
----
 
 ### Response
 

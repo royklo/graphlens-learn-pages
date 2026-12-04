@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-08-16T00:00:00.0000000Z
-updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
 # Update authenticationEventsFlow - Microsoft Graph v1.0 | Microsoft Learn
@@ -78,18 +78,15 @@ If successful, this method returns a `204 No Content` response code. If unsucces
 
 The following example shows a request that updates the display name of a specific external identities user flow.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/v1.0/identity/authenticationEventsFlows/0313cc37-d421-421d-857b-87804d61e33e
 Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.externalUsersSelfServiceSignUpEventsFlow",
-  "displayName": "New user flow description",
+  "displayName": "New user flow description"
 }
 ```
-
----
 
 #### Response
 
