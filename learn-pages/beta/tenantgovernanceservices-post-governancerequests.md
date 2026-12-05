@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-03-10T00:00:00.0000000Z
-updated_at: 2026-09-25T00:35:00.0000000Z
-git_commit_id: 62e6da2d5f8651cbdc81c9a5a92a48ba7fd1108d
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 5e428335192cd8f652c35218c84409b188f3dc52
 ---
 
 # Create governanceRequest - Microsoft Graph beta | Microsoft Learn
@@ -12,7 +12,7 @@ Important
 
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
-Create a new [governanceRequest](resources/tenantgovernanceservices-governancerequest) to establish a governance relationship with a governed tenant. The governed tenant can then accept or reject the request.
+Create a [governanceRequest](resources/tenantgovernanceservices-governancerequest) to establish a governance relationship with a governed tenant or request renewal of an active relationship. The governed tenant can then [accept or reject the request](tenantgovernanceservices-governancerequest-update).
 
 ## API availability
 
@@ -62,6 +62,7 @@ You can specify the following properties when creating a **governanceRequest**.
 | --- | --- | --- |
 | governedTenantId | String | The Microsoft Entra tenant ID of the governed tenant. Required. |
 | governancePolicyTemplate@odata.bind | [microsoft.graph.tenantGovernancePolicyTemplate](resources/tenantgovernanceservices-tenantgovernancepolicytemplate) | Provide the governance policy template ID that is used to generate the `policySnapshot`. Required. |
+| requestType | [governanceRequestType](resources/enums-tenantgovernanceservices#governancerequesttype-values) | The type of request. Optional. If omitted, defaults to `initial`. Specify `renewal` to renew the active relationship between the governing and governed tenants. Don't send `null`. |
 
 ## Response
 
@@ -71,7 +72,7 @@ If successful, this method returns a `201 Created` response code and a [microsof
 
 ### Request
 
-The following example shows a request.
+The following example shows how the governing tenant requests renewal of an active governance relationship.
 
 # [HTTP](#tab/http)
 ```http
@@ -80,6 +81,7 @@ Content-Type: application/json
 
 {
   "governedTenantId": "bbbbcccc-1111-dddd-2222-eeee3333ffff",
+  "requestType": "renewal",
   "governancePolicyTemplate@odata.bind": "https://graph.microsoft.com/beta/directory/tenantGovernance/governancePolicyTemplates/d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4"
 }
 ```
@@ -106,9 +108,11 @@ Content-Type: application/json
   "governedTenantName": "Fabrikam",
   "expirationDateTime": "2025-09-17T02:36:22.714163Z",
   "requestDateTime": "2025-09-03T02:36:22.7141627Z",
+  "requestType": "renewal",
   "status": "pending",
   "policySnapshot": {
       "policyId": "d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4",
+      "relationshipLifetimeInDays": 365,
       "multiTenantApplicationsToProvision": [
       {
           "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",

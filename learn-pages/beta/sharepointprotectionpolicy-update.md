@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-08-26T00:00:00.0000000Z
-updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: 4d3c711bbb677f1a2f78296af529485e568b9c98
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 2f154294cb1f0af54d939c8fd5515b0ac17cf538
 ---
 
 # Update sharePointProtectionPolicy - Microsoft Graph beta | Microsoft Learn
@@ -72,13 +72,12 @@ For a list of possible error responses, see [Backup Storage API error responses]
 
 ### Example 1: Add or remove protection units
 
-The following example shows how to add or remove protection units from the policy.
+The following example shows how to add new [siteProtectionUnit](resources/siteprotectionunit) objects to the policy or remove existing ones.
 
 #### Request
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/solutions/backupRestore/sharePointProtectionPolicies/845457dc-4bb2-4815-bef3-8628ebd1952e
 Content-Type: application/json
@@ -87,7 +86,7 @@ Content-Type: application/json
   "displayName": "SharePoint Policy - Inadvertent data loss",
   "siteProtectionUnits@delta": [
     {
-      "siteId": "contoso.sharepoint.com,bf6fb551-d508-4946-a439-b2a6154fc1d9,65a04b8b-1f44-442b-a1fc-9e5852fb946c" //Create a new siteProtectionUnit.
+      "siteId": "contoso.sharepoint.com,bf6fb551-d508-4946-a439-b2a6154fc1d9,65a04b8b-1f44-442b-a1fc-9e5852fb946c"
     },
     {
       "siteId": "contoso.sharepoint.com,d9ecf079-9b13-4376-ac5d-f242dda55626,746dbcc1-fa2b-4120-b657-2670bae5bb6f"
@@ -119,8 +118,6 @@ Content-Type: application/json
   ]
 }
 ```
-
----
 
 #### Response
 

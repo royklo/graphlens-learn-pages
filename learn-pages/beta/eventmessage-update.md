@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-06-22T00:00:00.0000000Z
-updated_at: 2026-05-19T23:46:00.0000000Z
-git_commit_id: d97d0c66ef158fbf8dacee692828264c9b1ede1d
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 2b6c50ff23fbd53bb8042147860d7f4423021dc7
 ---
 
 # Update eventMessage - Microsoft Graph beta | Microsoft Learn
@@ -70,17 +70,14 @@ If successful, this method returns a `200 OK` response code and updated [eventMe
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/me/messages/{id}
 Content-type: application/json
 
 {
-  "isRead": "true",
+  "isRead": "true"
 }
 ```
-
----
 
 ### Response
 

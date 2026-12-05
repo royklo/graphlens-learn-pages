@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-07-31T00:00:00.0000000Z
-updated_at: 2025-12-03T00:23:00.0000000Z
-git_commit_id: e8eace7fa9bfa9e7afacfe9f5dec1ba42ffd493f
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 2b6c50ff23fbd53bb8042147860d7f4423021dc7
 ---
 
 # Update emailAuthenticationMethodConfiguration - Microsoft Graph beta | Microsoft Learn
@@ -70,18 +70,15 @@ If successful, this method returns a `204 No Content` response code. It doesn't 
 
 ### Request
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/email
 Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.emailAuthenticationMethodConfiguration",
-  "allowExternalIdToUseEmailOtp": "disabled",
+  "allowExternalIdToUseEmailOtp": "disabled"
 }
 ```
-
----
 
 ### Response
 

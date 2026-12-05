@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-03-10T00:00:00.0000000Z
-updated_at: 2026-09-25T00:35:00.0000000Z
-git_commit_id: 62e6da2d5f8651cbdc81c9a5a92a48ba7fd1108d
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 5e428335192cd8f652c35218c84409b188f3dc52
 ---
 
 # Update governanceRequest - Microsoft Graph beta | Microsoft Learn
@@ -13,6 +13,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Update the **status** property of a [governanceRequest](resources/tenantgovernanceservices-governancerequest) to accept or reject the governance request. Only the governed tenant can update the request status.
+
+Accepting an initial request creates a governance relationship. Accepting a renewal request renews the existing relationship. If the policy defines a lifetime, the relationship expiration is calculated from the time of acceptance, not the previous expiration. To read the expiration, [get the governance relationship](tenantgovernanceservices-governancerelationship-get).
 
 ## API availability
 
@@ -67,7 +69,7 @@ If successful, this method returns a `200 OK` response code and an updated [micr
 
 ### Request
 
-The following example shows a request.
+The following example shows how the governed tenant accepts the [renewal request](tenantgovernanceservices-post-governancerequests).
 
 # [HTTP](#tab/http)
 ```http
@@ -101,9 +103,11 @@ Content-Type: application/json
   "governedTenantName": "Fabrikam",
   "expirationDateTime": "2025-09-17T02:36:22.714163Z",
   "requestDateTime": "2025-09-03T02:36:22.7141627Z",
-  "status": "pending",
+  "requestType": "renewal",
+  "status": "accepted",
   "policySnapshot": {
       "policyId": "d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4",
+      "relationshipLifetimeInDays": 365,
       "multiTenantApplicationsToProvision": [
       {
           "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",

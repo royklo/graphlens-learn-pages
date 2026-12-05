@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-06-03T09:03:00.0000000Z
-git_commit_id: c70bfb7c359395e92308b168b1e661fe5be69df2
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 2b6c50ff23fbd53bb8042147860d7f4423021dc7
 ---
 
 # Create authorityTemplate - Microsoft Graph beta | Microsoft Learn
@@ -65,18 +65,15 @@ If successful, this method returns a `201 Created` response code and a [microsof
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/security/labels/authorities
 Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.security.authorityTemplate",
-  "displayName": "Business",
+  "displayName": "Business"
 }
 ```
-
----
 
 ### Response
 

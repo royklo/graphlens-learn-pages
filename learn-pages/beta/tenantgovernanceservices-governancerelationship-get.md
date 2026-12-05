@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-03-10T00:00:00.0000000Z
-updated_at: 2026-09-25T00:35:00.0000000Z
-git_commit_id: 62e6da2d5f8651cbdc81c9a5a92a48ba7fd1108d
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 5e428335192cd8f652c35218c84409b188f3dc52
 ---
 
 # Get governanceRelationship - Microsoft Graph beta | Microsoft Learn
@@ -94,6 +94,7 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.governanceRelationship",
   "createdType": "approvedByAdmin",
   "creationDateTime": "2025-09-11T17:07:41.2019694Z",
+  "expirationDateTime": "2026-09-11T17:07:41.2019694Z",
   "id": "aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb",
   "status": "Active",
   "governingTenantId": "aaaabbbb-0000-cccc-1111-dddd2222eeee",
@@ -102,6 +103,7 @@ Content-Type: application/json
   "governedTenantName": "Fabrikam",
   "policySnapshot": {
       "policyId": "d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4",
+      "relationshipLifetimeInDays": 365,
       "multiTenantApplicationsToProvision": [
       {
           "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",

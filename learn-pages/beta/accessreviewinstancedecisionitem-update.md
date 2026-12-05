@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-04-05T00:00:00.0000000Z
-updated_at: 2026-03-21T00:39:00.0000000Z
-git_commit_id: ac8623553c5627e7bdf1daa25d1173d60fd64d81
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 2b6c50ff23fbd53bb8042147860d7f4423021dc7
 ---
 
 # Update accessReviewInstanceDecisionItem - Microsoft Graph beta | Microsoft Learn
@@ -85,18 +85,15 @@ If successful, this method returns a `204 No Content` response code and no respo
 
 The following is an example of a decision to approve access for a user.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/identityGovernance/accessReviews/definitions/5eac5a70-7cd7-4f20-92b0-f9dba70dd7f0/instances/6444d4fd-ab55-4608-8cf9-c6702d172bcc/stages/9458f255-dff2-4d86-9a05-69438f49d7f8/decisions/e6cafba0-cbf0-4748-8868-0810c7f4cc06
 Content-Type: application/json
 
 {
   "decision": "Approve",
-  "justification": "This person is still on my team",
+  "justification": "This person is still on my team"
 }
 ```
-
----
 
 #### Response
 
@@ -108,18 +105,15 @@ HTTP/1.1 202 Accepted
 
 #### Request
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/identityGovernance/accessReviews/definitions/5eac5a70-7cd7-4f20-92b0-f9dba70dd7f0/instances/6444d4fd-ab55-4608-8cf9-c6702d172bcc/stages/9458f255-dff2-4d86-9a05-69438f49d7f8/decisions/e6cafba0-cbf0-4748-8868-0810c7f4cc06
 Content-Type: application/json
 
 {
   "decision": "Approve",
-  "justification": "This person is still on my team",
+  "justification": "This person is still on my team"
 }
 ```
-
----
 
 #### Response
 
@@ -133,18 +127,15 @@ HTTP/1.1 202 Accepted
 
 The following is an example of updating the applyResult on a BYOD decision.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/beta/identityGovernance/accessReviews/definitions/5eac5a70-7cd7-4f20-92b0-f9dba70dd7f0/instances/6444d4fd-ab55-4608-8cf9-c6702d172bcc/decisions/e6cafba0-cbf0-4748-8868-0810c7f4cc06
 Content-Type: application/json
 
 {
   "applyResult": "AppliedSuccessfully",
-  "applyDescription": "Completed by John Doe",
+  "applyDescription": "Completed by John Doe"
 }
 ```
-
----
 
 #### Response
 

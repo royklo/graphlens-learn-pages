@@ -1,7 +1,7 @@
 ---
 ms.date: 2026-03-10T00:00:00.0000000Z
-updated_at: 2026-09-25T00:35:00.0000000Z
-git_commit_id: 62e6da2d5f8651cbdc81c9a5a92a48ba7fd1108d
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 5e428335192cd8f652c35218c84409b188f3dc52
 ---
 
 # Update tenantGovernancePolicyTemplate - Microsoft Graph beta | Microsoft Learn
@@ -65,6 +65,7 @@ The following table specifies the properties that can be updated.
 | description | String | A description of the policy template. |
 | multiTenantApplicationsToProvision | [microsoft.graph.multiTenantApplicationsToProvision](resources/tenantgovernanceservices-multitenantapplicationstoprovision) collection | A collection of multitenant applications to be provisioned in the governed tenant when the governance relationship is established. |
 | delegatedAdministrationRoleAssignments | [microsoft.graph.delegatedAdministrationRoleAssignment](resources/tenantgovernanceservices-delegatedadministrationroleassignment) collection | A collection of delegated administration role assignments to be applied in the governed tenant when the governance relationship is established. |
+| relationshipLifetimeInDays | Int32 | The relationship lifetime in whole days, from 1 through 730, inclusive. |
 
 ## Response
 
@@ -84,6 +85,7 @@ PATCH https://graph.microsoft.com/beta/directory/tenantGovernance/governancePoli
 Content-Type: application/json
 
 {
+  "relationshipLifetimeInDays": 365,
   "multiTenantApplicationsToProvision": [
     {
         "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",
@@ -142,6 +144,7 @@ Content-Type: application/json
   "id": "aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb",
   "displayName": "Monitor Entra resource configurations",
   "description": "Grants Global reader and provisions a custom multi-tenant application to monitor conditional access policies",
+  "relationshipLifetimeInDays": 365,
   "createdDateTime": "2026-03-06T22:29:00.2110638Z",
   "lastModifiedDateTime": "2026-03-06T22:29:00.2110638Z",
   "version": "1.0",

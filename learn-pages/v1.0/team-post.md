@@ -1,7 +1,7 @@
 ---
 ms.date: 2024-06-10T00:00:00.0000000Z
-updated_at: 2026-05-14T00:20:00.0000000Z
-git_commit_id: 90b4773e1dd61222be4e5feea3cfeeb162115c9f
+updated_at: 2026-12-05T00:41:00.0000000Z
+git_commit_id: 2b6c50ff23fbd53bb8042147860d7f4423021dc7
 ---
 
 # Create team - Microsoft Graph v1.0 | Microsoft Learn
@@ -64,7 +64,6 @@ Here's an example of a minimal request. By omitting other properties, the client
 
 #### Request
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/teams
 Content-Type: application/json
@@ -73,11 +72,9 @@ Content-Type: application/json
   "template@odata.bind": "https://graph.microsoft.com/v1.0/teamsTemplates('standard')",
   "displayName": "My Sample Team",
   "description": "My sample team’s description",
-  "firstChannelName": "My first channel of the sample team",
+  "firstChannelName": "My first channel of the sample team"
 }
 ```
-
----
 
 #### Response
 
