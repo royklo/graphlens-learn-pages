@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-22T00:00:00.0000000Z
 updated_at: 2025-11-12T10:44:00.0000000Z
-git_commit_id: 06927e71c3023ceeb351caffa150ba3f29f06249
 ---
 
-# Update sensorCandidateActivationConfiguration - Microsoft Graph v1.0 | Microsoft Learn
+# Update sensorCandidateActivationConfiguration - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

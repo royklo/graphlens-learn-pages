@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-12-18T00:39:00.0000000Z
-git_commit_id: 1d4ae299cabcacaa3bd6892b43b0f625babfa722
 ---
 
-# agentIdentityBlueprint: unsetVerifiedPublisher - Microsoft Graph beta | Microsoft Learn
+# agentIdentityBlueprint: unsetVerifiedPublisher - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 25ae82857cbf32d1dd8d14017139b555918951f0
 ---
 
-# Get countriesRegions - Microsoft Graph beta | Microsoft Learn
+# Get countriesRegions - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

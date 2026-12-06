@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-18T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 03c546b221468a1302801bd4c7f4c20b8ab068c5
 ---
 
-# openShiftChangeRequest: decline - Microsoft Graph v1.0 | Microsoft Learn
+# openShiftChangeRequest: decline - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

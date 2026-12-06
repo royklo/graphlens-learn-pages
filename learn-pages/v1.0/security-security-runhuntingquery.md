@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-02T00:00:00.0000000Z
 updated_at: 2026-08-18T00:35:00.0000000Z
-git_commit_id: d8bf1aa732c85c8014025314500602bb59e6f94e
 ---
 
-# security: runHuntingQuery - Microsoft Graph v1.0 | Microsoft Learn
+# security: runHuntingQuery - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-08-12T01:50:00.0000000Z
-git_commit_id: 98fc099e6f38f1ea9c13fef6ee83d1a90ab71699
 ---
 
-# cloudCommunications: getPresencesByUserId - Microsoft Graph v1.0 | Microsoft Learn
+# cloudCommunications: getPresencesByUserId - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -74,7 +72,8 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/communications/getPresencesByUserId
 Content-Type: application/json
 
-{"ids": ["fa8bf3dc-eca7-46b7-bad1-db199b62afc3", "66825e03-7ef5-42da-9069-724602c31f6b"]
+{
+	"ids": ["fa8bf3dc-eca7-46b7-bad1-db199b62afc3", "66825e03-7ef5-42da-9069-724602c31f6b"]
 }
 ```
 

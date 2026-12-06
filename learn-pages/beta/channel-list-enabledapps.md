@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-14T00:00:00.0000000Z
 updated_at: 2026-04-03T00:31:00.0000000Z
-git_commit_id: dca2adc7cdbbf4267a84787473164ca12131c07f
 ---
 
-# List enabledApps - Microsoft Graph beta | Microsoft Learn
+# List enabledApps - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

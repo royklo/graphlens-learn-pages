@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2025-12-16T23:23:00.0000000Z
-git_commit_id: dabd40b20981fd773eeb01e9c564c234b08b4222
 ---
 
-# Remove app from team - Microsoft Graph v1.0 | Microsoft Learn
+# Remove app from team - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

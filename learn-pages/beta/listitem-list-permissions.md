@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-02T00:00:00.0000000Z
 updated_at: 2026-10-01T14:44:00.0000000Z
-git_commit_id: 2f1f48045aa7bad94a145b4f23163831693af988
 ---
 
-# List permissions on a listItem - Microsoft Graph beta | Microsoft Learn
+# List permissions on a listItem - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

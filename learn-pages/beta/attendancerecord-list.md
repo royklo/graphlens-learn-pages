@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-18T00:00:00.0000000Z
 updated_at: 2026-05-06T00:32:00.0000000Z
-git_commit_id: ab0de0cf1bf7a7949109567db4be031576349ca9
 ---
 
-# List attendanceRecords - Microsoft Graph beta | Microsoft Learn
+# List attendanceRecords - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

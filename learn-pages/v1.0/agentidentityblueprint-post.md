@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-26T00:00:00.0000000Z
 updated_at: 2026-06-03T00:52:00.0000000Z
-git_commit_id: f7909c107061ffdf7884c1886624afcca1c7b95a
 ---
 
-# Create agentIdentityBlueprint - Microsoft Graph v1.0 | Microsoft Learn
+# Create agentIdentityBlueprint - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

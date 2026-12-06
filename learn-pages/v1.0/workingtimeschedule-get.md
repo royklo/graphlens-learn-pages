@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-13T00:00:00.0000000Z
 updated_at: 2025-12-16T03:36:00.0000000Z
-git_commit_id: e18841b8f7a97ce0b0c644793d56f06d56fd822f
 ---
 
-# Get workingTimeSchedule - Microsoft Graph v1.0 | Microsoft Learn
+# Get workingTimeSchedule - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

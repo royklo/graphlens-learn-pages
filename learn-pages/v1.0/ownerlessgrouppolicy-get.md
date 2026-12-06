@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-04-22T00:00:00.0000000Z
 updated_at: 2026-05-19T23:46:00.0000000Z
-git_commit_id: a5c8b1210f68b245c1fd9ced67706a9de173edca
 ---
 
-# Get ownerlessGroupPolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Get ownerlessGroupPolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

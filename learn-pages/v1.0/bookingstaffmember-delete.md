@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2025-08-05T02:51:00.0000000Z
-git_commit_id: 221f69c2d5c199b097ebcc6dcc027639da1757b7
 ---
 
-# Delete bookingStaffMember - Microsoft Graph v1.0 | Microsoft Learn
+# Delete bookingStaffMember - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

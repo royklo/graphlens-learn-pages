@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-15T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 2564e90377b05b85333127fbaee5644caff0b2dc
 ---
 
-# Create accessPackageAssignmentRequest - Microsoft Graph v1.0 | Microsoft Learn
+# Create accessPackageAssignmentRequest - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

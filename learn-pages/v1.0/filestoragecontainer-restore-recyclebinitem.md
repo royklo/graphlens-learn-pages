@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-10T00:00:00.0000000Z
 updated_at: 2026-02-18T00:39:00.0000000Z
-git_commit_id: 9a0cbe220e40b7ae4397461db4013669a4b6513a
 ---
 
-# Restore recycleBinItem - Microsoft Graph v1.0 | Microsoft Learn
+# Restore recycleBinItem - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

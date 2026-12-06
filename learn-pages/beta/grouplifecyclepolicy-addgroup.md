@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-27T23:44:00.0000000Z
-git_commit_id: 26fad844c9261e70fc70b5ff41ef4e155665df98
 ---
 
-# groupLifecyclePolicy: addGroup - Microsoft Graph beta | Microsoft Learn
+# groupLifecyclePolicy: addGroup - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

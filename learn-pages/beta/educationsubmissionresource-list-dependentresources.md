@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-09-23T00:00:00.0000000Z
 updated_at: 2025-10-17T01:47:00.0000000Z
-git_commit_id: 871e7d0b1edff7a5d23e03d069000083e27472f8
 ---
 
-# List dependentResources - Microsoft Graph beta | Microsoft Learn
+# List dependentResources - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

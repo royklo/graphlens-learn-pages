@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-01T00:00:00.0000000Z
 updated_at: 2026-06-20T00:34:00.0000000Z
-git_commit_id: 9f75d4cbc5434b5e7f0332dfbd38801966f4af67
 ---
 
-# Get onlineMeeting - Microsoft Graph beta | Microsoft Learn
+# Get onlineMeeting - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

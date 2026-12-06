@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-07-23T00:00:00.0000000Z
 updated_at: 2026-02-27T00:31:00.0000000Z
-git_commit_id: 639afd0564e1553afdb30e0222b3602cfc050231
 ---
 
-# Get telephoneNumberLongRunningOperation - Microsoft Graph v1.0 | Microsoft Learn
+# Get telephoneNumberLongRunningOperation - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.teamsAdministration
 

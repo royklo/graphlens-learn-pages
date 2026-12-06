@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-10T00:00:00.0000000Z
 updated_at: 2026-08-12T02:54:00.0000000Z
-git_commit_id: 932d84255622a8d5b3f35ec5830a20db006210db
 ---
 
-# accessReviewStage: batchRecordDecisions - Microsoft Graph beta | Microsoft Learn
+# accessReviewStage: batchRecordDecisions - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

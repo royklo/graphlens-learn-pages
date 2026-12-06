@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-05-21T00:47:00.0000000Z
-git_commit_id: bef329234d2a51956b4f23f49daddfbb0cb4ba4d
 ---
 
-# Delete retentionLabel - Microsoft Graph v1.0 | Microsoft Learn
+# Delete retentionLabel - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

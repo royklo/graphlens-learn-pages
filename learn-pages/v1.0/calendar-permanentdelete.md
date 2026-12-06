@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-02-05T00:00:00.0000000Z
 updated_at: 2026-05-11T23:47:00.0000000Z
-git_commit_id: eecf7339264203818613b6215bab07b154dcc542
 ---
 
-# calendar: permanentDelete - Microsoft Graph v1.0 | Microsoft Learn
+# calendar: permanentDelete - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

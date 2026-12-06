@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: d76ebb02148288d5093994cbe7502115c9fac894
 ---
 
-# Delete appRoleAssignedTo - Microsoft Graph v1.0 | Microsoft Learn
+# Delete appRoleAssignedTo - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

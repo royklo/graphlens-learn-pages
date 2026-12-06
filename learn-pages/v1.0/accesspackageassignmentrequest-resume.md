@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-14T00:00:00.0000000Z
 updated_at: 2025-12-16T12:54:00.0000000Z
-git_commit_id: df0efd605a6caa0fd912c7b44e3adabfc831c8ef
 ---
 
-# accessPackageAssignmentRequest: resume - Microsoft Graph v1.0 | Microsoft Learn
+# accessPackageAssignmentRequest: resume - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

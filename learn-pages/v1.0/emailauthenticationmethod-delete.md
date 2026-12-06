@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-07T00:00:00.0000000Z
 updated_at: 2025-07-30T00:58:00.0000000Z
-git_commit_id: 603bfe48bba2d21561794b77fce0dfb360ec1837
 ---
 
-# Delete emailAuthenticationMethod - Microsoft Graph v1.0 | Microsoft Learn
+# Delete emailAuthenticationMethod - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

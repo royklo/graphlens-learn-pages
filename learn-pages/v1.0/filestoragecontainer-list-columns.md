@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-10T00:00:00.0000000Z
 updated_at: 2026-03-05T03:29:00.0000000Z
-git_commit_id: 9070087f5ec84d9b15b5204bfd80c985030d33ad
 ---
 
-#  List columns in fileStorageContainer - Microsoft Graph v1.0 | Microsoft Learn
+#  List columns in fileStorageContainer - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

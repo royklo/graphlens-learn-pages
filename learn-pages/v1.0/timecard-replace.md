@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-01-17T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: a0cfa6b2522f93a4050cd358b0ece98cbefe7da6
 ---
 
-# Replace timeCard - Microsoft Graph v1.0 | Microsoft Learn
+# Replace timeCard - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

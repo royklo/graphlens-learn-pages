@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-09T00:00:00.0000000Z
 updated_at: 2026-05-23T00:38:00.0000000Z
-git_commit_id: ac4ed20473425d40abaf4fb52c21cfc6c219901a
 ---
 
-# List virtualEventRegistrations - Microsoft Graph beta | Microsoft Learn
+# List virtualEventRegistrations - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

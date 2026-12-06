@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
 ---
 
-# Get userExperienceAnalyticsCategory - Microsoft Graph v1.0 | Microsoft Learn
+# Get userExperienceAnalyticsCategory - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-11-05T00:00:00.0000000Z
 updated_at: 2026-11-10T23:40:00.0000000Z
-git_commit_id: 65cfdd8f274e87bb9356d6eefd2b38aa47e3e196
 ---
 
-# message: reportMessage - Microsoft Graph beta | Microsoft Learn
+# message: reportMessage - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

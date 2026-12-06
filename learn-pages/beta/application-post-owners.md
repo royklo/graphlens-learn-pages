@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-05T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: 92c5ee5cc87d8a1814a37a5bbbc58752f4255067
 ---
 
-# Add owner - Microsoft Graph beta | Microsoft Learn
+# Add owner - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-12T00:00:00.0000000Z
 updated_at: 2026-08-27T00:29:00.0000000Z
-git_commit_id: 3457c6cd6ab08da212a962f1e21672ddfa80c14a
 ---
 
-# Update fileStorageContainerTypeAppPermissionGrant - Microsoft Graph v1.0 | Microsoft Learn
+# Update fileStorageContainerTypeAppPermissionGrant - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

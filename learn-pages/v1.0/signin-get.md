@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-18T00:00:00.0000000Z
 updated_at: 2025-11-04T01:50:00.0000000Z
-git_commit_id: 9ad796aa7da2c512e2d735701c3746777ea4bd50
 ---
 
-# Get signIn - Microsoft Graph v1.0 | Microsoft Learn
+# Get signIn - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

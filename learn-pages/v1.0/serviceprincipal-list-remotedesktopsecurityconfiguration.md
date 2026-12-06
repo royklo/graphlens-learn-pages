@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-11T00:00:00.0000000Z
 updated_at: 2026-04-28T10:37:00.0000000Z
-git_commit_id: e0301418a60df5d2b8fb6bc716c46237be11a9bd
 ---
 
-# List remoteDesktopSecurityConfiguration objects - Microsoft Graph v1.0 | Microsoft Learn
+# List remoteDesktopSecurityConfiguration objects - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

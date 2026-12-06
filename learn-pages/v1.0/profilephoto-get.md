@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-08T00:00:00.0000000Z
 updated_at: 2025-11-24T23:32:00.0000000Z
-git_commit_id: f1311ae78442e9df09c4fe50a91740ecb2a49679
 ---
 
-# Get profilePhoto - Microsoft Graph v1.0 | Microsoft Learn
+# Get profilePhoto - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

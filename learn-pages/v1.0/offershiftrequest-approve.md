@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 0c5716aa71573e3a752a2c3e4a88258db88729a7
 ---
 
-# offerShiftRequest: approve - Microsoft Graph v1.0 | Microsoft Learn
+# offerShiftRequest: approve - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

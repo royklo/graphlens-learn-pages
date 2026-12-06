@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-04-21T00:00:00.0000000Z
 updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: 60d48d902827a146c67633f0a5495024f7526365
 ---
 
-# Get sensitivityLabel - Microsoft Graph v1.0 | Microsoft Learn
+# Get sensitivityLabel - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

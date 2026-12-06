@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-08T00:00:00.0000000Z
 updated_at: 2026-09-04T00:36:00.0000000Z
-git_commit_id: ad93ec7728f1a3985b5e0d805df5f68501b62252
 ---
 
-# List resources - Microsoft Graph v1.0 | Microsoft Learn
+# List resources - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-08-04T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: 33383ca674b06fadb804842afc27d48b285f8eb7
 ---
 
-# Create alertRule - Microsoft Graph beta | Microsoft Learn
+# Create alertRule - Microsoft Graph beta
 
 Namespace: microsoft.graph.deviceManagement
 

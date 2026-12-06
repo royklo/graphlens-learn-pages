@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-12-16T03:36:00.0000000Z
-git_commit_id: bf505c0271cdd3eacb8e8cfba8576f4041b53789
 ---
 
-# Update authenticationMethodsPolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Update authenticationMethodsPolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

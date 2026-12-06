@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-10T00:00:00.0000000Z
 updated_at: 2026-05-19T00:43:00.0000000Z
-git_commit_id: f9adaa163d2a616d8ce45266eda1b098ed1eabc9
 ---
 
-# Update worksheet - Microsoft Graph v1.0 | Microsoft Learn
+# Update worksheet - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-09-18T16:52:00.0000000Z
-git_commit_id: d142f31190c8c7de463ad3459262624181fa06b6
 ---
 
-# Add defaultGradingScheme - Microsoft Graph beta | Microsoft Learn
+# Add defaultGradingScheme - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

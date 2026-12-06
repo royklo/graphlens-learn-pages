@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-07-03T00:37:00.0000000Z
-git_commit_id: c9430f5fb74fef426585c5de665228fc8236baba
 ---
 
-# accessReviewStage: stop - Microsoft Graph v1.0 | Microsoft Learn
+# accessReviewStage: stop - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

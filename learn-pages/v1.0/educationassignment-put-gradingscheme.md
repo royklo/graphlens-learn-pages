@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-09-19T00:00:00.0000000Z
 updated_at: 2025-11-05T01:01:00.0000000Z
-git_commit_id: 0ff7e9618e4e8aa65cc9bb0bf5aab30998ba79d4
 ---
 
-# Add educationGradingScheme - Microsoft Graph v1.0 | Microsoft Learn
+# Add educationGradingScheme - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

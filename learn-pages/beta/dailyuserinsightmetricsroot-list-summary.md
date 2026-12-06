@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-05-23T23:16:00.0000000Z
-git_commit_id: 99f82957ea1f3b47bf1daa85e039a20cb1076ddc
 ---
 
-# List daily summary - Microsoft Graph beta | Microsoft Learn
+# List daily summary - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

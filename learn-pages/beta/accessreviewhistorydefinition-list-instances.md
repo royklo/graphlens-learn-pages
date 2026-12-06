@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-05-14T00:20:00.0000000Z
-git_commit_id: 929fb90e0c2bc43bd0fb9d1e6501672254b6de49
 ---
 
-# List instances (of an accessReviewHistoryDefinition) - Microsoft Graph beta | Microsoft Learn
+# List instances (of an accessReviewHistoryDefinition) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

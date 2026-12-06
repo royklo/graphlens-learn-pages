@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-01-10T00:09:00.0000000Z
-git_commit_id: 2e12840a84f10ef2a1627af07cfe6e47b200709a
 ---
 
-# List deviceLogCollectionResponses - Microsoft Graph v1.0 | Microsoft Learn
+# List deviceLogCollectionResponses - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

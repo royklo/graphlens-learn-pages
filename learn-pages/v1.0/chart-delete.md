@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
-git_commit_id: 170bc975401e4d70c70608a856ec0192684487a5
 ---
 
-# chart: delete - Microsoft Graph v1.0 | Microsoft Learn
+# chart: delete - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

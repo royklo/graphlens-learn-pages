@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-10-15T00:41:00.0000000Z
-git_commit_id: 5f2eba00fe710741f24f68b1f0ec234b88637e6c
 ---
 
-# List calendars - Microsoft Graph v1.0 | Microsoft Learn
+# List calendars - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

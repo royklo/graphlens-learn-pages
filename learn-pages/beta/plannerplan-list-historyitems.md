@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-15T00:00:00.0000000Z
 updated_at: 2026-08-05T00:35:00.0000000Z
-git_commit_id: d15437cb48af3d54ef6ba33a52c2cc38bc29e22d
 ---
 
-# List historyItems - Microsoft Graph beta | Microsoft Learn
+# List historyItems - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

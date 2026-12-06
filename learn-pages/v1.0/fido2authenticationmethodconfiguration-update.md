@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-04T00:00:00.0000000Z
 updated_at: 2026-04-15T04:41:00.0000000Z
-git_commit_id: 6aa6205757d4f15507375c60f4a442f6a2381b9a
 ---
 
-# Update fido2AuthenticationMethodConfiguration - Microsoft Graph v1.0 | Microsoft Learn
+# Update fido2AuthenticationMethodConfiguration - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

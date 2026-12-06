@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-10-14T00:54:00.0000000Z
-git_commit_id: bdcd9fa71b3ef89d99b4dd7d5e32b34ecde5af61
 ---
 
-# Delete internalDomainFederation - Microsoft Graph v1.0 | Microsoft Learn
+# Delete internalDomainFederation - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

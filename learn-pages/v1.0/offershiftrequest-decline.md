@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 889e1aac6b1be1a578347dc336cf82d08d8defe9
 ---
 
-# offerShiftRequest: decline - Microsoft Graph v1.0 | Microsoft Learn
+# offerShiftRequest: decline - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

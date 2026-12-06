@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-03-14T00:49:00.0000000Z
-git_commit_id: 650908af062db03e44ab20a743869aa5e3a3b275
 ---
 
-# message: createForward - Microsoft Graph beta | Microsoft Learn
+# message: createForward - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

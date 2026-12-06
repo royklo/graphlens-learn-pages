@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-02T00:00:00.0000000Z
 updated_at: 2026-09-09T21:44:00.0000000Z
-git_commit_id: 10475f40662177c1a2480c5e9dae028097b905f2
 ---
 
-# searchEntity: query - Microsoft Graph beta | Microsoft Learn
+# searchEntity: query - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

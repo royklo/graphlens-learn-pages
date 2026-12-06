@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-10-22T01:35:00.0000000Z
-git_commit_id: 5eefd463e46b56da652e4c0f8fdaeba823433906
 ---
 
-# List versions - Microsoft Graph v1.0 | Microsoft Learn
+# List versions - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-25T00:00:00.0000000Z
 updated_at: 2025-11-24T23:32:00.0000000Z
-git_commit_id: b16339e9786c1930103d8d38793083ef611d7bd7
 ---
 
-# Update internalDomainFederation - Microsoft Graph beta | Microsoft Learn
+# Update internalDomainFederation - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

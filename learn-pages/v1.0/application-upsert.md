@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-22T00:00:00.0000000Z
 updated_at: 2026-03-14T00:49:00.0000000Z
-git_commit_id: a9e3802621154f02e15dc9f92eb087ae1c9be27c
 ---
 
-# Upsert application - Microsoft Graph v1.0 | Microsoft Learn
+# Upsert application - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

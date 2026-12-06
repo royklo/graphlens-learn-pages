@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-26T00:00:00.0000000Z
 updated_at: 2026-03-24T16:02:00.0000000Z
-git_commit_id: 55c203565b34a91b9db0970f4c9a7bc02e06019f
 ---
 
-# Add ediscoveryCaseMember - Microsoft Graph v1.0 | Microsoft Learn
+# Add ediscoveryCaseMember - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

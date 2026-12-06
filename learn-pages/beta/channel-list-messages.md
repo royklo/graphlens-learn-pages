@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-02T00:00:00.0000000Z
 updated_at: 2026-08-15T00:32:00.0000000Z
-git_commit_id: 5d294aba8f3fde94a7ae676134078c7cc232d850
 ---
 
-# List channel messages - Microsoft Graph beta | Microsoft Learn
+# List channel messages - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

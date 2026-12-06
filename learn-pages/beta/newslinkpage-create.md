@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-01T00:00:00.0000000Z
 updated_at: 2025-08-08T20:02:00.0000000Z
-git_commit_id: 23434bda2a0e1617aa153161eb9ebe151fa384d1
 ---
 
-# Create newsLinkPage - Microsoft Graph beta | Microsoft Learn
+# Create newsLinkPage - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

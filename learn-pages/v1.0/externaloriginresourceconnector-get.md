@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-22T00:00:00.0000000Z
 updated_at: 2026-11-14T00:48:00.0000000Z
-git_commit_id: a8997dcb7b38b925b58b06076cd8f7f17947488a
 ---
 
-# Get externalOriginResourceConnector - Microsoft Graph v1.0 | Microsoft Learn
+# Get externalOriginResourceConnector - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

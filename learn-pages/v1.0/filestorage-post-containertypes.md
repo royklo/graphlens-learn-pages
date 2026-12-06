@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-12T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: b8745d22086c211545221c47b883df671ef2b436
 ---
 
-# Create fileStorageContainerType - Microsoft Graph v1.0 | Microsoft Learn
+# Create fileStorageContainerType - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-07T00:00:00.0000000Z
 updated_at: 2026-03-21T00:39:00.0000000Z
-git_commit_id: ac8623553c5627e7bdf1daa25d1173d60fd64d81
 ---
 
-# Get column - Microsoft Graph v1.0 | Microsoft Learn
+# Get column - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

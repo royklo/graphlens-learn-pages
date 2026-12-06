@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-08-20T00:00:00.0000000Z
 updated_at: 2026-10-24T00:35:00.0000000Z
-git_commit_id: 96057af00036f44bae6d408d60738f0bb07e8f0b
 ---
 
-# Get approverDelegate - Microsoft Graph beta | Microsoft Learn
+# Get approverDelegate - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

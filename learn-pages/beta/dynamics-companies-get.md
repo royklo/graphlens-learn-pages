@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-27T15:54:00.0000000Z
-git_commit_id: 114f0a02d09e1939cc2688593b305f898be78215
 ---
 
-# Get companies - Microsoft Graph beta | Microsoft Learn
+# Get companies - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

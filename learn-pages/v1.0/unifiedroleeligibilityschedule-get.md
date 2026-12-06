@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-11-13T10:32:00.0000000Z
-git_commit_id: b22910642f2464336204104c2a6863d4b0a7b4d9
 ---
 
-# Get unifiedRoleEligibilitySchedule - Microsoft Graph v1.0 | Microsoft Learn
+# Get unifiedRoleEligibilitySchedule - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

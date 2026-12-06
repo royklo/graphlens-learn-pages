@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-13T00:00:00.0000000Z
 updated_at: 2025-09-10T00:10:00.0000000Z
-git_commit_id: 21bf110fb70c0998dd87f6f3676969afd2bd03de
 ---
 
-# Create appManagementPolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Create appManagementPolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

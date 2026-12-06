@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-11T00:00:00.0000000Z
 updated_at: 2026-05-12T23:36:00.0000000Z
-git_commit_id: 22750f6ff817fc0422906dab77de2c33619a4e12
 ---
 
-# Delete approvedClientApp - Microsoft Graph v1.0 | Microsoft Learn
+# Delete approvedClientApp - Microsoft Graph v1.0
 
 Namespace: microsoft.graph Delete a [approvedClientApp](resources/approvedclientapp) object for the [remoteDesktopSecurityConfiguration](resources/remotedesktopsecurityconfiguration) object on a service principal.
 

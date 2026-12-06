@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-04-20T00:00:00.0000000Z
 updated_at: 2026-07-24T00:34:00.0000000Z
-git_commit_id: bbda0d26f0deafa5f2dc4fddba61c33a30ced749
 ---
 
-# fido2AuthenticationMethod: creationOptions - Microsoft Graph v1.0 | Microsoft Learn
+# fido2AuthenticationMethod: creationOptions - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

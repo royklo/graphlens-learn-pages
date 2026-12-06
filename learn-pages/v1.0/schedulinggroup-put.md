@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: cfb2e8b63d924bada0de9c3dbaca9cdee1178edc
 ---
 
-# Replace schedulingGroup - Microsoft Graph v1.0 | Microsoft Learn
+# Replace schedulingGroup - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

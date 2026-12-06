@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-12T00:00:00.0000000Z
 updated_at: 2026-07-22T00:35:00.0000000Z
-git_commit_id: 90616977f0d6d87f723eece4b4aaf3babd00aabe
 ---
 
-# cloudPC: organizationAction - Microsoft Graph beta | Microsoft Learn
+# cloudPC: organizationAction - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

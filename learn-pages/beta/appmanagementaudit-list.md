@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-08-20T00:00:00.0000000Z
 updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: ee9fef283c089c2cfa15f500c47a476b1aa1e4d3
 ---
 
-# List appManagementAudit objects - Microsoft Graph beta | Microsoft Learn
+# List appManagementAudit objects - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-23T00:00:00.0000000Z
 updated_at: 2026-11-20T00:41:00.0000000Z
-git_commit_id: fb4bbe1cad7c29e6a20ceaf54212d74d470135db
 ---
 
-# Add printer - Microsoft Graph v1.0 | Microsoft Learn
+# Add printer - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

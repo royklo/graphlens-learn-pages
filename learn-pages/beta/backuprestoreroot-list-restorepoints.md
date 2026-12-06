@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-28T00:00:00.0000000Z
 updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: b9941239d498cda2c3339737a475772d648bdc95
 ---
 
-# List restorePoints - Microsoft Graph beta | Microsoft Learn
+# List restorePoints - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

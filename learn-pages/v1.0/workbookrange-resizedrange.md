@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-10T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 683a2bc2414853d25892ecc57d698f9074e05225
 ---
 
-# workbookRange: resizedRange - Microsoft Graph v1.0 | Microsoft Learn
+# workbookRange: resizedRange - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-08-12T01:50:00.0000000Z
-git_commit_id: 42e842f42127ddb17ff27e5cd2a9eaea7ec1c1e0
 ---
 
-# presence: setStatusMessage - Microsoft Graph v1.0 | Microsoft Learn
+# presence: setStatusMessage - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

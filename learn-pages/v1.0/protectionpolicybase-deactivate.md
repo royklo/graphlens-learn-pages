@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-10T00:00:00.0000000Z
 updated_at: 2026-04-04T00:35:00.0000000Z
-git_commit_id: 7a6196bf09548ea662ba565020cbf1c13af10a1b
 ---
 
-# protectionPolicyBase: deactivate - Microsoft Graph v1.0 | Microsoft Learn
+# protectionPolicyBase: deactivate - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

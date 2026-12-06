@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-14T00:00:00.0000000Z
 updated_at: 2026-02-11T23:59:00.0000000Z
-git_commit_id: 61ff53ceb7cedb4bd9471463499abf33a94dfe16
 ---
 
-# driveItemVersion: restoreVersion - Microsoft Graph v1.0 | Microsoft Learn
+# driveItemVersion: restoreVersion - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

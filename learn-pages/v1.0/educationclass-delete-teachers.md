@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-06T00:00:00.0000000Z
 updated_at: 2026-05-14T23:58:00.0000000Z
-git_commit_id: f50d416edb5a3d021c3bb3b33e39e2c5b02a6395
 ---
 
-# Remove teacher from educationClass  - Microsoft Graph v1.0 | Microsoft Learn
+# Remove teacher from educationClass  - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

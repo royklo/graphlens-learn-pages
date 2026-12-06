@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-11-24T00:41:00.0000000Z
-git_commit_id: c1767d726b9b68c43ca280c570bb50c6ddd12060
 ---
 
-# List people - Microsoft Graph v1.0 | Microsoft Learn
+# List people - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

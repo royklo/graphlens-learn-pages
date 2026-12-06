@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-09-25T04:09:00.0000000Z
-git_commit_id: 3a6a5d890dd0393ac9081c78ef931966d805badc
 ---
 
-# presence: clearPresence - Microsoft Graph v1.0 | Microsoft Learn
+# presence: clearPresence - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

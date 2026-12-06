@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-11-20T00:41:00.0000000Z
-git_commit_id: 10687a2461d85c87f00ea65b2a7d7385d3176800
 ---
 
-# Get calendar - Microsoft Graph beta | Microsoft Learn
+# Get calendar - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

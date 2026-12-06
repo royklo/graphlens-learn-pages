@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-10T00:00:00.0000000Z
 updated_at: 2025-08-05T02:51:00.0000000Z
-git_commit_id: 2ffbdb6b81303a3e036e8d396d2ebe8a91720b61
 ---
 
-# Get personName - Microsoft Graph beta | Microsoft Learn
+# Get personName - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

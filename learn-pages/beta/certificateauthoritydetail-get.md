@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-26T00:00:00.0000000Z
 updated_at: 2025-12-02T00:35:00.0000000Z
-git_commit_id: 4277d94d01854f7e6b48492c711fbaa8f647c557
 ---
 
-# Get certificateAuthorityDetail - Microsoft Graph beta | Microsoft Learn
+# Get certificateAuthorityDetail - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

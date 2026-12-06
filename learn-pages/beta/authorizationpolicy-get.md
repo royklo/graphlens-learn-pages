@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-15T00:00:00.0000000Z
 updated_at: 2026-03-04T01:01:00.0000000Z
-git_commit_id: 2eac7fb3b997a1beb2f5c67212402ee9e12193e1
 ---
 
-# Get authorizationPolicy - Microsoft Graph beta | Microsoft Learn
+# Get authorizationPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

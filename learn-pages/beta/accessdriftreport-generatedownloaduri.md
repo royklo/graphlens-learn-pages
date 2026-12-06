@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-10-09T00:00:00.0000000Z
 updated_at: 2026-10-17T00:47:00.0000000Z
-git_commit_id: 8539885d68c29955cd9b49b3813df521831f8c03
 ---
 
-# accessDriftReport: generateDownloadUri - Microsoft Graph beta | Microsoft Learn
+# accessDriftReport: generateDownloadUri - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

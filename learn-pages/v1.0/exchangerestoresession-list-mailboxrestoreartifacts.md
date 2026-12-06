@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-10T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: e9070885f606548c1c0522c811dc54a5652c854a
 ---
 
-# List mailboxRestoreArtifacts - Microsoft Graph v1.0 | Microsoft Learn
+# List mailboxRestoreArtifacts - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

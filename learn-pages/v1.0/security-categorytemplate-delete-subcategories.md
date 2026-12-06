@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-05-21T00:47:00.0000000Z
-git_commit_id: 20a2b0e47ac7c67f0e0238f6cd4d0469ac20d1df
 ---
 
-# Delete subcategoryTemplate - Microsoft Graph v1.0 | Microsoft Learn
+# Delete subcategoryTemplate - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

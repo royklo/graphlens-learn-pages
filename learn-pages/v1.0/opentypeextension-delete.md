@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-17T00:00:00.0000000Z
 updated_at: 2026-09-02T00:40:00.0000000Z
-git_commit_id: 3f0b14b275ac560dc68fbc354095e1bb0d4fde15
 ---
 
-# Delete open extension - Microsoft Graph v1.0 | Microsoft Learn
+# Delete open extension - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

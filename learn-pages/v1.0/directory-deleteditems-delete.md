@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-17T00:00:00.0000000Z
 updated_at: 2026-05-01T00:34:00.0000000Z
-git_commit_id: 1c8bb7f8a1281da6c497288bc62ff4025097fbe5
 ---
 
-# Permanently delete item (directory object) - Microsoft Graph v1.0 | Microsoft Learn
+# Permanently delete item (directory object) - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-24T00:00:00.0000000Z
 updated_at: 2026-08-03T15:31:00.0000000Z
-git_commit_id: 8c35c6f6a5f28b95d654ade1c3f5af8dbfee2b3b
 ---
 
-# Get agentRiskDetection - Microsoft Graph beta | Microsoft Learn
+# Get agentRiskDetection - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

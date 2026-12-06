@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-08-04T00:35:00.0000000Z
-git_commit_id: 1d52c66b1bc7c5239297a2bd4552ae0e1d0452eb
 ---
 
-# driveItem: createLink - Microsoft Graph beta | Microsoft Learn
+# driveItem: createLink - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

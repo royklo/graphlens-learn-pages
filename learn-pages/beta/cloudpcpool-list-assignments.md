@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-23T00:00:00.0000000Z
 updated_at: 2026-05-27T01:15:00.0000000Z
-git_commit_id: 757a047b6002f603cd3846af4e4c9fd46e8fc325
 ---
 
-# List assignments - Microsoft Graph beta | Microsoft Learn
+# List assignments - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

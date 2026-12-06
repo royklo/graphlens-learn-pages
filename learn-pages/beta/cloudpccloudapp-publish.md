@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-12T00:00:00.0000000Z
 updated_at: 2026-09-05T00:43:00.0000000Z
-git_commit_id: c423144b2d98a55ccdfc2c0a2a0e02dd104b27ac
 ---
 
-# cloudPcCloudApp: publish - Microsoft Graph beta | Microsoft Learn
+# cloudPcCloudApp: publish - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

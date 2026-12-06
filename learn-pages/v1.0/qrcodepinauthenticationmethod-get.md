@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-27T00:00:00.0000000Z
 updated_at: 2026-02-13T00:35:00.0000000Z
-git_commit_id: 3968e1e3978265f95d63357817d63fe9b05c4e70
 ---
 
-# Get qrCodePinAuthenticationMethod - Microsoft Graph v1.0 | Microsoft Learn
+# Get qrCodePinAuthenticationMethod - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

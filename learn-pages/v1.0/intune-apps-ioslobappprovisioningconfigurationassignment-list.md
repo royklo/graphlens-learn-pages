@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2025-12-16T03:36:00.0000000Z
-git_commit_id: ae1ec523621d9176ec50ac2eb4fbe30d3b836271
 ---
 
-# List iosLobAppProvisioningConfigurationAssignments - Microsoft Graph v1.0 | Microsoft Learn
+# List iosLobAppProvisioningConfigurationAssignments - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

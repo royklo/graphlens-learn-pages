@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-30T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
-git_commit_id: 2e5523aaeae1efaea53841ad910546cbbb22141b
 ---
 
-# List provisioningObjectSummary - Microsoft Graph v1.0 | Microsoft Learn
+# List provisioningObjectSummary - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

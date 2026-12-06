@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-06T00:00:00.0000000Z
 updated_at: 2025-09-09T02:27:00.0000000Z
-git_commit_id: 051cd941f3cfe7581b036e2d2dbb13b61e80ffa7
 ---
 
-# directoryObject: getAvailableExtensionProperties - Microsoft Graph v1.0 | Microsoft Learn
+# directoryObject: getAvailableExtensionProperties - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

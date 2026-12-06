@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-01-12T22:37:00.0000000Z
-git_commit_id: 3602cccfe6ab9ccaac221c8aa925b3134d055f6b
 ---
 
-# Create iosGeneralDeviceConfiguration - Microsoft Graph beta | Microsoft Learn
+# Create iosGeneralDeviceConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -249,7 +247,7 @@ The following table shows the properties that are required when you create the i
 | onDeviceOnlyDictationForced | Boolean | Disables connections to Siri servers so that users can’t use Siri to dictate text. Available for devices running iOS and iPadOS versions 14.5 and later. |
 | wiFiConnectToAllowedNetworksOnlyForced | Boolean | Require devices to use Wi-Fi networks set up via configuration profiles. Available for devices running iOS and iPadOS versions 14.5 and later. |
 | onDeviceOnlyTranslationForced | Boolean | When set to TRUE, the setting disables connections to Siri servers so that users can’t use Siri to translate text. When set to FALSE, the setting allows connections to to Siri servers to users can use Siri to translate text. Available for devices running iOS and iPadOS versions 15.0 and later. |
-| managedPasteboardRequired | Boolean | Open-in management controls how people share data between unmanaged and managed apps. Setting this to true enforces copy/paste restrictions based on how you configured **Block viewing corporate documents in unmanaged apps ** and ** Block viewing non-corporate documents in corporate apps.** |
+| managedPasteboardRequired | Boolean | Open-in management controls how people share data between unmanaged and managed apps. Setting this to true enforces copy/paste restrictions based on how you configured **Block viewing corporate documents in unmanaged apps**  and  **Block viewing non-corporate documents in corporate apps.** |
 | iCloudPrivateRelayBlocked | Boolean | iCloud private relay is an iCloud+ service that prevents networks and servers from monitoring a person's activity across the internet. By blocking iCloud private relay, Apple will not encrypt the traffic leaving the device. Available for devices running iOS 15 and later. |
 | kioskModeAppType | [iosKioskModeAppType](resources/intune-deviceconfig-ioskioskmodeapptype) | Type of app to run in kiosk mode. Possible values are: `notConfigured`, `appStoreApp`, `managedApp`, `builtInApp`. |
 

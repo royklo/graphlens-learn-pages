@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-20T00:00:00.0000000Z
 updated_at: 2026-06-30T02:43:00.0000000Z
-git_commit_id: fbb38fdbbe825c4c03a1f904d788117eef5d5a09
 ---
 
-# Get column - Microsoft Graph beta | Microsoft Learn
+# Get column - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-27T00:00:00.0000000Z
 updated_at: 2026-04-25T00:45:00.0000000Z
-git_commit_id: afcaae0bf9efcc1d2f2087bc84f18cda076603bf
 ---
 
-# Delete agentIdentityBlueprintPrincipal - Microsoft Graph beta | Microsoft Learn
+# Delete agentIdentityBlueprintPrincipal - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-05-21T00:47:00.0000000Z
-git_commit_id: 0ee96070dd52dd59bb8ca78444b9cac76bec2e9c
 ---
 
-# Delete authorityTemplate - Microsoft Graph v1.0 | Microsoft Learn
+# Delete authorityTemplate - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

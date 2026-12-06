@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-21T00:00:00.0000000Z
 updated_at: 2026-11-07T00:45:00.0000000Z
-git_commit_id: a5bc32a98f1a69300fb8eb81d80775b461eada96
 ---
 
-# chats: getAllMessages - Microsoft Graph beta | Microsoft Learn
+# chats: getAllMessages - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

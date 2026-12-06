@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-07-03T00:37:00.0000000Z
-git_commit_id: c9430f5fb74fef426585c5de665228fc8236baba
 ---
 
-# Create definitions - Microsoft Graph beta | Microsoft Learn
+# Create definitions - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

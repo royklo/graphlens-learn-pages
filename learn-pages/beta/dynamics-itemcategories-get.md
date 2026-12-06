@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: c6607f37ccceb1636e0c20586b97bd40db61ef02
 ---
 
-# Get itemCategories - Microsoft Graph beta | Microsoft Learn
+# Get itemCategories - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

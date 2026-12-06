@@ -1,10 +1,8 @@
 ---
-ms.date: 2021-09-09T00:00:00.0000000Z
 updated_at: 2026-03-19T00:37:00.0000000Z
-git_commit_id: 73bf211ffd3664cf871200461c72c04c292cf3a0
 ---
 
-# Get incident - Microsoft Graph beta | Microsoft Learn
+# Get incident - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 
@@ -115,7 +113,7 @@ Content-type: application/json
         "Defender Experts"
     ],
     "description": "Microsoft observed Raspberry Robin worm activity spreading through infected USB on multiple devices in your environment. From available intel, these infections could be a potential precursor activity to ransomware deployment. ...",
-    "recommendedActions": "Immediate Recommendations:  1.    Block untrusted and unsigned processes that run from USB (ASR Rule) 2.    Verify if the ASR rule is turned on for the devices and evaluate whether the ASR . ...",
+    "recommendedActions": "Immediate Recommendations:  1.    Block untrusted and unsigned processes that run from USB (ASR Rule) 2.    Verify if the ASR rule is turned on for the devices and evaluate whether the ASR . ...",
     "recommendedHuntingQueries": [
         {
             "kqlText": "AlertInfo   | where Timestamp >= datetime(2022-10-20 06:00:52.9644915)   | where Title == 'Potential Raspberry Robin worm command'  | join AlertEvidence on AlertId   | distinct DeviceId"

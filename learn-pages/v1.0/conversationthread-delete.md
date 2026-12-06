@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-13T00:00:00.0000000Z
 updated_at: 2026-05-14T00:20:00.0000000Z
-git_commit_id: ebcc90c614c965aed201b7442bf7cc9bec8571cf
 ---
 
-# Delete conversationThread - Microsoft Graph v1.0 | Microsoft Learn
+# Delete conversationThread - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

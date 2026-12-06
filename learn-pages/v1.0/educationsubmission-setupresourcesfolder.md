@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-02-06T00:03:00.0000000Z
-git_commit_id: 4c4854a084b8ab76a2d62e821251bc7aa023ffac
 ---
 
-# educationSubmission: setUpResourcesFolder - Microsoft Graph v1.0 | Microsoft Learn
+# educationSubmission: setUpResourcesFolder - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

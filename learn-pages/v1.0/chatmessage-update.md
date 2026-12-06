@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-04-03T00:31:00.0000000Z
-git_commit_id: 973f5ae0170ffe5688997e287389ff001bb4709b
 ---
 
-# Update chatMessage - Microsoft Graph v1.0 | Microsoft Learn
+# Update chatMessage - Microsoft Graph v1.0
 
 Update a [chatMessage](resources/chatmessage) object. Except for the **policyViolation** property, all properties of a **chatMessage** can be updated in delegated permissions scenarios. Only the **policyViolation** property of a **chatMessage** can be updated in application permissions scenarios.
 

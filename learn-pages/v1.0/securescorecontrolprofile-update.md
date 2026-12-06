@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-06T00:00:00.0000000Z
 updated_at: 2025-12-29T21:32:00.0000000Z
-git_commit_id: b072f527e4de21296a0a6a19ea96a36695eea0a4
 ---
 
-# Update secureScoreControlProfile - Microsoft Graph v1.0 | Microsoft Learn
+# Update secureScoreControlProfile - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

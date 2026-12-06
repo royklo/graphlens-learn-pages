@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-09-16T00:00:00.0000000Z
 updated_at: 2026-08-04T00:35:00.0000000Z
-git_commit_id: 1d52c66b1bc7c5239297a2bd4552ae0e1d0452eb
 ---
 
-# driveItem: invite - Microsoft Graph beta | Microsoft Learn
+# driveItem: invite - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

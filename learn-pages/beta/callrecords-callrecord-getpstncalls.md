@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-10T00:00:00.0000000Z
 updated_at: 2025-12-16T23:23:00.0000000Z
-git_commit_id: ee95d7a21b7d2b4c29df94dde49555a6db582220
 ---
 
-# callRecord: getPstnCalls - Microsoft Graph beta | Microsoft Learn
+# callRecord: getPstnCalls - Microsoft Graph beta
 
 Namespace: microsoft.graph.callRecords
 

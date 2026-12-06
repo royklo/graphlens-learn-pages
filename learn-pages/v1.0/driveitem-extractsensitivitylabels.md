@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-07-24T00:34:00.0000000Z
-git_commit_id: 9aab6d35f1627c67c2032aadf6d961f6d08a22ff
 ---
 
-# driveItem: extractSensitivityLabels - Microsoft Graph v1.0 | Microsoft Learn
+# driveItem: extractSensitivityLabels - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

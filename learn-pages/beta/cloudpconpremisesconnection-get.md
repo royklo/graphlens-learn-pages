@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
-git_commit_id: 792c511ab86975bb15cd04f007a7792466fa6f97
 ---
 
-# Get cloudPcOnPremisesConnection - Microsoft Graph beta | Microsoft Learn
+# Get cloudPcOnPremisesConnection - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-16T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: 4acb613ff37e36b901a0d9cc3558c9e9add3d0b6
 ---
 
-# Microsoft Graph REST API v1.0 endpoint reference - Microsoft Graph v1.0 | Microsoft Learn
+# Microsoft Graph REST API v1.0 endpoint reference - Microsoft Graph v1.0
 
 Welcome to Microsoft Graph REST API reference for the `v1.0` endpoint.
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: 92c5ee5cc87d8a1814a37a5bbbc58752f4255067
 ---
 
-# servicePrincipals: List ownedObjects - Microsoft Graph v1.0 | Microsoft Learn
+# servicePrincipals: List ownedObjects - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

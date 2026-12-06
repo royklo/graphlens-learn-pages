@@ -1,10 +1,8 @@
 ---
-ms.date: 2017-09-10T00:00:00.0000000Z
 updated_at: 2026-02-10T01:18:00.0000000Z
-git_commit_id: 347b1352d79dfa671f8b1ef3f06f484893cd06bb
 ---
 
-# Retrieve thumbnails for a file or folder - Microsoft Graph v1.0 | Microsoft Learn
+# Retrieve thumbnails for a file or folder - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

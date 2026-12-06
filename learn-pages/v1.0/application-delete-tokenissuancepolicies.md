@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-26T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: a289e0fe25e6ff7056191871fe9d766a8bbe5ff0
 ---
 
-# Remove tokenIssuancePolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Remove tokenIssuancePolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

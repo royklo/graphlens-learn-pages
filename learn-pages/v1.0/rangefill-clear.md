@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-21T00:00:00.0000000Z
 updated_at: 2025-08-05T02:51:00.0000000Z
-git_commit_id: 4ef657247c60dd33772ad9db1a1c770cd2bb5435
 ---
 
-# rangeFill: clear - Microsoft Graph v1.0 | Microsoft Learn
+# rangeFill: clear - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

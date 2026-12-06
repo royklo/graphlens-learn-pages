@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: 6d313cef6181a1806dc0bc8eb37ba8d17ab522e6
 ---
 
-# Create baseTask - Microsoft Graph beta | Microsoft Learn
+# Create baseTask - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

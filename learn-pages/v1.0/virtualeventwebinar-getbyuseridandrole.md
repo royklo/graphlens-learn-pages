@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-08T00:00:00.0000000Z
 updated_at: 2026-11-21T00:41:00.0000000Z
-git_commit_id: 183ce6867c9a0193c5000c1a53d2e544815cf002
 ---
 
-# virtualEventWebinar: getByUserIdAndRole - Microsoft Graph v1.0 | Microsoft Learn
+# virtualEventWebinar: getByUserIdAndRole - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

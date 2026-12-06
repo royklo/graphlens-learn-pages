@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-10-15T00:41:00.0000000Z
-git_commit_id: 5f2eba00fe710741f24f68b1f0ec234b88637e6c
 ---
 
-# calendar: delta - Microsoft Graph beta | Microsoft Learn
+# calendar: delta - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-07-17T00:39:00.0000000Z
-git_commit_id: 872144e0ed17ab8b58ea1c42b9f1463d90f1834b
 ---
 
-# List servicePlans - Microsoft Graph beta | Microsoft Learn
+# List servicePlans - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

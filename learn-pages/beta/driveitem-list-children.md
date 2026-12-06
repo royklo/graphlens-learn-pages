@@ -1,10 +1,8 @@
 ---
-ms.date: 2017-09-10T00:00:00.0000000Z
 updated_at: 2025-11-25T23:24:00.0000000Z
-git_commit_id: 8207700cf7a936776a97aea1e2ed1413af9ed44a
 ---
 
-# List children of a driveItem - Microsoft Graph beta | Microsoft Learn
+# List children of a driveItem - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

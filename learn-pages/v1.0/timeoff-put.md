@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-18T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 62f11d4b3c613d180ada95c1a299043b7f4cbd8b
 ---
 
-# Replace timeOff - Microsoft Graph v1.0 | Microsoft Learn
+# Replace timeOff - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

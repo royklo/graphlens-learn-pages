@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-21T00:00:00.0000000Z
 updated_at: 2026-09-23T00:47:00.0000000Z
-git_commit_id: 45260c8157400f3604ada7f9e392b117606b09b6
 ---
 
-# cloudPcReports: retrieveCloudPcTroubleshootReports - Microsoft Graph beta | Microsoft Learn
+# cloudPcReports: retrieveCloudPcTroubleshootReports - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

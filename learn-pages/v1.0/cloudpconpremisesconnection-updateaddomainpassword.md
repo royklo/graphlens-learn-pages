@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-25T00:00:00.0000000Z
 updated_at: 2026-05-12T23:36:00.0000000Z
-git_commit_id: d19ca4d2b464ea9f20999ca0992bcb3540775a83
 ---
 
-# cloudPcOnPremisesConnection: updateAdDomainPassword - Microsoft Graph v1.0 | Microsoft Learn
+# cloudPcOnPremisesConnection: updateAdDomainPassword - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

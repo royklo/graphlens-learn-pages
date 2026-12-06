@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
-updated_at: 2026-05-19T00:43:00.0000000Z
-git_commit_id: f9adaa163d2a616d8ce45266eda1b098ed1eabc9
+updated_at: 2026-12-05T00:41:00.0000000Z
 ---
 
-# Update eventMessage - Microsoft Graph v1.0 | Microsoft Learn
+# Update eventMessage - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -65,17 +63,14 @@ If successful, this method returns a `200 OK` response code and updated [eventMe
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 PATCH https://graph.microsoft.com/v1.0/me/messages/{id}
 Content-type: application/json
 
 {
-  "isRead": true,
+  "isRead": true
 }
 ```
-
----
 
 ### Response
 

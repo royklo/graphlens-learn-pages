@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-08T00:00:00.0000000Z
 updated_at: 2026-11-17T00:48:00.0000000Z
-git_commit_id: fde5adb44339126476fc84aaa8914b909f6eb102
 ---
 
-# Update onlineMeeting - Microsoft Graph v1.0 | Microsoft Learn
+# Update onlineMeeting - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

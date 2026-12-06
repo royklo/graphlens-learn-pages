@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-12-16T23:23:00.0000000Z
-git_commit_id: dabd40b20981fd773eeb01e9c564c234b08b4222
 ---
 
-# List permissionGrants of a user - Microsoft Graph v1.0 | Microsoft Learn
+# List permissionGrants of a user - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

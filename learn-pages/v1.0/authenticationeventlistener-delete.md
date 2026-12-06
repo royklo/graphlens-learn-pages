@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2026-05-01T00:34:00.0000000Z
-git_commit_id: cc269ec1b01bc00c00c2a0949aa0cdda6a9838ed
 ---
 
-# Delete authenticationEventListener - Microsoft Graph v1.0 | Microsoft Learn
+# Delete authenticationEventListener - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

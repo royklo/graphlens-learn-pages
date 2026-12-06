@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-29T00:00:00.0000000Z
 updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: d5516672e2037baa5c7cbeecb862d006392ce5df
 ---
 
-# Create case activity - Microsoft Graph beta | Microsoft Learn
+# Create case activity - Microsoft Graph beta
 
 Namespace: microsoft.graph.security.caseManagement
 

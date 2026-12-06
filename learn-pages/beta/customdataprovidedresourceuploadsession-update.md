@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-04-01T00:00:00.0000000Z
 updated_at: 2026-06-25T09:56:00.0000000Z
-git_commit_id: 2579747336c3cd21f1aa3efdef9c5affe5c463bd
 ---
 
-# Update customDataProvidedResourceUploadSession - Microsoft Graph beta | Microsoft Learn
+# Update customDataProvidedResourceUploadSession - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

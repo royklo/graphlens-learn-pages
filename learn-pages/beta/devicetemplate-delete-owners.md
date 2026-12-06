@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-31T00:00:00.0000000Z
 updated_at: 2025-01-07T23:03:00.0000000Z
-git_commit_id: 55f7f8268b8a0f6030b842bb94adb2eece4aa987
 ---
 
-# Remove deviceTemplate owner - Microsoft Graph beta | Microsoft Learn
+# Remove deviceTemplate owner - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

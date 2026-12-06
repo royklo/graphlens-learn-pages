@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-01-20T00:42:00.0000000Z
-git_commit_id: 95d7af85c5f764184d64f57848d952a555b28d2f
 ---
 
-# site: delta - Microsoft Graph v1.0 | Microsoft Learn
+# site: delta - Microsoft Graph v1.0
 
 Get newly created, updated, or deleted [sites](resources/site) without having to perform a full read of the entire sites collection.
 

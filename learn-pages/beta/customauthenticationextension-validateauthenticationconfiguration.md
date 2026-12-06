@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-10T00:00:00.0000000Z
 updated_at: 2026-05-01T00:34:00.0000000Z
-git_commit_id: cc269ec1b01bc00c00c2a0949aa0cdda6a9838ed
 ---
 
-# customAuthenticationExtension: validateAuthenticationConfiguration - Microsoft Graph beta | Microsoft Learn
+# customAuthenticationExtension: validateAuthenticationConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

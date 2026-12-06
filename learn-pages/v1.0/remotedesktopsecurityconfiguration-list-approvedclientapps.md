@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-11T00:00:00.0000000Z
 updated_at: 2026-05-12T23:36:00.0000000Z
-git_commit_id: 22750f6ff817fc0422906dab77de2c33619a4e12
 ---
 
-# List approvedClientApp objects - Microsoft Graph v1.0 | Microsoft Learn
+# List approvedClientApp objects - Microsoft Graph v1.0
 
 Namespace: microsoft.graph Get a list of the [approvedClientApp](resources/approvedclientapp) objects and their properties on the [remoteDesktopSecurityConfiguration](resources/remotedesktopsecurityconfiguration) resource on a service principal.
 

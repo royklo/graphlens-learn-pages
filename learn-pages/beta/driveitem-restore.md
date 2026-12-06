@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-10-22T01:35:00.0000000Z
-git_commit_id: 69c9eef4ff9b21e25f99e0554a0546a96926eba2
 ---
 
-# driveItem: restore - Microsoft Graph beta | Microsoft Learn
+# driveItem: restore - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

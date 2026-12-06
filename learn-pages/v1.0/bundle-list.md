@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-01-20T00:42:00.0000000Z
-git_commit_id: 95d7af85c5f764184d64f57848d952a555b28d2f
 ---
 
-# List bundles - Microsoft Graph v1.0 | Microsoft Learn
+# List bundles - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

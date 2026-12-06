@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-18T00:00:00.0000000Z
 updated_at: 2026-04-20T22:56:00.0000000Z
-git_commit_id: a4f8b5ce6a14f66069f7deca1b6342e438a7f93c
 ---
 
-# Get primaryChannel - Microsoft Graph v1.0 | Microsoft Learn
+# Get primaryChannel - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

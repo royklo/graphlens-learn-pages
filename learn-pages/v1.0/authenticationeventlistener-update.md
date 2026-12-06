@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-23T00:00:00.0000000Z
-updated_at: 2026-05-01T00:34:00.0000000Z
-git_commit_id: cc269ec1b01bc00c00c2a0949aa0cdda6a9838ed
+updated_at: 2026-12-05T00:41:00.0000000Z
 ---
 
-# Update authenticationEventListener - Microsoft Graph v1.0 | Microsoft Learn
+# Update authenticationEventListener - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -86,7 +84,6 @@ If successful, this method returns a `204 No Content` response code.
 
 The following example shows a request to update an authentication event listener's trigger conditions.
 
-# [HTTP](#tab/http)
 ```msgraph
 PATCH https://graph.microsoft.com/v1.0/identity/authenticationEventListeners/990d94e5-cc8f-4c4b-97b4-27e2678aac28
 Content-Type: application/json
@@ -101,11 +98,9 @@ Content-Type: application/json
                 }
             ]
         }
-    },
+    }
 }
 ```
-
----
 
 #### Response
 
@@ -136,7 +131,7 @@ Content-Type: application/json
 
 #### Response
 
-The following example shows the response to a request to add an application to an authentication event listener's trigger conditions:
+The following example shows the response to a request to add an application to the trigger conditions for an authentication event listener.
 
 ```http
 HTTP/1.1 201 Created

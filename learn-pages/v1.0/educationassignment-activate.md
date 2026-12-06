@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2025-10-30T02:06:00.0000000Z
-git_commit_id: 915644469ecb937109357add8d8f8b26defb2acd
 ---
 
-# educationAssignment: activate - Microsoft Graph v1.0 | Microsoft Learn
+# educationAssignment: activate - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

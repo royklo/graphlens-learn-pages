@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-29T00:00:00.0000000Z
 updated_at: 2026-11-24T00:41:00.0000000Z
-git_commit_id: ae1778cb7b0bd1311e3dcef66ee36b757146b1c1
 ---
 
-# Update case management case - Microsoft Graph beta | Microsoft Learn
+# Update case management case - Microsoft Graph beta
 
 Namespace: microsoft.graph.security.caseManagement
 

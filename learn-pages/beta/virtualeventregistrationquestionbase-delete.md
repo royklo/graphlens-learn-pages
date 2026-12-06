@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2026-05-23T00:38:00.0000000Z
-git_commit_id: c641bb6e5acadbba0da7c253ec0ee324249e16c3
 ---
 
-# Delete virtualEventRegistrationQuestionBase - Microsoft Graph beta | Microsoft Learn
+# Delete virtualEventRegistrationQuestionBase - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-24T00:00:00.0000000Z
 updated_at: 2024-11-27T15:54:00.0000000Z
-git_commit_id: fd5f2260d0e5cf72fbe148c454a65a8d5ccd202d
 ---
 
-# Get a member - Microsoft Graph v1.0 | Microsoft Learn
+# Get a member - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

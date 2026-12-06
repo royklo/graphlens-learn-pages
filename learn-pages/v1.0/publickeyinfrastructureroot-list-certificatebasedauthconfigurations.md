@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-23T00:00:00.0000000Z
 updated_at: 2025-12-16T23:23:00.0000000Z
-git_commit_id: 112c84caccbaafa41d43a678c4335f697d110e02
 ---
 
-# List certificateBasedAuthPki objects - Microsoft Graph v1.0 | Microsoft Learn
+# List certificateBasedAuthPki objects - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

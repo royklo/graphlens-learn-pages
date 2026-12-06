@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-19T00:00:00.0000000Z
 updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
 ---
 
-# Create corsConfiguration_v2 - Microsoft Graph beta | Microsoft Learn
+# Create corsConfiguration_v2 - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

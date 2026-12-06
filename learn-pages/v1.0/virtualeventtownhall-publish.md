@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-22T00:00:00.0000000Z
 updated_at: 2026-07-29T00:35:00.0000000Z
-git_commit_id: 12a1a2fe692a496aac0bf67daad9ce97def96209
 ---
 
-# virtualEventTownhall: publish - Microsoft Graph v1.0 | Microsoft Learn
+# virtualEventTownhall: publish - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

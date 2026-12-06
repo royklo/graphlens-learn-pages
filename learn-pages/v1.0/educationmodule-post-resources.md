@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-02-06T00:03:00.0000000Z
-git_commit_id: b87677869537c254d36aef9948178c336a0349d8
 ---
 
-# Create educationModuleResource - Microsoft Graph v1.0 | Microsoft Learn
+# Create educationModuleResource - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-10T00:00:00.0000000Z
 updated_at: 2025-12-31T00:39:00.0000000Z
-git_commit_id: 704e8c23c296db229d5d61066b6274e84bf9feab
 ---
 
-# worksheetCollection: add - Microsoft Graph v1.0 | Microsoft Learn
+# worksheetCollection: add - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

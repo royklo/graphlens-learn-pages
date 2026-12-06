@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-03-14T00:49:00.0000000Z
-git_commit_id: 2ee80d5295056dbe835047da030d10511c40b152
 ---
 
-# configureAssignments action - Microsoft Graph beta | Microsoft Learn
+# configureAssignments action - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

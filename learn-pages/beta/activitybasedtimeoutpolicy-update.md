@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-26T00:00:00.0000000Z
 updated_at: 2025-08-21T23:22:00.0000000Z
-git_commit_id: 1df4cd9bc92c84e86fc0028f5fc5139ab4ac4fdd
 ---
 
-# Update activitybasedtimeoutpolicy - Microsoft Graph beta | Microsoft Learn
+# Update activitybasedtimeoutpolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
-updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
+updated_at: 2026-12-05T00:41:00.0000000Z
 ---
 
-# participant: startHoldMusic - Microsoft Graph v1.0 | Microsoft Learn
+# participant: startHoldMusic - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -63,7 +61,6 @@ If successful, this method returns a `202 Accepted` response code and a [startHo
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/v1.0/communications/calls/e141b67c-90fd-455d-858b-b48a40b9cc8d/participants/fa1e9582-7145-4ca3-bcd8-577f561fcb6e/startHoldMusic
 Content-type: application/json
@@ -73,14 +70,12 @@ Content-type: application/json
     "@odata.type": "#microsoft.graph.mediaPrompt",
     "mediaInfo": {
       "@odata.type": "#microsoft.graph.mediaInfo",
-      "uri": "https://bot.contoso.com/onHold.wav",
-    },
+      "uri": "https://bot.contoso.com/onHold.wav"
+    }
   },
-  "clientContext": "d45324c1-fcb5-430a-902c-f20af696537c",
+  "clientContext": "d45324c1-fcb5-430a-902c-f20af696537c"
 }
 ```
-
----
 
 ### Response
 

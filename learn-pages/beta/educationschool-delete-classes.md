@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: 38c16680da953f582b7506d401cf8b10ac166a69
 ---
 
-# Remove educationClass - Microsoft Graph beta | Microsoft Learn
+# Remove educationClass - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

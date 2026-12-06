@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-03-04T01:01:00.0000000Z
-git_commit_id: cea71bd2d46feddba557d53ba81a491e782d0747
 ---
 
-# Get authorizationPolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Get authorizationPolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

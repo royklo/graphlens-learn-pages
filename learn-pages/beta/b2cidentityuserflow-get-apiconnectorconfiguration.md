@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 993ad8fb4f29d65fe1e9b33ee8462ed4f3ad838a
 ---
 
-# Get userFlowApiConnectorConfiguration - Microsoft Graph beta | Microsoft Learn
+# Get userFlowApiConnectorConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

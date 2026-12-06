@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2026-08-05T00:35:00.0000000Z
-git_commit_id: 92e2b8c476932df95dd3a515da8d350f203e7d99
 ---
 
-# Get chatMessageHostedContent - Microsoft Graph v1.0 | Microsoft Learn
+# Get chatMessageHostedContent - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

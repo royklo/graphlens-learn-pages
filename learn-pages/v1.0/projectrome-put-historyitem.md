@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 0688fa5e5d35d106600e274e3830d2ebaa63c249
 ---
 
-# Create or replace an activityHistoryItem - Microsoft Graph v1.0 | Microsoft Learn
+# Create or replace an activityHistoryItem - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

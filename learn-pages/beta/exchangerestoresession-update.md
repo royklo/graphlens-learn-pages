@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-26T00:00:00.0000000Z
 updated_at: 2026-09-11T21:50:00.0000000Z
-git_commit_id: dea208339008d0e86fe14f06ad027fe63324531f
 ---
 
-# Update exchangeRestoreSession - Microsoft Graph beta | Microsoft Learn
+# Update exchangeRestoreSession - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

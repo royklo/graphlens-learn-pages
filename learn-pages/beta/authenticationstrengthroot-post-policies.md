@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-25T00:00:00.0000000Z
 updated_at: 2025-12-03T00:23:00.0000000Z
-git_commit_id: 5e1e85b206a0766fe45a1a4c00dd5cba3423bd00
 ---
 
-# Create authenticationStrengthPolicy - Microsoft Graph beta | Microsoft Learn
+# Create authenticationStrengthPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

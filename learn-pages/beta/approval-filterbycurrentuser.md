@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-08-15T09:19:00.0000000Z
-git_commit_id: 711ea91205f5fbeee4a5374a9f50185d6bb814c9
 ---
 
-# approval: filterByCurrentUser - Microsoft Graph beta | Microsoft Learn
+# approval: filterByCurrentUser - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

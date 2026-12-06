@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-20T00:00:00.0000000Z
 updated_at: 2025-12-18T00:39:00.0000000Z
-git_commit_id: 311e4255aee1c133ddefe8ed558456b86d6293de
 ---
 
-# Create accessPackageAssignmentPolicy - Microsoft Graph beta | Microsoft Learn
+# Create accessPackageAssignmentPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

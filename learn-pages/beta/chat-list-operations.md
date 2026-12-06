@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-12-29T21:32:00.0000000Z
-git_commit_id: ef95c588235738ee2e3e57aba89aeb4e8754f497
 ---
 
-# List operations on a chat - Microsoft Graph beta | Microsoft Learn
+# List operations on a chat - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

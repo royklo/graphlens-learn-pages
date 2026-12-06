@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
 ---
 
-# Add app to chat - Microsoft Graph beta | Microsoft Learn
+# Add app to chat - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -110,7 +108,8 @@ The following example shows a request.
 POST https://graph.microsoft.com/beta/chats/19:ea28e88c00e94c7786b065394a61f296@thread.v2/installedApps
 Content-Type: application/json
 
-{"teamsApp@odata.bind" : "https://graph.microsoft.com/beta/appCatalogs/teamsApps/2b524e28-95ce-4c9b-9773-4a5bd6ec1770",
+{
+	"teamsApp@odata.bind" : "https://graph.microsoft.com/beta/appCatalogs/teamsApps/2b524e28-95ce-4c9b-9773-4a5bd6ec1770",
     "consentedPermissionSet": {
         "resourceSpecificPermissions": [
         {

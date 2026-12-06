@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-30T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
-git_commit_id: 82693deb18168b1d501af064abd5febf604d9bae
 ---
 
-# Update federatedTokenValidationPolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Update federatedTokenValidationPolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

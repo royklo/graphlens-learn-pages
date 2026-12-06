@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-18T00:00:00.0000000Z
 updated_at: 2026-02-10T00:34:00.0000000Z
-git_commit_id: 6414f1922f840d85da5021fbec409088371a6b38
 ---
 
-# event: permanentDelete - Microsoft Graph beta | Microsoft Learn
+# event: permanentDelete - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

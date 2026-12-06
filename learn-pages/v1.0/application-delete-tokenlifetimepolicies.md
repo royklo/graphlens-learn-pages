@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-26T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: 4dd20faedfc0854355b498285a6ebab7adf2c498
 ---
 
-# Remove tokenLifetimePolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Remove tokenLifetimePolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

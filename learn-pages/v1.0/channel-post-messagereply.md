@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-19T00:00:00.0000000Z
 updated_at: 2026-05-16T16:53:00.0000000Z
-git_commit_id: 4021e4fff4ba01d4a57375faf9d983c40e413ee6
 ---
 
-# Reply to a message in a channel - Microsoft Graph v1.0 | Microsoft Learn
+# Reply to a message in a channel - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

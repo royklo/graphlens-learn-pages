@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2026-03-20T00:36:00.0000000Z
-git_commit_id: 69661ab612be716bea501193e27c33a83d94f14e
 ---
 
-# List partners - Microsoft Graph beta | Microsoft Learn
+# List partners - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

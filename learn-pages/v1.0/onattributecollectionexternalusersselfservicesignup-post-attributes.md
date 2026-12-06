@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-16T00:00:00.0000000Z
 updated_at: 2025-12-03T17:24:00.0000000Z
-git_commit_id: f9782fb6b5d432dac005adf01e2b612869badee2
 ---
 
-# Add attribute (to user flow) - Microsoft Graph v1.0 | Microsoft Learn
+# Add attribute (to user flow) - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

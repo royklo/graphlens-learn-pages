@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-27T15:54:00.0000000Z
-git_commit_id: 13c3fd93929e139f6ce84420766c918164f17c52
 ---
 
-# Add gradingCategory - Microsoft Graph v1.0 | Microsoft Learn
+# Add gradingCategory - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

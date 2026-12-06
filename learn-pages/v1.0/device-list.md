@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-25T00:00:00.0000000Z
 updated_at: 2025-12-19T00:34:00.0000000Z
-git_commit_id: 38b2c3ba03fb7b240cb276fe29d225df3176935f
 ---
 
-# List devices - Microsoft Graph v1.0 | Microsoft Learn
+# List devices - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-22T00:00:00.0000000Z
 updated_at: 2026-02-06T00:35:00.0000000Z
-git_commit_id: af4913d8e8390800cbaca3051fb2a82baa856762
 ---
 
-# List usageRights for user - Microsoft Graph beta | Microsoft Learn
+# List usageRights for user - Microsoft Graph beta
 
 Namespace: microsoft.graph.cloudLicensing
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-14T00:00:00.0000000Z
 updated_at: 2025-11-28T00:32:00.0000000Z
-git_commit_id: a88f37ebf6f5c10fa98ff179fc1e14b4451c687a
 ---
 
-# Get deployment objects - Microsoft Graph beta | Microsoft Learn
+# Get deployment objects - Microsoft Graph beta
 
 Namespace: microsoft.graph.networkaccess
 

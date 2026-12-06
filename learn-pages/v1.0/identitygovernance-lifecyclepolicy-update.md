@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-11-02T00:00:00.0000000Z
 updated_at: 2026-11-17T00:48:00.0000000Z
-git_commit_id: 00334ab9285742532d79551798d86e1739121b93
 ---
 
-# Update lifecyclePolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Update lifecyclePolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.identityGovernance
 

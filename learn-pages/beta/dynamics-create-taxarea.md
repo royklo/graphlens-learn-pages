@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: 7dff29e917d40f74f552c2c2962e74c3f810c6a9
 ---
 
-# Create taxAreas - Microsoft Graph beta | Microsoft Learn
+# Create taxAreas - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

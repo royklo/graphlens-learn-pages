@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2025-05-07T01:58:00.0000000Z
-git_commit_id: 5b3fb4b88f30450ee67a63d173b5582abfdf6cf0
 ---
 
-# Get authorizationSystemTypeService - Microsoft Graph beta | Microsoft Learn
+# Get authorizationSystemTypeService - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

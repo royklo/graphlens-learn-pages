@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-11T00:00:00.0000000Z
 updated_at: 2026-03-20T00:36:00.0000000Z
-git_commit_id: de49e2b8745caec5fe94a0f487d1d08f442d68b1
 ---
 
-# Download a previous version - Microsoft Graph beta | Microsoft Learn
+# Download a previous version - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

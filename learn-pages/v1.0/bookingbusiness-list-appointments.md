@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-30T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
 ---
 
-# List appointments - Microsoft Graph v1.0 | Microsoft Learn
+# List appointments - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -84,7 +82,11 @@ Content-type: application/json
         {
             "id": "AAMkADKoAAA=",
             "selfServiceAppointmentId": "00000000-0000-0000-0000-000000000000",
-            "isLocationOnline": true,    "customerName": "Jordan Miller",    "customerEmailAddress": "jordanm@contoso.com",    "customerPhone": "213-555-0199",    "customerNotes": null,	
+            "isLocationOnline": true,
+	    "customerName": "Jordan Miller",
+	    "customerEmailAddress": "jordanm@contoso.com",
+	    "customerPhone": "213-555-0199",
+	    "customerNotes": null,	
             "joinWebUrl": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTlhZTE3MDUtODk0Yy00MGZkLTlhNzktN2FmYTk3MDUxNmE2%40thread.v2/0?context=%7b%22Tid%22%3a%22995fa18c-b557-4694-8d07-b89779d6dc77%22%2c%22Oid%22%3a%22d4d260ab-989d-490e-b121-e2066391807a%22%7d",
             "customers": [
                 {

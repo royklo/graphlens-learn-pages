@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-26T00:00:00.0000000Z
 updated_at: 2026-09-29T01:37:00.0000000Z
-git_commit_id: b856d7e93d32f42cf81289d801874c14b22ed089
 ---
 
-# Update custom properties of a fileStorageContainer  - Microsoft Graph v1.0 | Microsoft Learn
+# Update custom properties of a fileStorageContainer  - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

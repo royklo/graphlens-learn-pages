@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-16T00:00:00.0000000Z
 updated_at: 2026-04-20T22:56:00.0000000Z
-git_commit_id: 30b946ea7b691d94a9673d8344086c9a3963f03a
 ---
 
-# List channels - Microsoft Graph v1.0 | Microsoft Learn
+# List channels - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

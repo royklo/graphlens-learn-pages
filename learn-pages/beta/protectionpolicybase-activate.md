@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-28T00:00:00.0000000Z
 updated_at: 2026-03-04T01:01:00.0000000Z
-git_commit_id: f8ea9b447b4302c3d598252c8fe2115257d78f2a
 ---
 
-# protectionPolicyBase: activate - Microsoft Graph beta | Microsoft Learn
+# protectionPolicyBase: activate - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

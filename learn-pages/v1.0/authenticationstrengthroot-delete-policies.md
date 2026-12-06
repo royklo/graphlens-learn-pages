@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-28T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 6fae85c6de0caac3f8983049f416c4cb253b3099
 ---
 
-# Delete authenticationStrengthPolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Delete authenticationStrengthPolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

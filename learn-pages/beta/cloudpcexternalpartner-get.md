@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-08-22T00:00:00.0000000Z
 updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: 70e42995c9d061fcde61d34397f0a02e0d5dd234
 ---
 
-# Get cloudPcExternalPartner - Microsoft Graph beta | Microsoft Learn
+# Get cloudPcExternalPartner - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

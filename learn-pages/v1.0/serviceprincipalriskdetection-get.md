@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2026-02-24T00:29:00.0000000Z
-git_commit_id: 964c0213d9cbba4adacd6294d67244f76943e303
 ---
 
-# Get servicePrincipalRiskDetection - Microsoft Graph v1.0 | Microsoft Learn
+# Get servicePrincipalRiskDetection - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

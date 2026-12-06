@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-12-16T03:36:00.0000000Z
-git_commit_id: ff5a2e271f8b481bf06f35a989bc958dcbfd8139
 ---
 
-# Delete samlOrWsFedExternalDomainFederation - Microsoft Graph v1.0 | Microsoft Learn
+# Delete samlOrWsFedExternalDomainFederation - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

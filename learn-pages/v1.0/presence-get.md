@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: 28736242403a674a08077ed942930171d7db38d9
 ---
 
-# Get presence - Microsoft Graph v1.0 | Microsoft Learn
+# Get presence - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

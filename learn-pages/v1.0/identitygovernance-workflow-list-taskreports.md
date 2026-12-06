@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: d0e0afb0cca6cbaf3021a0cec13dd4d0cbf30a29
 ---
 
-# List taskReports - Microsoft Graph v1.0 | Microsoft Learn
+# List taskReports - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.identityGovernance
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-25T00:00:00.0000000Z
 updated_at: 2026-02-18T00:39:00.0000000Z
-git_commit_id: 2faf59ec2d9b1c1ab2d8a44a7cf445a92a5f4b53
 ---
 
-# directoryRole: delta - Microsoft Graph v1.0 | Microsoft Learn
+# directoryRole: delta - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

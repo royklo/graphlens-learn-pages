@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-08T00:00:00.0000000Z
 updated_at: 2026-10-01T14:44:00.0000000Z
-git_commit_id: 810b4a575519d7a1d4a8dd6883a06e9ce983f08f
 ---
 
-# Get callTranscript - Microsoft Graph beta | Microsoft Learn
+# Get callTranscript - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

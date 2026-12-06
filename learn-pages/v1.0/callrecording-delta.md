@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-02T00:00:00.0000000Z
 updated_at: 2026-03-07T00:41:00.0000000Z
-git_commit_id: 7aeb175f9acc83ac0608d5c0e9410a73e2486c6f
 ---
 
-# callRecording: delta - Microsoft Graph v1.0 | Microsoft Learn
+# callRecording: delta - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-27T00:00:00.0000000Z
 updated_at: 2026-11-19T00:47:00.0000000Z
-git_commit_id: 06d79d35af25a4b12cbbdf58658bfe3bc8a8243f
 ---
 
-# Get agentIdentityBlueprintPrincipal - Microsoft Graph beta | Microsoft Learn
+# Get agentIdentityBlueprintPrincipal - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

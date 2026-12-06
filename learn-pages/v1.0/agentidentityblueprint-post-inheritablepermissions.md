@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-26T00:00:00.0000000Z
 updated_at: 2026-03-24T16:02:00.0000000Z
-git_commit_id: 55c203565b34a91b9db0970f4c9a7bc02e06019f
 ---
 
-# Create inheritablePermission - Microsoft Graph v1.0 | Microsoft Learn
+# Create inheritablePermission - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

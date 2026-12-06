@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-06-15T00:00:00.0000000Z
 updated_at: 2026-08-18T00:35:00.0000000Z
-git_commit_id: 0523e7838741c0c2a68005fdc0050ba1a92a0d09
 ---
 
-# participant: reportSyntheticMedia - Microsoft Graph beta | Microsoft Learn
+# participant: reportSyntheticMedia - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

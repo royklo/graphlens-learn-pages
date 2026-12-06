@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-31T00:00:00.0000000Z
 updated_at: 2026-10-22T00:39:00.0000000Z
-git_commit_id: e5301051095c776623811077f070f988ce324bcf
 ---
 
-# Update lifecyclePolicyRule - Microsoft Graph beta | Microsoft Learn
+# Update lifecyclePolicyRule - Microsoft Graph beta
 
 Namespace: microsoft.graph.identityGovernance
 

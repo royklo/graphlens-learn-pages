@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-05-11T23:47:00.0000000Z
-git_commit_id: 53adb336f94c204292156c8ea2b7114e1663b550
 ---
 
-# call: cancelMediaProcessing - Microsoft Graph beta | Microsoft Learn
+# call: cancelMediaProcessing - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -122,15 +120,19 @@ Content-Type: application/json
       "changeType": "deleted",
       "resourceUrl": "/communications/calls/57DAB8B1894C409AB240BD8BEAE78896/operations/0FE0623FD62842EDB4BD8AC290072CC5",
       "resourceData": {
-        "@odata.type": "#microsoft.graph.recordOperation",	"@odata.id": "/communications/calls/57DAB8B1894C409AB240BD8BEAE78896/operations/0FE0623FD62842EDB4BD8AC290072CC5",
-        "@odata.etag": "W/\"54451\"",	"id": "0fe0623f-d628-42ed-b4bd-8ac290072cc5",
-        "clientContext": "d45324c1-fcb5-430a-902c-f20af696537c",	"status": "failed",
+        "@odata.type": "#microsoft.graph.recordOperation",
+		"@odata.id": "/communications/calls/57DAB8B1894C409AB240BD8BEAE78896/operations/0FE0623FD62842EDB4BD8AC290072CC5",
+        "@odata.etag": "W/\"54451\"",
+		"id": "0fe0623f-d628-42ed-b4bd-8ac290072cc5",
+        "clientContext": "d45324c1-fcb5-430a-902c-f20af696537c",
+		"status": "failed",
         "resultInfo": {
           "@odata.type": "#microsoft.graph.resultInfo",
           "code": 400,
           "subcode": 8508,
           "message": "Action failed, the operation was cancelled."
-        },	"recordingLocation": "",
+        },
+		"recordingLocation": "",
         "recordingAccessToken": "",
         "completionReason": "operationCanceled"
       }

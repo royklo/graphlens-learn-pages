@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-07-31T00:00:00.0000000Z
 updated_at: 2025-12-22T21:47:00.0000000Z
-git_commit_id: 6fa75d5c15ed916457f1326a1b61647215e58988
 ---
 
-# Delete phoneAuthenticationMethod - Microsoft Graph v1.0 | Microsoft Learn
+# Delete phoneAuthenticationMethod - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

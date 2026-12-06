@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-05-22T00:00:00.0000000Z
 updated_at: 2025-06-03T23:42:00.0000000Z
-git_commit_id: b1c046eea449fd6e2a5c5c0935ec880812834485
 ---
 
-# Create driveProtectionUnitsBulkAdditionJob - Microsoft Graph v1.0 | Microsoft Learn
+# Create driveProtectionUnitsBulkAdditionJob - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

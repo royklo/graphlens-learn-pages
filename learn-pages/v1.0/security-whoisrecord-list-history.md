@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-23T02:13:00.0000000Z
-git_commit_id: d797243f2c9ab27f698f35ebea0b72fac5ceecff
 ---
 
-# List history - Microsoft Graph v1.0 | Microsoft Learn
+# List history - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

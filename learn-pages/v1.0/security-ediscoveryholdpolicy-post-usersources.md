@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-30T00:00:00.0000000Z
 updated_at: 2026-04-10T01:40:00.0000000Z
-git_commit_id: d2d08fce078a9d3f26af609ea635ba5e7f613474
 ---
 
-# Create userSource - Microsoft Graph v1.0 | Microsoft Learn
+# Create userSource - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

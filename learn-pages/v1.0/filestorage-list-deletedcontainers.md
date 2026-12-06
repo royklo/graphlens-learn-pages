@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-12T00:00:00.0000000Z
 updated_at: 2026-04-17T00:35:00.0000000Z
-git_commit_id: b74c150a3afded0f475b5fc8186f8276f09d4b7a
 ---
 
-# List deleted fileStoageContainers - Microsoft Graph v1.0 | Microsoft Learn
+# List deleted fileStoageContainers - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-03-05T00:35:00.0000000Z
-git_commit_id: d42c3e90f3467becacd1213ac4a4fd66135f4d67
 ---
 
-# Get alert (deprecated) - Microsoft Graph beta | Microsoft Learn
+# Get alert (deprecated) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

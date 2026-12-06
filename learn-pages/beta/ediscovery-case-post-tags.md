@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-10T00:00:00.0000000Z
 updated_at: 2025-12-10T00:42:00.0000000Z
-git_commit_id: b2b3138b77b9e81e0beba12b65acfc255b91d279
 ---
 
-# Create tag - Microsoft Graph beta | Microsoft Learn
+# Create tag - Microsoft Graph beta
 
 Namespace: microsoft.graph.ediscovery
 

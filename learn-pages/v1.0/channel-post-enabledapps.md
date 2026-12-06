@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-16T00:00:00.0000000Z
 updated_at: 2026-04-07T22:18:00.0000000Z
-git_commit_id: 25d939b1a39614bb98f26888ab0eeefd85a530c2
 ---
 
-# Add teamsApp - Microsoft Graph v1.0 | Microsoft Learn
+# Add teamsApp - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

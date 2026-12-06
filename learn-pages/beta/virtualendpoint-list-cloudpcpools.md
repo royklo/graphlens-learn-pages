@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-23T00:00:00.0000000Z
 updated_at: 2026-10-07T00:39:00.0000000Z
-git_commit_id: 566faf0ce047e2b37cd99efc587b82b4fe464a66
 ---
 
-# List cloudPcPools - Microsoft Graph beta | Microsoft Learn
+# List cloudPcPools - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-15T00:00:00.0000000Z
 updated_at: 2026-09-29T01:37:00.0000000Z
-git_commit_id: db3296e175af4c18874d8124b694976030b43fc4
 ---
 
-# List siteProtectionUnits - Microsoft Graph beta | Microsoft Learn
+# List siteProtectionUnits - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

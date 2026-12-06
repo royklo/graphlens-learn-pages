@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-23T00:00:00.0000000Z
 updated_at: 2026-10-24T00:35:00.0000000Z
-git_commit_id: 0f1c3570e9883b746ec43039e18de10093a078f6
 ---
 
-# relatedTenant: refreshStatus - Microsoft Graph v1.0 | Microsoft Learn
+# relatedTenant: refreshStatus - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

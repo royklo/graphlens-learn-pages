@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-30T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
-git_commit_id: 44a5673cc230ca288d5ca64724a96a0fe9b091e8
 ---
 
-# Delete crossTenantMigrationJob - Microsoft Graph beta | Microsoft Learn
+# Delete crossTenantMigrationJob - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

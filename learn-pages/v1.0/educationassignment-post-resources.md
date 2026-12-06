@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-21T00:00:00.0000000Z
 updated_at: 2025-09-24T01:05:00.0000000Z
-git_commit_id: a3106bcddb7b15a260136351eb1665e6d8088356
 ---
 
-# Create educationAssignmentResource - Microsoft Graph v1.0 | Microsoft Learn
+# Create educationAssignmentResource - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -102,7 +100,14 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/education/classes/72a7baec-c3e9-4213-a850-f62de0adad5f/assignments/1618dfb0-3ff2-4edf-8d5c-b8f81df00e80/resources
 Content-type: application/json
 
-{"distributeForStudentWork": false,"resource": {	"displayName": "Where the Wonders of Learning Never Cease | Wonderopolis",	"link": "https://wonderopolis.org/",	"thumbnailPreviewUrl": null,	"@odata.type": "#microsoft.graph.educationLinkResource"}
+{
+	"distributeForStudentWork": false,
+	"resource": {
+		"displayName": "Where the Wonders of Learning Never Cease | Wonderopolis",
+		"link": "https://wonderopolis.org/",
+		"thumbnailPreviewUrl": null,
+		"@odata.type": "#microsoft.graph.educationLinkResource"
+	}
 }
 ```
 
@@ -119,8 +124,33 @@ The following example shows the response.
 HTTP/1.1 201 Created
 Content-type: application/json
 
-{"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/resources/$entity",
-  "assignmentResourceUrl": null,  "id": "a2f95693-aea2-4d5e-a936-11ef390f8f20","resource": {	"@odata.type": "#microsoft.graph.educationLinkResource",	"displayName": "Where the Wonders of Learning Never Cease | Wonderopolis",	"createdDateTime": "2021-09-13T15:50:39.0017937Z",	"lastModifiedDateTime": "2021-09-13T15:50:39.0017937Z",	"link": "https://wonderopolis.org/",	"createdBy": {		"application": null,		"device": null,		"user": {			"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",			"displayName": null		}	},	"lastModifiedBy": {		"application": null,		"device": null,		"user": {			"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",			"displayName": null		}	}}
+{
+	"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/resources/$entity",
+  "assignmentResourceUrl": null,  
+	"id": "a2f95693-aea2-4d5e-a936-11ef390f8f20",
+	"resource": {
+		"@odata.type": "#microsoft.graph.educationLinkResource",
+		"displayName": "Where the Wonders of Learning Never Cease | Wonderopolis",
+		"createdDateTime": "2021-09-13T15:50:39.0017937Z",
+		"lastModifiedDateTime": "2021-09-13T15:50:39.0017937Z",
+		"link": "https://wonderopolis.org/",
+		"createdBy": {
+			"application": null,
+			"device": null,
+			"user": {
+				"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",
+				"displayName": null
+			}
+		},
+		"lastModifiedBy": {
+			"application": null,
+			"device": null,
+			"user": {
+				"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",
+				"displayName": null
+			}
+		}
+	}
 }
 ```
 
@@ -140,7 +170,8 @@ Content-type: application/json
     "resource": {
         "@odata.type": "microsoft.graph.educationWordResource",
         "displayName": "Issues and PR in guthub.docx",
-        "fileUrl": "https://graph.microsoft.com/v1.0/drives/b!DPA6q59Tw0mtgmyXRUmrQRqBZTesG-lMkl1cBmvvMeUEWrOk89nKRpUEr4ZhNYBc/items/016XPCQEELISJB7NVNVBAK7V4UIF6Q27U2"									  
+        "fileUrl": "https://graph.microsoft.com/v1.0/drives/b!DPA6q59Tw0mtgmyXRUmrQRqBZTesG-lMkl1cBmvvMeUEWrOk89nKRpUEr4ZhNYBc/items/016XPCQEELISJB7NVNVBAK7V4UIF6Q27U2"
+										  
     }
 }
 ```
@@ -199,7 +230,15 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/education/classes/72a7baec-c3e9-4213-a850-f62de0adad5f/assignments/1618dfb0-3ff2-4edf-8d5c-b8f81df00e80/resources
 Content-type: application/json
 
-{"distributeForStudentWork":false,"resource": {	"displayName": "article.pdf",	"file": {		"odataid": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXoOOmEQNO79QpIMPdOmY3nf/items/01QTY63RPHKSP6THE4ORD2RQAR6MQLF26G"	},	"@odata.type": "#microsoft.graph.educationFileResource"}
+{
+	"distributeForStudentWork":false,
+	"resource": {
+		"displayName": "article.pdf",
+		"file": {
+			"odataid": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXoOOmEQNO79QpIMPdOmY3nf/items/01QTY63RPHKSP6THE4ORD2RQAR6MQLF26G"
+		},
+		"@odata.type": "#microsoft.graph.educationFileResource"
+	}
 }
 ```
 
@@ -282,7 +321,31 @@ Content-type: application/json
 
 {
     "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/resources/$entity",
-    "assignmentResourceUrl": null,"id": "517b36a6-9ca2-4e7b-9748-3af25f5cd4fd","resource": {	"@odata.type": "#microsoft.graph.educationExcelResource",	"displayName": "Graph Doc pages.xlsx",	"createdDateTime": "2021-09-13T15:50:49.7107759Z",	"lastModifiedDateTime": "2021-09-13T15:50:49.7107759Z",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXoOOmEQNO79QpIMPdOmY3nf/items/01QTY63RIR7PSV4JJSFJHKNPUVUWGPW4O2",	"createdBy": {		"application": null,		"device": null,		"user": {			"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",			"displayName": null		}	},	"lastModifiedBy": {		"application": null,		"device": null,		"user": {			"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",			"displayName": null		}	}}
+    "assignmentResourceUrl": null,
+	"id": "517b36a6-9ca2-4e7b-9748-3af25f5cd4fd",
+	"resource": {
+		"@odata.type": "#microsoft.graph.educationExcelResource",
+		"displayName": "Graph Doc pages.xlsx",
+		"createdDateTime": "2021-09-13T15:50:49.7107759Z",
+		"lastModifiedDateTime": "2021-09-13T15:50:49.7107759Z",
+		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXoOOmEQNO79QpIMPdOmY3nf/items/01QTY63RIR7PSV4JJSFJHKNPUVUWGPW4O2",
+		"createdBy": {
+			"application": null,
+			"device": null,
+			"user": {
+				"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",
+				"displayName": null
+			}
+		},
+		"lastModifiedBy": {
+			"application": null,
+			"device": null,
+			"user": {
+				"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",
+				"displayName": null
+			}
+		}
+	}
 }
 ```
 
@@ -322,8 +385,31 @@ Content-type: application/json
 
 {
   "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/resources/$entity",
-  "assignmentResourceUrl": null,"id": "3cb7968b-082f-4756-bdfb-782b4538cc0a","resource": {	"@odata.type": "#microsoft.graph.educationPowerPointResource",
-    "displayName": "state diagram.pptx",	"createdDateTime": "2021-09-13T15:50:58.5428117Z",	"lastModifiedDateTime": "2021-09-13T15:50:58.5428117Z",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXoOOmEQNO79QpIMPdOmY3nf/items/01QTY63RN327OXRN6EVFE2Q5FRJZTN5EOJ",	"createdBy": {		"application": null,		"device": null,		"user": {			"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",			"displayName": null		}	},	"lastModifiedBy": {		"application": null,		"device": null,		"user": {			"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",			"displayName": null		}	}}
+  "assignmentResourceUrl": null,
+	"id": "3cb7968b-082f-4756-bdfb-782b4538cc0a",
+	"resource": {
+		"@odata.type": "#microsoft.graph.educationPowerPointResource",
+    "displayName": "state diagram.pptx",
+		"createdDateTime": "2021-09-13T15:50:58.5428117Z",
+		"lastModifiedDateTime": "2021-09-13T15:50:58.5428117Z",
+		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXoOOmEQNO79QpIMPdOmY3nf/items/01QTY63RN327OXRN6EVFE2Q5FRJZTN5EOJ",
+		"createdBy": {
+			"application": null,
+			"device": null,
+			"user": {
+				"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",
+				"displayName": null
+			}
+		},
+		"lastModifiedBy": {
+			"application": null,
+			"device": null,
+			"user": {
+				"id": "f3a5344e-dbde-48b0-be24-b5b62a243836",
+				"displayName": null
+			}
+		}
+	}
 }
 ```
 

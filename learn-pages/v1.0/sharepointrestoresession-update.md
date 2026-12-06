@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-30T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: 4eeccb563cfcf0c25b63bd8319b4e7529e33a95c
 ---
 
-# Update sharePointRestoreSession - Microsoft Graph v1.0 | Microsoft Learn
+# Update sharePointRestoreSession - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

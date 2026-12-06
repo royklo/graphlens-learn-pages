@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-01-10T00:09:00.0000000Z
-git_commit_id: e606e5216602f40a6c97fc5347609241b3c8f74f
 ---
 
-# managedDeviceEnrollmentAbandonmentSummary function - Microsoft Graph beta | Microsoft Learn
+# managedDeviceEnrollmentAbandonmentSummary function - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

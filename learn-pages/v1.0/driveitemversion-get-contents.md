@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-11T00:00:00.0000000Z
 updated_at: 2026-03-20T00:36:00.0000000Z
-git_commit_id: de49e2b8745caec5fe94a0f487d1d08f442d68b1
 ---
 
-# Download contents of a driveItemVersion resource - Microsoft Graph v1.0 | Microsoft Learn
+# Download contents of a driveItemVersion resource - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-14T00:00:00.0000000Z
 updated_at: 2025-05-26T23:51:00.0000000Z
-git_commit_id: c6c92197325c9ca2b6d1bb589e2fb08a0f6d6dfb
 ---
 
-# fileStorageContainer: unlock - Microsoft Graph v1.0 | Microsoft Learn
+# fileStorageContainer: unlock - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

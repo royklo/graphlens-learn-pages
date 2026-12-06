@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-11T00:00:00.0000000Z
 updated_at: 2026-04-28T10:37:00.0000000Z
-git_commit_id: 9e1d2983f8e5e6eeceac7372b4ab4a0ffe8557e1
 ---
 
-# Create agentUser - Microsoft Graph beta | Microsoft Learn
+# Create agentUser - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

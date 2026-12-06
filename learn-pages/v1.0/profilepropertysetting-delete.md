@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-16T00:00:00.0000000Z
 updated_at: 2026-05-19T00:43:00.0000000Z
-git_commit_id: 67692f869f779cc48863580541b30c47e36282bf
 ---
 
-# Delete profilePropertySetting - Microsoft Graph v1.0 | Microsoft Learn
+# Delete profilePropertySetting - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

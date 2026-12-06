@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-01-31T00:00:00.0000000Z
 updated_at: 2026-05-01T04:08:00.0000000Z
-git_commit_id: 4e62fb603a681a92f7588bb24a2064c0714830f7
 ---
 
-# Delete sharePointGroup - Microsoft Graph beta | Microsoft Learn
+# Delete sharePointGroup - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

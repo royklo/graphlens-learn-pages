@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-13T00:00:00.0000000Z
 updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: 16968f63e6301ad814fd8d9e8088f886977dbc5e
 ---
 
-# Update tenantAppManagementPolicy - Microsoft Graph v1.0 | Microsoft Learn
+# Update tenantAppManagementPolicy - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

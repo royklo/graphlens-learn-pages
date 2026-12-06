@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-18T00:00:00.0000000Z
 updated_at: 2026-08-27T00:29:00.0000000Z
-git_commit_id: 32dfe6dc5c66e88d18f3962542f0c69c1b8682cb
 ---
 
-# Restore crossTenantAccessPolicyConfigurationPartner - Microsoft Graph beta | Microsoft Learn
+# Restore crossTenantAccessPolicyConfigurationPartner - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

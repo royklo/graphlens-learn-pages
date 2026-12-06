@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-06-05T00:00:00.0000000Z
 updated_at: 2026-07-15T00:40:00.0000000Z
-git_commit_id: 7d874a6415281b01babcf6c5cb965b2fd7e70376
 ---
 
-# Update directorySetting - Microsoft Graph beta | Microsoft Learn
+# Update directorySetting - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

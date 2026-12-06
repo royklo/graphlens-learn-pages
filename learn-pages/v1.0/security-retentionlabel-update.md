@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-05-21T00:47:00.0000000Z
-git_commit_id: 6db4ee9ec8452b0f0b12feff50b268a4d5f60e4f
 ---
 
-# Update retentionLabel - Microsoft Graph v1.0 | Microsoft Learn
+# Update retentionLabel - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

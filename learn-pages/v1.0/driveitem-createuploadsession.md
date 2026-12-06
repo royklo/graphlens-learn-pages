@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-15T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: 9380066ad9b924c5a49671dc5c530ddee37d7a05
 ---
 
-# driveItem: createUploadSession - Microsoft Graph v1.0 | Microsoft Learn
+# driveItem: createUploadSession - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-02T00:00:00.0000000Z
 updated_at: 2025-12-10T02:10:00.0000000Z
-git_commit_id: 939e033e519a3043ea32383508a365384ac1765d
 ---
 
-# List recordings - Microsoft Graph v1.0 | Microsoft Learn
+# List recordings - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

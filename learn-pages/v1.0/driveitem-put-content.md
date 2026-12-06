@@ -1,10 +1,8 @@
 ---
-ms.date: 2017-09-10T00:00:00.0000000Z
 updated_at: 2026-08-11T00:43:00.0000000Z
-git_commit_id: b45fbd8922236982b1f5558996aba2ad8a6ceb0a
 ---
 
-# Upload small files - Microsoft Graph v1.0 | Microsoft Learn
+# Upload small files - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

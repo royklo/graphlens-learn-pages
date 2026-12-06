@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-03-21T00:39:00.0000000Z
-git_commit_id: ac8623553c5627e7bdf1daa25d1173d60fd64d81
 ---
 
-# List audio routing groups - Microsoft Graph beta | Microsoft Learn
+# List audio routing groups - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

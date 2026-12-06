@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-04-28T00:00:00.0000000Z
 updated_at: 2026-04-28T10:37:00.0000000Z
-git_commit_id: 4dc274c618ba19ac70bd335aa314b315221fe83e
 ---
 
-# Update agentCardManifest - Microsoft Graph beta | Microsoft Learn
+# Update agentCardManifest - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

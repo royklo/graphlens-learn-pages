@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-08T00:00:00.0000000Z
 updated_at: 2026-05-19T23:46:00.0000000Z
-git_commit_id: d97d0c66ef158fbf8dacee692828264c9b1ede1d
 ---
 
-# Get attachment - Microsoft Graph beta | Microsoft Learn
+# Get attachment - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -610,13 +608,15 @@ Thread-Topic: Let's go for lunch
 Thread-Index: AdTPqxOmg4AXoJV960a1j5NrJCHYjA==
 X-MS-Exchange-MessageSentRepresentingType: 1
 Date: Thu, 28 Feb 2019 21:17:58 +0000
-Message-ID:<CY4PR2201MB1046E9C83FC42478EF4EE283C9750@CY4PR2201MB1046.namprd22.prod.outlook.com>
+Message-ID:
+	<CY4PR2201MB1046E9C83FC42478EF4EE283C9750@CY4PR2201MB1046.namprd22.prod.outlook.com>
 Content-Language: en-US
 X-MS-Has-Attach:
 X-MS-Exchange-Organization-SCL: -1
 X-MS-TNEF-Correlator:
 X-MS-Exchange-Organization-RecordReviewCfmType: 0
-Content-Type: multipart/alternative;boundary="_000_CY4PR2201MB1046E9C83FC42478EF4EE283C9750CY4PR2201MB1046_"
+Content-Type: multipart/alternative;
+	boundary="_000_CY4PR2201MB1046E9C83FC42478EF4EE283C9750CY4PR2201MB1046_"
 MIME-Version: 1.0
 
 --_000_CY4PR2201MB1046E9C83FC42478EF4EE283C9750CY4PR2201MB1046_

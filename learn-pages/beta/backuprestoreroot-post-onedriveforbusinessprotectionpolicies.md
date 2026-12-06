@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-26T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: 4d3c711bbb677f1a2f78296af529485e568b9c98
 ---
 
-# Create oneDriveForBusinessProtectionPolicy - Microsoft Graph beta | Microsoft Learn
+# Create oneDriveForBusinessProtectionPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

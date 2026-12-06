@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2025-10-14T00:54:00.0000000Z
-git_commit_id: 9f0dc190b7a5c875b4027e6a95855688fced5ae8
 ---
 
-# Get iosVppEBookAssignment - Microsoft Graph v1.0 | Microsoft Learn
+# Get iosVppEBookAssignment - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
-git_commit_id: c14b3b0e71c6f9c4006b6997f12e9e174f6d3154
 ---
 
-# Delete permissionGrantConditionSet from excludes collection of permissionGrantPolicy - Microsoft Graph beta | Microsoft Learn
+# Delete permissionGrantConditionSet from excludes collection of permissionGrantPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

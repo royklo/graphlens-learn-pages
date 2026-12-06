@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 4392e4d47b5358bf8a749a928a01346e83f0d951
 ---
 
-# onlineMeeting: createOrGet - Microsoft Graph beta | Microsoft Learn
+# onlineMeeting: createOrGet - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

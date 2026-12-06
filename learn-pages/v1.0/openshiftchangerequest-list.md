@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-18T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
 ---
 
-# List openShiftChangeRequests - Microsoft Graph v1.0 | Microsoft Learn
+# List openShiftChangeRequests - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -80,7 +78,30 @@ The following example shows the response.
 HTTP/1.1 200 OK
 Content-type: application/json
 
-{"value": [{	"id": "SREQ_0b87dd20-d5ed-4764-9c3e-cfc8516def09",	"openShiftId": "577b75d2-a927-48c0-a5d1-dc984894e7b8",	"assignedTo": "manager",	"state": "pending",	"senderUserId": "3fe0bc21-1398-4fd9-9713-52511b434c1e",	"senderDateTime": "2019-05-01T10:00:00Z",	"senderMessage": "Can I take this shift?",	"managerUserId": null,	"managerActionDateTime": null,	"managerActionMessage": null,	"createdDateTime": "2019-03-14T04:32:51.451Z",	"lastModifiedDateTime": "2019-03-14T05:32:51.451Z",	"lastModifiedBy": {		"application": null,		"device": null,		"conversation": null,		"user": {			"id": "366c0b19-49b1-41b5-a03f-9f3887bd0ed8",			"displayName": "John Doe"		}	}}]
+{
+	"value": [{
+		"id": "SREQ_0b87dd20-d5ed-4764-9c3e-cfc8516def09",
+		"openShiftId": "577b75d2-a927-48c0-a5d1-dc984894e7b8",
+		"assignedTo": "manager",
+		"state": "pending",
+		"senderUserId": "3fe0bc21-1398-4fd9-9713-52511b434c1e",
+		"senderDateTime": "2019-05-01T10:00:00Z",
+		"senderMessage": "Can I take this shift?",
+		"managerUserId": null,
+		"managerActionDateTime": null,
+		"managerActionMessage": null,
+		"createdDateTime": "2019-03-14T04:32:51.451Z",
+		"lastModifiedDateTime": "2019-03-14T05:32:51.451Z",
+		"lastModifiedBy": {
+			"application": null,
+			"device": null,
+			"conversation": null,
+			"user": {
+				"id": "366c0b19-49b1-41b5-a03f-9f3887bd0ed8",
+				"displayName": "John Doe"
+			}
+		}
+	}]
 }
 ```
 

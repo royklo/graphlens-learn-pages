@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-10-20T00:00:00.0000000Z
 updated_at: 2026-11-10T23:40:00.0000000Z
-git_commit_id: e81b766c50b010c7adb1bc3498450d8bba840456
 ---
 
-# Update mailboxFolder - Microsoft Graph v1.0 | Microsoft Learn
+# Update mailboxFolder - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

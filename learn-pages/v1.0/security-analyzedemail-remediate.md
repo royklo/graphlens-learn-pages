@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-27T00:00:00.0000000Z
 updated_at: 2026-10-07T00:39:00.0000000Z
-git_commit_id: d004c48e5a327d31cc3899048350a66e4177908a
 ---
 
-# analyzedEmail: remediate  - Microsoft Graph v1.0 | Microsoft Learn
+# analyzedEmail: remediate  - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

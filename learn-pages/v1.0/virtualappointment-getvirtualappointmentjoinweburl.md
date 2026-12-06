@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-12-16T23:23:00.0000000Z
-git_commit_id: 3e637d7ee1110a00988b62529b36574563656339
 ---
 
-# virtualAppointment: getVirtualAppointmentJoinWebUrl - Microsoft Graph v1.0 | Microsoft Learn
+# virtualAppointment: getVirtualAppointmentJoinWebUrl - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

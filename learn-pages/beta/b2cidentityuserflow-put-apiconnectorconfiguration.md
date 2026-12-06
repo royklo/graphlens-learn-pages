@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 03c4645cc08d7623a901721b85a94db5c3b7fb77
 ---
 
-# Configure an API connector in a user flow - Microsoft Graph beta | Microsoft Learn
+# Configure an API connector in a user flow - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

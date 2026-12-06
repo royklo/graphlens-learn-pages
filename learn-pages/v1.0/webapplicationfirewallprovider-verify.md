@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-14T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: 2908ecc066cc4e8290a57a1016834b9631f569e8
 ---
 
-# webApplicationFirewallProvider: verify - Microsoft Graph v1.0 | Microsoft Learn
+# webApplicationFirewallProvider: verify - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

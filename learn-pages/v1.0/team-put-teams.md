@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-16T00:00:00.0000000Z
 updated_at: 2025-07-31T23:51:00.0000000Z
-git_commit_id: 2e537bb3d047fc8719e19c9b2cafe5471fb6b6c3
 ---
 
-# Create team from group - Microsoft Graph v1.0 | Microsoft Learn
+# Create team from group - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

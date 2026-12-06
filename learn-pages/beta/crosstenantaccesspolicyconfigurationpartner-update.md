@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2026-04-23T00:36:00.0000000Z
-git_commit_id: 81b5b9a394bf007b60219207b1bdf97197884bc4
 ---
 
-# Update crossTenantAccessPolicyConfigurationPartner - Microsoft Graph beta | Microsoft Learn
+# Update crossTenantAccessPolicyConfigurationPartner - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-19T00:00:00.0000000Z
 updated_at: 2025-10-30T02:06:00.0000000Z
-git_commit_id: 5a36ff318a737bdced5f717b965d1419598c08e6
 ---
 
-# Update educationGradingScheme - Microsoft Graph beta | Microsoft Learn
+# Update educationGradingScheme - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

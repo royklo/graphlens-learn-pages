@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-20T00:00:00.0000000Z
 updated_at: 2025-12-09T00:23:00.0000000Z
-git_commit_id: cbbbd2fbd05efdd7d8851c849e0960be80f68de3
 ---
 
-# List allMembers - Microsoft Graph beta | Microsoft Learn
+# List allMembers - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

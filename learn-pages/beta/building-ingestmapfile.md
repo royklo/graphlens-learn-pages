@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-12T00:00:00.0000000Z
 updated_at: 2025-12-03T00:23:00.0000000Z
-git_commit_id: fa018fefad847547259d8a397061d11cb40d94f0
 ---
 
-# building: ingestMapFile - Microsoft Graph beta | Microsoft Learn
+# building: ingestMapFile - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

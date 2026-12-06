@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-11-10T23:40:00.0000000Z
-git_commit_id: 97695eb2fdc5ae055c1302d986d49646a800f696
 ---
 
-# Update organization - Microsoft Graph beta | Microsoft Learn
+# Update organization - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-15T00:00:00.0000000Z
 updated_at: 2026-04-15T04:41:00.0000000Z
-git_commit_id: 6aa6205757d4f15507375c60f4a442f6a2381b9a
 ---
 
-# fileStorageContainer: archive - Microsoft Graph beta | Microsoft Learn
+# fileStorageContainer: archive - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

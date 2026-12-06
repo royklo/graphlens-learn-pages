@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-10T00:00:00.0000000Z
 updated_at: 2026-04-22T01:18:00.0000000Z
-git_commit_id: 4d62af25910427d02d05cf3ecc61c0bf68770c95
 ---
 
-# Create nonCustodialDataSources - Microsoft Graph v1.0 | Microsoft Learn
+# Create nonCustodialDataSources - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-11T00:00:00.0000000Z
 updated_at: 2025-12-04T11:53:00.0000000Z
-git_commit_id: 03da895f4036e167a75c0242f5c7788ffeb60ffa
 ---
 
-# Upsert federatedIdentityCredential - Microsoft Graph beta | Microsoft Learn
+# Upsert federatedIdentityCredential - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

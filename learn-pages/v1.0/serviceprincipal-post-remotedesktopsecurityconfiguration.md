@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-02T00:00:00.0000000Z
 updated_at: 2026-04-17T00:35:00.0000000Z
-git_commit_id: 1446a8529bfea4c0a4297cca0bdfc115e9beba53
 ---
 
-# Create remoteDesktopSecurityConfiguration - Microsoft Graph v1.0 | Microsoft Learn
+# Create remoteDesktopSecurityConfiguration - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

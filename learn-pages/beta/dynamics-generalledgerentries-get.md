@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 42d2572debc8251104ea789a7ae1fde2ee6aa8eb
 ---
 
-# Get generalLedgerEntries - Microsoft Graph beta | Microsoft Learn
+# Get generalLedgerEntries - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

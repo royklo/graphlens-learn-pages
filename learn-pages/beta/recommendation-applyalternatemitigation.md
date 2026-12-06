@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-22T00:00:00.0000000Z
 updated_at: 2026-09-17T03:12:00.0000000Z
-git_commit_id: ea1f01b2f900cb0b1b31aa2efdf105a8fda3e41f
 ---
 
-# recommendation: applyAlternateMitigation - Microsoft Graph beta | Microsoft Learn
+# recommendation: applyAlternateMitigation - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

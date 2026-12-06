@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-22T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
-git_commit_id: 8b9f0fe0f5fddb18f82c72b6333937a8d56601ca
 ---
 
-# Create User - Microsoft Graph v1.0 | Microsoft Learn
+# Create User - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

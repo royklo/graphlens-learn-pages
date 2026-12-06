@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-25T00:00:00.0000000Z
 updated_at: 2026-10-07T00:39:00.0000000Z
-git_commit_id: 05002e9974e023585732134b784f888271d6b925
 ---
 
-# Get detectionRule - Microsoft Graph beta | Microsoft Learn
+# Get detectionRule - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

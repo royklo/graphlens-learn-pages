@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2026-01-12T22:37:00.0000000Z
-git_commit_id: c0d7c1089d4bf4c266f928789773c026b55b8b5e
 ---
 
-# teamsAppInstallation in a team: upgrade - Microsoft Graph v1.0 | Microsoft Learn
+# teamsAppInstallation in a team: upgrade - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

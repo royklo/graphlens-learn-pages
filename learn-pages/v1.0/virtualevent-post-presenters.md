@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-06T00:00:00.0000000Z
 updated_at: 2026-07-29T00:35:00.0000000Z
-git_commit_id: 12a1a2fe692a496aac0bf67daad9ce97def96209
 ---
 
-# Create virtualEventPresenter - Microsoft Graph v1.0 | Microsoft Learn
+# Create virtualEventPresenter - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

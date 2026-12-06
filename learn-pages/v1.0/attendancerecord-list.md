@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-10-06T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
-git_commit_id: 5e27f6397f29f0e974c03daf84df3805e1986860
 ---
 
-# List attendanceRecords - Microsoft Graph v1.0 | Microsoft Learn
+# List attendanceRecords - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

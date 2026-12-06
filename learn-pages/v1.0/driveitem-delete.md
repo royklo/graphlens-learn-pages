@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-18T00:00:00.0000000Z
 updated_at: 2026-02-06T00:03:00.0000000Z
-git_commit_id: 793258f5d05b71b630f78cfe311803d32200d493
 ---
 
-# Delete a file or folder - Microsoft Graph v1.0 | Microsoft Learn
+# Delete a file or folder - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-30T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: fd90cc8f00f067d9b350d63e3de1bbd0345dba49
 ---
 
-# changeTrackedEntity: stageForDeletion - Microsoft Graph v1.0 | Microsoft Learn
+# changeTrackedEntity: stageForDeletion - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

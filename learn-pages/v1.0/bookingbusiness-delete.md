@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: f9dbaea03a27cfbfcbddd096fa01d2578480e1cc
 ---
 
-# Delete bookingBusiness - Microsoft Graph v1.0 | Microsoft Learn
+# Delete bookingBusiness - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

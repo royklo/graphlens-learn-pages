@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-22T00:00:00.0000000Z
 updated_at: 2025-08-27T00:46:00.0000000Z
-git_commit_id: 584918d45e9f6b17bae17cee336aee7a72a5e704
 ---
 
-# Create call - Microsoft Graph v1.0 | Microsoft Learn
+# Create call - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

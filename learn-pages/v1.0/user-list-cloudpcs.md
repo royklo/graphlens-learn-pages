@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-09-30T00:00:00.0000000Z
 updated_at: 2026-03-03T02:21:00.0000000Z
-git_commit_id: 14150e477cc2e483d67189e9ce473346fd509e72
 ---
 
-# List cloudPCs for user - Microsoft Graph v1.0 | Microsoft Learn
+# List cloudPCs for user - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

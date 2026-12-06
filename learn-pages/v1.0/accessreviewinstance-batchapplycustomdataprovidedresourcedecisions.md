@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-08-31T00:00:00.0000000Z
 updated_at: 2026-09-23T00:47:00.0000000Z
-git_commit_id: 45260c8157400f3604ada7f9e392b117606b09b6
 ---
 
-# accessReviewInstance: batchApplyCustomDataProvidedResourceDecisions - Microsoft Graph v1.0 | Microsoft Learn
+# accessReviewInstance: batchApplyCustomDataProvidedResourceDecisions - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

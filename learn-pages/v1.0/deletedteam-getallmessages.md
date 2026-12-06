@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-04-03T00:31:00.0000000Z
-git_commit_id: bd3956727f4041f1f829fad8a1bc835cd04487dd
 ---
 
-# deletedTeam: getAllMessages - Microsoft Graph v1.0 | Microsoft Learn
+# deletedTeam: getAllMessages - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

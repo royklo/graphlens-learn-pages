@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
-git_commit_id: 2e5523aaeae1efaea53841ad910546cbbb22141b
 ---
 
-# Get directoryAudit - Microsoft Graph v1.0 | Microsoft Learn
+# Get directoryAudit - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

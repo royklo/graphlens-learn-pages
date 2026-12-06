@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-23T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
-# Update certificateBasedAuthPki - Microsoft Graph v1.0 | Microsoft Learn
+# Update certificateBasedAuthPki - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-05-07T00:18:00.0000000Z
-git_commit_id: 493dbf11d22bf360656a39a4a85a54ab801de037
 ---
 
-# List taskProcessingResults (from a run) - Microsoft Graph v1.0 | Microsoft Learn
+# List taskProcessingResults (from a run) - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.identityGovernance
 

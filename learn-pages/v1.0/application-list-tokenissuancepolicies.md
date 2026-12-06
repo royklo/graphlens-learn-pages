@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-26T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: e56ddbe9a42002ece83fd79f22db152a0e63934b
 ---
 
-# List assigned tokenIssuancePolicies - Microsoft Graph v1.0 | Microsoft Learn
+# List assigned tokenIssuancePolicies - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
