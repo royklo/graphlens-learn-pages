@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-15T00:00:00.0000000Z
 updated_at: 2024-11-27T15:54:00.0000000Z
-git_commit_id: 2e995c97e9940de590566ba8e06af72467d1edc1
 ---
 
-# Create meetingRegistration - Microsoft Graph beta | Microsoft Learn
+# Create meetingRegistration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2026-05-19T23:46:00.0000000Z
+git_commit_id: d97d0c66ef158fbf8dacee692828264c9b1ede1d
 ---
 
-# Get settings - Microsoft Graph beta
+# Get settings - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

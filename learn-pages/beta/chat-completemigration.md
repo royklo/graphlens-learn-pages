@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-06-12T00:00:00.0000000Z
 updated_at: 2026-05-16T16:53:00.0000000Z
+git_commit_id: 1a8292314ecc0da10f7a05a80eb8ad7e62902267
 ---
 
-# chat: completeMigration - Microsoft Graph beta
+# chat: completeMigration - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-10T00:00:00.0000000Z
 updated_at: 2026-04-07T22:18:00.0000000Z
-git_commit_id: a2082169b93e297430cb8301101b53a18b556f89
 ---
 
-# userConsentRequest: filterByCurrentUser - Microsoft Graph beta | Microsoft Learn
+# userConsentRequest: filterByCurrentUser - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

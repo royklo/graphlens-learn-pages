@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-10-19T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
+git_commit_id: 1e4ed13983a525a8028512a6f554658231cb48bf
 ---
 
-# Get roleManagementCustomCalloutExtension - Microsoft Graph v1.0
+# Get roleManagementCustomCalloutExtension - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

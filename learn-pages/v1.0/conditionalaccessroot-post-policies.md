@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2026-03-07T00:41:00.0000000Z
+git_commit_id: d52b80e0ec20cfc22ad0af9397b4b8d342277321
 ---
 
-# Create conditionalAccessPolicy - Microsoft Graph v1.0
+# Create conditionalAccessPolicy - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

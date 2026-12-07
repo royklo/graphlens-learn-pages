@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-09T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: d782f34774c5355c5f102f3d51d42829671036aa
 ---
 
-# Update webFilteringRule - Microsoft Graph beta | Microsoft Learn
+# Update webFilteringRule - Microsoft Graph beta
 
 Namespace: microsoft.graph.networkaccess
 

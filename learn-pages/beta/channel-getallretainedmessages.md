@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-26T00:00:00.0000000Z
 updated_at: 2026-09-05T01:50:00.0000000Z
-git_commit_id: ade5591046c2f51f144ecb53c5885c6aa1671207
 ---
 
-# channel: getAllRetainedMessages - Microsoft Graph beta | Microsoft Learn
+# channel: getAllRetainedMessages - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

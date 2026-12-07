@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-04-25T00:45:00.0000000Z
-git_commit_id: 4c4c11d405f303bdcdb7cae2e8ee6fbe62c8f07a
 ---
 
-# List the SharePoint lists in a site - Microsoft Graph beta | Microsoft Learn
+# List the SharePoint lists in a site - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

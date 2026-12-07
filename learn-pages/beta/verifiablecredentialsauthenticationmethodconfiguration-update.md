@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-10T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
-git_commit_id: ac5e3408b1733b2eed6cd414cf0cc9176d226d90
 ---
 
-# Update verifiableCredentialsAuthenticationMethodConfiguration - Microsoft Graph beta | Microsoft Learn
+# Update verifiableCredentialsAuthenticationMethodConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

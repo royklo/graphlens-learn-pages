@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 1c0fd4c612e00e04e42cb70ab8ac9c74527d38f0
 ---
 
-# Create swapshiftRequest - Microsoft Graph beta | Microsoft Learn
+# Create swapshiftRequest - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

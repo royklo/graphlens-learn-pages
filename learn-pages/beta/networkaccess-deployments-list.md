@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-08-14T00:00:00.0000000Z
 updated_at: 2025-12-04T11:53:00.0000000Z
-git_commit_id: 9be19c1113630a685ccadb782d15cc070c45b83d
 ---
 
-# List deployment logs - Microsoft Graph beta | Microsoft Learn
+# List deployment logs - Microsoft Graph beta
 
 Namespace: microsoft.graph.networkaccess
 

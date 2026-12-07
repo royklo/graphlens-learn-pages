@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-04-09T00:00:00.0000000Z
 updated_at: 2026-08-19T00:35:00.0000000Z
+git_commit_id: 5efd6585008193427d40ba1f9e986235cddb8ba9
 ---
 
-# driveItem: assignSensitivityLabel - Microsoft Graph v1.0
+# driveItem: assignSensitivityLabel - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

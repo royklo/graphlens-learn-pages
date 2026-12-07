@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
+git_commit_id: 3037dfcb6b0cbc2896503e371639e34d62602154
 ---
 
-# Create currencies - Microsoft Graph beta
+# Create currencies - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

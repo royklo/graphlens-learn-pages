@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-21T00:00:00.0000000Z
 updated_at: 2025-10-30T02:06:00.0000000Z
-git_commit_id: 915644469ecb937109357add8d8f8b26defb2acd
 ---
 
-# Create educationAssignment - Microsoft Graph v1.0 | Microsoft Learn
+# Create educationAssignment - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

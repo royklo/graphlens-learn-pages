@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-18T00:00:00.0000000Z
 updated_at: 2026-07-08T00:34:00.0000000Z
-git_commit_id: 6742949d72bd8165014a527ab3de16cb76a51e2b
 ---
 
-# Create manualAlert - Microsoft Graph beta | Microsoft Learn
+# Create manualAlert - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

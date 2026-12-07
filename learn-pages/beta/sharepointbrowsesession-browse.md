@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-09-23T00:00:00.0000000Z
 updated_at: 2026-08-26T00:36:00.0000000Z
-git_commit_id: e6ab4c5dcebc245df6602f42b45c3413c5a5f91d
 ---
 
-# sharePointBrowseSession: browse - Microsoft Graph beta | Microsoft Learn
+# sharePointBrowseSession: browse - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

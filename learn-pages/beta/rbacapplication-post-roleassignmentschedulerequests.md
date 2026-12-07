@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-06-20T00:34:00.0000000Z
-git_commit_id: 615355a6f4c4886be44a5ed10480740fe3ff4455
 ---
 
-# Create roleAssignmentScheduleRequests - Microsoft Graph beta | Microsoft Learn
+# Create roleAssignmentScheduleRequests - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

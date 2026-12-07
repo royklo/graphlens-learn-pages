@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-02T00:00:00.0000000Z
 updated_at: 2026-12-05T00:41:00.0000000Z
-git_commit_id: cb07833ac0b84ca7624af25be56af1327eb491e0
 ---
 
-# synchronizationSchema: parseExpression - Microsoft Graph beta | Microsoft Learn
+# synchronizationSchema: parseExpression - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

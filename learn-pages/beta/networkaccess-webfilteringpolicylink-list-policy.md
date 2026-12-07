@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-09-09T00:00:00.0000000Z
 updated_at: 2026-11-21T00:41:00.0000000Z
+git_commit_id: a49f7c41c0dde8431b4eb498cfaa81ac95596390
 ---
 
-# Get policy - Microsoft Graph beta
+# Get policy - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.networkaccess
 

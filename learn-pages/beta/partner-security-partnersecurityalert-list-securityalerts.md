@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-11T00:00:00.0000000Z
 updated_at: 2026-10-13T00:42:00.0000000Z
-git_commit_id: 95d761eb91987e5507f2177c6bed9fb7447da9d6
 ---
 
-# List securityAlerts - Microsoft Graph beta | Microsoft Learn
+# List securityAlerts - Microsoft Graph beta
 
 Namespace: microsoft.graph.partner.security
 

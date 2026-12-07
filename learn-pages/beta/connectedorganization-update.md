@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-14T00:00:00.0000000Z
 updated_at: 2025-12-29T21:32:00.0000000Z
-git_commit_id: c3ab12f9cd2cd9f83e76f9f8e0ce7620a6b936fa
 ---
 
-# Update a connectedOrganization object - Microsoft Graph beta | Microsoft Learn
+# Update a connectedOrganization object - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

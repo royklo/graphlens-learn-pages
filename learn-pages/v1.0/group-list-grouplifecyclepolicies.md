@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-05-14T00:20:00.0000000Z
+git_commit_id: 7a61bcee782f41bd40686947d8f2ec0b4a916729
 ---
 
-# List groupLifecyclePolicies - Microsoft Graph v1.0
+# List groupLifecyclePolicies - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

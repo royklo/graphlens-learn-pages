@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-09T00:00:00.0000000Z
 updated_at: 2026-02-06T20:02:00.0000000Z
-git_commit_id: 03491fdeaec9eddb8b85a4847a4d7dd29b02ad16
 ---
 
-# Create site - Microsoft Graph beta | Microsoft Learn
+# Create site - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

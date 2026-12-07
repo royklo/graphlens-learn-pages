@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-27T15:54:00.0000000Z
+git_commit_id: 5ec1fe9aade75556d26c9966c768c7e5c3734b1c
 ---
 
-# Update adminConsentRequestPolicy - Microsoft Graph v1.0
+# Update adminConsentRequestPolicy - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

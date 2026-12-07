@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-05-21T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
+git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
 ---
 
-# Create educationSubmissionResource - Microsoft Graph v1.0
+# Create educationSubmissionResource - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 
@@ -143,12 +145,7 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/education/classes/72a7baec-c3e9-4213-a850-f62de0adad5f/assignments/1618dfb0-3ff2-4edf-8d5c-b8f81df00e80/submissions/da443246-384d-673b-32db-bdba9d7f2b51/resources
 Content-type: application/json
 
-{
-	"resource": {
-		"displayName": "Wikipedia",
-		"link": "https://en.wikipedia.org/wiki/Main_Page",
-		"@odata.type": "#microsoft.graph.educationLinkResource"
-	}
+{"resource": {	"displayName": "Wikipedia",	"link": "https://en.wikipedia.org/wiki/Main_Page",	"@odata.type": "#microsoft.graph.educationLinkResource"}
 }
 ```
 
@@ -165,33 +162,7 @@ The following example shows the response.
 HTTP/1.1 201 Created
 Content-type: application/json
 
-{
-	"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity",
-	"assignmentResourceUrl": null,
-	"id": "88b441b0-cb05-45ab-a0f0-139f978e0993",
-	"resource": {
-		"@odata.type": "#microsoft.graph.educationLinkResource",
-		"displayName": "Wikipedia",
-		"createdDateTime": "2021-09-13T19:20:46.0648354Z",
-		"lastModifiedDateTime": "2021-09-13T19:20:46.0648354Z",
-		"link": "https://en.wikipedia.org/wiki/Main_Page",
-		"createdBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		},
-		"lastModifiedBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		}
-	}
+{"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity","assignmentResourceUrl": null,"id": "88b441b0-cb05-45ab-a0f0-139f978e0993","resource": {	"@odata.type": "#microsoft.graph.educationLinkResource",	"displayName": "Wikipedia",	"createdDateTime": "2021-09-13T19:20:46.0648354Z",	"lastModifiedDateTime": "2021-09-13T19:20:46.0648354Z",	"link": "https://en.wikipedia.org/wiki/Main_Page",	"createdBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	},	"lastModifiedBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	}}
 }
 ```
 
@@ -206,12 +177,7 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/education/classes/72a7baec-c3e9-4213-a850-f62de0adad5f/assignments/1618dfb0-3ff2-4edf-8d5c-b8f81df00e80/submissions/da443246-384d-673b-32db-bdba9d7f2b51/resources
 Content-type: application/json
 
-{
-	"resource": {
-		"displayName": "_FTP_EDC-61424749-250820211136.pdf",
-		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RL45XVPGDBRW5FLDR62Z5TCMGG3",
-		"@odata.type": "#microsoft.graph.educationFileResource"
-	}
+{"resource": {	"displayName": "_FTP_EDC-61424749-250820211136.pdf",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RL45XVPGDBRW5FLDR62Z5TCMGG3",	"@odata.type": "#microsoft.graph.educationFileResource"}
 }
 ```
 
@@ -228,33 +194,7 @@ The following example shows the response.
 HTTP/1.1 201 Created
 Content-type: application/json
 
-{
-	"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity",
-	"assignmentResourceUrl": null,
-	"id": "33cf3eb2-8a35-4f76-8f16-b2abc112d44f",
-	"resource": {
-		"@odata.type": "#microsoft.graph.educationFileResource",
-		"displayName": "_FTP_EDC-61424749-250820211136.pdf",
-		"createdDateTime": "2021-09-13T19:23:04.5049139Z",
-		"lastModifiedDateTime": "2021-09-13T19:23:04.5049139Z",
-		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RL45XVPGDBRW5FLDR62Z5TCMGG3",
-		"createdBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		},
-		"lastModifiedBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		}
-	}
+{"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity","assignmentResourceUrl": null,"id": "33cf3eb2-8a35-4f76-8f16-b2abc112d44f","resource": {	"@odata.type": "#microsoft.graph.educationFileResource",	"displayName": "_FTP_EDC-61424749-250820211136.pdf",	"createdDateTime": "2021-09-13T19:23:04.5049139Z",	"lastModifiedDateTime": "2021-09-13T19:23:04.5049139Z",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RL45XVPGDBRW5FLDR62Z5TCMGG3",	"createdBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	},	"lastModifiedBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	}}
 }
 ```
 
@@ -269,12 +209,7 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/education/classes/72a7baec-c3e9-4213-a850-f62de0adad5f/assignments/1618dfb0-3ff2-4edf-8d5c-b8f81df00e80/submissions/da443246-384d-673b-32db-bdba9d7f2b51/resources
 Content-type: application/json
 
-{
-	"resource": {
-		"@odata.type": "#microsoft.graph.educationExcelResource",
-		"displayName": "userAgeGroup QueryParameter Test.xlsx",
-		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RONPUDM2CZKNRF3TGHYUM7Z64WE"
-	}
+{"resource": {	"@odata.type": "#microsoft.graph.educationExcelResource",	"displayName": "userAgeGroup QueryParameter Test.xlsx",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RONPUDM2CZKNRF3TGHYUM7Z64WE"}
 }
 ```
 
@@ -291,33 +226,7 @@ The following example shows the response.
 HTTP/1.1 201 Created
 Content-type: application/json
 
-{
-	"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity",
-	"assignmentResourceUrl": null,
-	"id": "c36626ba-9864-4f3a-8d6f-7104f62df605",
-	"resource": {
-		"@odata.type": "#microsoft.graph.educationExcelResource",
-		"displayName": "userAgeGroup QueryParameter Test.xlsx",
-		"createdDateTime": "2021-09-13T19:23:58.3925618Z",
-		"lastModifiedDateTime": "2021-09-13T19:23:58.3925618Z",
-		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RONPUDM2CZKNRF3TGHYUM7Z64WE",
-		"createdBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		},
-		"lastModifiedBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		}
-	}
+{"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity","assignmentResourceUrl": null,"id": "c36626ba-9864-4f3a-8d6f-7104f62df605","resource": {	"@odata.type": "#microsoft.graph.educationExcelResource",	"displayName": "userAgeGroup QueryParameter Test.xlsx",	"createdDateTime": "2021-09-13T19:23:58.3925618Z",	"lastModifiedDateTime": "2021-09-13T19:23:58.3925618Z",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RONPUDM2CZKNRF3TGHYUM7Z64WE",	"createdBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	},	"lastModifiedBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	}}
 }
 ```
 
@@ -332,12 +241,7 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/education/classes/72a7baec-c3e9-4213-a850-f62de0adad5f/assignments/1618dfb0-3ff2-4edf-8d5c-b8f81df00e80/submissions/da443246-384d-673b-32db-bdba9d7f2b51/resources
 Content-type: application/json
 
-{
-	"resource": {
-		"@odata.type": "#microsoft.graph.educationPowerPointResource",
-		"displayName": "state diagram.pptx",
-		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RN3MHWWM7BNXJD2UD5OMRFEDKN2"
-	}
+{"resource": {	"@odata.type": "#microsoft.graph.educationPowerPointResource",	"displayName": "state diagram.pptx",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RN3MHWWM7BNXJD2UD5OMRFEDKN2"}
 }
 ```
 
@@ -354,33 +258,7 @@ The following example shows the response.
 HTTP/1.1 201 Created
 Content-type: application/json
 
-{
-	"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity",
-	"assignmentResourceUrl": null,
-	"id": "e19bd829-17ee-4483-88d0-f62b406f367c",
-	"resource": {
-		"@odata.type": "#microsoft.graph.educationPowerPointResource",
-		"displayName": "state diagram.pptx",
-		"createdDateTime": "2021-09-13T19:24:38.4706263Z",
-		"lastModifiedDateTime": "2021-09-13T19:24:38.4706263Z",
-		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RN3MHWWM7BNXJD2UD5OMRFEDKN2",
-		"createdBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		},
-		"lastModifiedBy": {
-			"application": null,
-			"device": null,
-			"user": {
-				"id": "80cefd93-8d88-40e2-b5d3-67898383e226",
-				"displayName": null
-			}
-		}
-	}
+{"@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/classes('72a7baec-c3e9-4213-a850-f62de0adad5f')/assignments('1618dfb0-3ff2-4edf-8d5c-b8f81df00e80')/submissions('da443246-384d-673b-32db-bdba9d7f2b51')/resources/$entity","assignmentResourceUrl": null,"id": "e19bd829-17ee-4483-88d0-f62b406f367c","resource": {	"@odata.type": "#microsoft.graph.educationPowerPointResource",	"displayName": "state diagram.pptx",	"createdDateTime": "2021-09-13T19:24:38.4706263Z",	"lastModifiedDateTime": "2021-09-13T19:24:38.4706263Z",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RN3MHWWM7BNXJD2UD5OMRFEDKN2",	"createdBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	},	"lastModifiedBy": {		"application": null,		"device": null,		"user": {			"id": "80cefd93-8d88-40e2-b5d3-67898383e226",			"displayName": null		}	}}
 }
 ```
 
@@ -395,12 +273,7 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/education/classes/72a7baec-c3e9-4213-a850-f62de0adad5f/assignments/1618dfb0-3ff2-4edf-8d5c-b8f81df00e80/submissions/da443246-384d-673b-32db-bdba9d7f2b51/resources
 Content-type: application/json
 
-{
-	"resource": {
-		"displayName": "category.jpg",
-		"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RK2WLKUUBAA4ZBKXNBL6QFC2TKG",
-		"@odata.type": "#microsoft.graph.educationMediaResource"
-	}
+{"resource": {	"displayName": "category.jpg",	"fileUrl": "https://graph.microsoft.com/v1.0/drives/b!OPmUsPgnBUiMIXMxWcj3neC1xck6I5NIsnFxfrLdmXodJYOAkI7rTLhw7ME_e42J/items/01QTY63RK2WLKUUBAA4ZBKXNBL6QFC2TKG",	"@odata.type": "#microsoft.graph.educationMediaResource"}
 }
 ```
 

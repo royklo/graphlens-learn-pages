@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-10T00:00:00.0000000Z
 updated_at: 2026-12-05T00:41:00.0000000Z
-git_commit_id: 5e428335192cd8f652c35218c84409b188f3dc52
 ---
 
-# Update governanceRequest - Microsoft Graph beta | Microsoft Learn
+# Update governanceRequest - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

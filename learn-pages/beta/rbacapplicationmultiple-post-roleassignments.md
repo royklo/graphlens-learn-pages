@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-12-29T21:32:00.0000000Z
-git_commit_id: 5a4030d5e0c5ad34e95361ada83f921fd716a084
 ---
 
-# Create unifiedRoleAssignmentMultiple - Microsoft Graph beta | Microsoft Learn
+# Create unifiedRoleAssignmentMultiple - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

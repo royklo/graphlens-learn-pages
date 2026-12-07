@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-10-28T00:00:00.0000000Z
 updated_at: 2026-03-23T13:01:00.0000000Z
+git_commit_id: 0340b4f161c820ea2a3300a1917d44e31206ed77
 ---
 
-# Get namePronunciationSettings - Microsoft Graph beta
+# Get namePronunciationSettings - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-02T00:00:00.0000000Z
 updated_at: 2026-05-23T00:38:00.0000000Z
-git_commit_id: ffa93f4ebc1584a0006e4f546ba8d8c62f1c1c73
 ---
 
-# List sessions for a virtual event registration - Microsoft Graph beta | Microsoft Learn
+# List sessions for a virtual event registration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

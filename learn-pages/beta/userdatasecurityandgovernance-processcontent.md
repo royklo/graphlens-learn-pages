@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-04-22T00:00:00.0000000Z
 updated_at: 2026-10-24T00:35:00.0000000Z
+git_commit_id: fc5fec91287ef44c222a7fc2d7c1a167c98e3107
 ---
 
-# userDataSecurityAndGovernance: processContent - Microsoft Graph beta
+# userDataSecurityAndGovernance: processContent - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 
@@ -194,34 +196,34 @@ Content-Type: application/json
           "name":"PC Purview API Explorer message",
           "correlationId": "1cd5e33a-c78f-46e4-a242-74b0ef910486",
           "sequenceNumber": 0,
-             "isTruncated": false,
-             "createdDateTime": "2026-04-08T20:52:08",
-             "modifiedDateTime": "2026-04-08T20:52:08"
-          }
-       ],
-       "activityMetadata": { 
-          "activity": "uploadText"
-       },
-       "deviceMetadata": {
-          "operatingSystemSpecifications": {
-             "operatingSystemPlatform": "Windows 11",
-             "operatingSystemVersion": "10.0.26200.0" 
-          },
-          "ipAddress": "127.0.0.1"
-       },
-       "protectedAppMetadata": {
-          "name": "PC Purview API Explorer",
-          "version": "0.2",
-          "applicationLocation":{
-             "@odata.type": "microsoft.graph.policyLocationApplication",
-             "value": "83ef198a-0396-4893-9d4f-d36efbffc8bd"
-          }
-       },
-       "integratedAppMetadata": {
-          "name": "PC Purview API Explorer",
-          "version": "0.1" 
-       }
-    }
+             "isTruncated": false,
+             "createdDateTime": "2026-04-08T20:52:08",
+             "modifiedDateTime": "2026-04-08T20:52:08"
+          }
+       ],
+       "activityMetadata": { 
+          "activity": "uploadText"
+       },
+       "deviceMetadata": {
+          "operatingSystemSpecifications": {
+             "operatingSystemPlatform": "Windows 11",
+             "operatingSystemVersion": "10.0.26200.0" 
+          },
+          "ipAddress": "127.0.0.1"
+       },
+       "protectedAppMetadata": {
+          "name": "PC Purview API Explorer",
+          "version": "0.2",
+          "applicationLocation":{
+             "@odata.type": "microsoft.graph.policyLocationApplication",
+             "value": "83ef198a-0396-4893-9d4f-d36efbffc8bd"
+          }
+       },
+       "integratedAppMetadata": {
+          "name": "PC Purview API Explorer",
+          "version": "0.1" 
+       }
+    }
 }
 
 ```
@@ -264,45 +266,7 @@ The following example shows a request.
 POST https://graph.microsoft.com/beta/users/{5def8f26-aff8-4db6-a08c-0fcf8f1aa2ba}/dataSecurityAndGovernance/processContent
 Content-Type: application/json
 
-{
-	"contentToProcess": {
-		"contentEntries": [
-			{
-				"@odata.type": "#microsoft.graph.processConversationMetadata",
-				"identifier": "f7af180f-dc2e-467c-9719-757e1c61eabf",
-				"content": {
-					"@odata.type": "#microsoft.graph.textContent",
-					"data": "some data"
-				},
-				"correlationId": "d63eafd2-e3a9-4c1a-b726-a2e9b9d95811",
-				"sequenceNumber": 0,
-				"name": "Test Content"
-			}
-		],
-		"activityMetadata": {
-			"activity": "uploadText"
-		},
-		"deviceMetadata": {
-			"deviceType": "unmanaged",
-			"ipAddress": null,
-			"operatingSystemSpecifications": {
-				"operatingSystemPlatform": "Windows",
-				"operatingSystemVersion": "11.1"
-			}
-		},
-		"integratedAppMetadata": {
-			"name": "My Entra App",
-			"version": "0.1"
-		},
-		"protectedAppMetadata": {
-			"name": "My Entra App",
-			"version": "0.1",
-			"applicationLocation": {
-				"@odata.type": "#microsoft.graph.policyLocationUrl",
-				"value": "https://gemini.google.com"
-			}
-		}
-	}
+{"contentToProcess": {	"contentEntries": [		{			"@odata.type": "#microsoft.graph.processConversationMetadata",			"identifier": "f7af180f-dc2e-467c-9719-757e1c61eabf",			"content": {				"@odata.type": "#microsoft.graph.textContent",				"data": "some data"			},			"correlationId": "d63eafd2-e3a9-4c1a-b726-a2e9b9d95811",			"sequenceNumber": 0,			"name": "Test Content"		}	],	"activityMetadata": {		"activity": "uploadText"	},	"deviceMetadata": {		"deviceType": "unmanaged",		"ipAddress": null,		"operatingSystemSpecifications": {			"operatingSystemPlatform": "Windows",			"operatingSystemVersion": "11.1"		}	},	"integratedAppMetadata": {		"name": "My Entra App",		"version": "0.1"	},	"protectedAppMetadata": {		"name": "My Entra App",		"version": "0.1",		"applicationLocation": {			"@odata.type": "#microsoft.graph.policyLocationUrl",			"value": "https://gemini.google.com"		}	}}
 }
 
 ```
@@ -345,54 +309,8 @@ The following example shows a request.
 POST https://graph.microsoft.com/beta/me/dataSecurityAndGovernance/processContent
 Content-Type: application/json
 
-{
-	"contentToProcess": {
-		"contentEntries": [
-			{
-				"@odata.type": "#microsoft.graph.processFileMetadata",
-				"identifier": "f7af180f-dc2e-467c-9719-757e1c61eabf",
-				"content": {
-				"@odata.type": "#microsoft.graph.textContent",
-					"data": "Base64 encoded content"
-				},
-				"name": "Test File.docx",
-				"correlationId": "d63eafd2-e3a9-4c1a-b726-a2e9b9d95822",
-				"createdDateTime": "2024-07-23T01:31:40.2020463Z",
-				"modifiedDateTime": "2024-09-17T13:45:21.0000000Z",
-				"correlationId": "9d84223c-521c-42f4-8f35-3cdeabe515d3",
-				"length": 17352,
-				"isTruncated": false,
-				"ownerId": "ffe1ca70-6e5b-4120-abf0-472034ba05d4",
-             	"contentCategory": "none",
-				"customProperties": {
-					"Department": "Finance",
-					"ReviewerName": "John Smith"
-				}
-			}
-		],
-		"activityMetadata": {
-			"activity": "uploadFile"
-		},
-		"deviceMetadata": {
-			"deviceType": "unmanaged",
-			"operatingSystemSpecifications": {
-				"operatingSystemPlatform": "Windows",
-				"operatingSystemVersion": "11.1"
-			}
-		},
-		"integratedAppMetadata": {
-			"name": "Network Proxy App",
-			"version": "1.0.0"
-		},
-		"protectedAppMetadata": {
-			"name": "My App",
-			"version": "0.1",
-			"applicationLocation": {
-				"@odata.type": "#microsoft.graph.policyLocationUrl",
-				"value": "https://gemini.google.com"
-			}
-		}
-	}
+{"contentToProcess": {	"contentEntries": [		{			"@odata.type": "#microsoft.graph.processFileMetadata",			"identifier": "f7af180f-dc2e-467c-9719-757e1c61eabf",			"content": {			"@odata.type": "#microsoft.graph.textContent",				"data": "Base64 encoded content"			},			"name": "Test File.docx",			"correlationId": "d63eafd2-e3a9-4c1a-b726-a2e9b9d95822",			"createdDateTime": "2024-07-23T01:31:40.2020463Z",			"modifiedDateTime": "2024-09-17T13:45:21.0000000Z",			"correlationId": "9d84223c-521c-42f4-8f35-3cdeabe515d3",			"length": 17352,			"isTruncated": false,			"ownerId": "ffe1ca70-6e5b-4120-abf0-472034ba05d4",
+             	"contentCategory": "none",			"customProperties": {				"Department": "Finance",				"ReviewerName": "John Smith"			}		}	],	"activityMetadata": {		"activity": "uploadFile"	},	"deviceMetadata": {		"deviceType": "unmanaged",		"operatingSystemSpecifications": {			"operatingSystemPlatform": "Windows",			"operatingSystemVersion": "11.1"		}	},	"integratedAppMetadata": {		"name": "Network Proxy App",		"version": "1.0.0"	},	"protectedAppMetadata": {		"name": "My App",		"version": "0.1",		"applicationLocation": {			"@odata.type": "#microsoft.graph.policyLocationUrl",			"value": "https://gemini.google.com"		}	}}
 }
 ```
 

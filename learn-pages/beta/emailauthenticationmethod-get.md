@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-07-25T00:00:00.0000000Z
 updated_at: 2025-10-16T00:06:00.0000000Z
-git_commit_id: 9cbfc6b044b772951ee18695a4ebe0b4e712380b
 ---
 
-# Get emailAuthenticationMethod - Microsoft Graph beta | Microsoft Learn
+# Get emailAuthenticationMethod - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

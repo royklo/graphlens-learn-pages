@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-26T00:00:00.0000000Z
 updated_at: 2026-10-08T00:36:00.0000000Z
-git_commit_id: 46557f52701b004ca7cf0497f83ea838d213b9af
 ---
 
-# Delete unifiedRoleDefinition - Microsoft Graph beta | Microsoft Learn
+# Delete unifiedRoleDefinition - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

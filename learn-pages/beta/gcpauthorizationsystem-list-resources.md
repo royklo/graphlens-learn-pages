@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2025-11-13T10:32:00.0000000Z
-git_commit_id: b22910642f2464336204104c2a6863d4b0a7b4d9
 ---
 
-# List resources (for a GCP authorization system) - Microsoft Graph beta | Microsoft Learn
+# List resources (for a GCP authorization system) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

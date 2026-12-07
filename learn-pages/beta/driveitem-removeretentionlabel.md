@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-02-03T00:00:00.0000000Z
 updated_at: 2026-08-12T02:54:00.0000000Z
+git_commit_id: cc949adfef439683d1fae8e4c71c7df992003808
 ---
 
-# driveItem: removeRetentionLabel - Microsoft Graph beta
+# driveItem: removeRetentionLabel - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2025-12-10T00:42:00.0000000Z
-git_commit_id: b2b3138b77b9e81e0beba12b65acfc255b91d279
 ---
 
-# Add noncustodialDataSource - Microsoft Graph beta | Microsoft Learn
+# Add noncustodialDataSource - Microsoft Graph beta
 
 Namespace: microsoft.graph.ediscovery
 

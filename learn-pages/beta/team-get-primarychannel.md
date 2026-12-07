@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-19T00:00:00.0000000Z
 updated_at: 2025-12-13T03:57:00.0000000Z
-git_commit_id: 3be4f47ae26dcebf5a5cb75bd976778474cd19c0
 ---
 
-# Get primaryChannel - Microsoft Graph beta | Microsoft Learn
+# Get primaryChannel - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

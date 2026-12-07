@@ -1,8 +1,10 @@
 ---
+ms.date: 2020-08-30T00:00:00.0000000Z
 updated_at: 2024-04-05T04:36:00.0000000Z
+git_commit_id: d8bb2dfe74c4594cf797825315b16b7875d5b4f8
 ---
 
-# Create columnDefinition in a content type - Microsoft Graph beta
+# Create columnDefinition in a content type - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

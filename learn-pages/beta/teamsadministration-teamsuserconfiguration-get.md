@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-03-19T00:00:00.0000000Z
 updated_at: 2025-12-19T00:34:00.0000000Z
-git_commit_id: e455bcacb935e2a3f353b29ea72ae845601d59b4
 ---
 
-# Get teamsUserConfiguration - Microsoft Graph beta | Microsoft Learn
+# Get teamsUserConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph.teamsAdministration
 

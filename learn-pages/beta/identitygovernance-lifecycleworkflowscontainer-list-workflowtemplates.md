@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-16T00:00:00.0000000Z
 updated_at: 2026-02-06T20:02:00.0000000Z
-git_commit_id: 8cf5d5c948cf2824d2a5f8ad8d6eadc110b6ac24
 ---
 
-# List workflowTemplates - Microsoft Graph beta | Microsoft Learn
+# List workflowTemplates - Microsoft Graph beta
 
 Namespace: microsoft.graph.identityGovernance
 

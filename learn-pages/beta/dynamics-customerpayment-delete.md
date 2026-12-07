@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
-git_commit_id: 99b4515d5b525d42609cd21d68ce7a3d41f2ad27
 ---
 
-# Delete customerPayments - Microsoft Graph beta | Microsoft Learn
+# Delete customerPayments - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

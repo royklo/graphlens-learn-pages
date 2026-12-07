@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-06-12T01:16:00.0000000Z
-git_commit_id: 2d078dfc691e4864401e32b951faeaef5922e812
 ---
 
-# accessReviewScheduleDefinition: filterByCurrentUser - Microsoft Graph beta | Microsoft Learn
+# accessReviewScheduleDefinition: filterByCurrentUser - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

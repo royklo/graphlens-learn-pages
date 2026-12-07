@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-02-06T20:02:00.0000000Z
+git_commit_id: 9f1c7586f69d9a147d2be4442b1988c53e3c26ca
 ---
 
-# List used (deprecated) - Microsoft Graph v1.0
+# List used (deprecated) - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-13T00:00:00.0000000Z
 updated_at: 2026-07-03T00:37:00.0000000Z
-git_commit_id: 3fd98b730aae9a0ad60d66984176555b7b5fbd72
 ---
 
-# List privateAccessSensor objects - Microsoft Graph beta | Microsoft Learn
+# List privateAccessSensor objects - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-03T00:00:00.0000000Z
 updated_at: 2026-03-19T00:37:00.0000000Z
-git_commit_id: 73bf211ffd3664cf871200461c72c04c292cf3a0
 ---
 
-# Get incident - Microsoft Graph v1.0 | Microsoft Learn
+# Get incident - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

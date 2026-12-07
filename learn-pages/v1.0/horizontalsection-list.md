@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-06-10T00:00:00.0000000Z
 updated_at: 2025-12-03T17:24:00.0000000Z
+git_commit_id: f9782fb6b5d432dac005adf01e2b612869badee2
 ---
 
-# List horizontalSections - Microsoft Graph v1.0
+# List horizontalSections - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

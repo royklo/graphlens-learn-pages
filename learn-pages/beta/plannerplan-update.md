@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-11-12T10:44:00.0000000Z
-git_commit_id: 60cdeb4e683afcfc0c838f83478adae01929d7fd
 ---
 
-# Update plannerPlan - Microsoft Graph beta | Microsoft Learn
+# Update plannerPlan - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

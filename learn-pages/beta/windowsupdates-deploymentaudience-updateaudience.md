@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-27T00:00:00.0000000Z
 updated_at: 2026-03-07T00:41:00.0000000Z
-git_commit_id: 7aeb175f9acc83ac0608d5c0e9410a73e2486c6f
 ---
 
-# deploymentAudience: updateAudience - Microsoft Graph beta | Microsoft Learn
+# deploymentAudience: updateAudience - Microsoft Graph beta
 
 Namespace: microsoft.graph.windowsUpdates
 

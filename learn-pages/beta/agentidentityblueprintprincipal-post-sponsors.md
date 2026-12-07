@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-10-27T00:00:00.0000000Z
 updated_at: 2026-04-28T22:29:00.0000000Z
+git_commit_id: bf7089049d70d87b9c2c2e29b76cfead5de95aef
 ---
 
-# Add agentIdentityBlueprintPrincipal sponsors - Microsoft Graph beta
+# Add agentIdentityBlueprintPrincipal sponsors - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
-git_commit_id: b4f9eec64e3826b9537502675b0b69d212a6b59a
 ---
 
-# Get smsAuthenticationMethodConfiguration - Microsoft Graph beta | Microsoft Learn
+# Get smsAuthenticationMethodConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

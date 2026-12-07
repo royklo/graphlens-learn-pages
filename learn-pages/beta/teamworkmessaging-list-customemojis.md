@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-06-10T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
-git_commit_id: 482601fcb0811f657b2ec703457c852c044e0574
 ---
 
-# List customEmojis - Microsoft Graph beta | Microsoft Learn
+# List customEmojis - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

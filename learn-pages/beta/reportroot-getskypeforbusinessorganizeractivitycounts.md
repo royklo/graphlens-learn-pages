@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: 831c1bf02d93ceb5f14b826a6893a139cb3ecc9f
 ---
 
-# reportRoot: getSkypeForBusinessOrganizerActivityCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getSkypeForBusinessOrganizerActivityCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

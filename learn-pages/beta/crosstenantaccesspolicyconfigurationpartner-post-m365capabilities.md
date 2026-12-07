@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-04-23T00:00:00.0000000Z
 updated_at: 2026-08-05T00:35:00.0000000Z
-git_commit_id: c53dc8d73f927502f3b191741f949f6065a84b3f
 ---
 
-# Create Microsoft 365 capability for partner - Microsoft Graph beta | Microsoft Learn
+# Create Microsoft 365 capability for partner - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

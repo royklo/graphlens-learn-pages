@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-08T00:00:00.0000000Z
 updated_at: 2026-08-28T20:30:00.0000000Z
-git_commit_id: 4a9839ac5cd1094741ce81ff85b00321fbe31f50
 ---
 
-# range: lastCell - Microsoft Graph beta | Microsoft Learn
+# range: lastCell - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

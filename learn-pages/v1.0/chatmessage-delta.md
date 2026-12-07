@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-08T00:00:00.0000000Z
 updated_at: 2025-11-01T02:32:00.0000000Z
-git_commit_id: 7d85edaf0429a82a5ec8b0b9fd84ad389d261018
 ---
 
-# chats-getAllMessages: delta - Microsoft Graph v1.0 | Microsoft Learn
+# chats-getAllMessages: delta - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

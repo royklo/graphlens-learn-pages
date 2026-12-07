@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-30T00:00:00.0000000Z
 updated_at: 2025-08-08T20:02:00.0000000Z
-git_commit_id: 656842c65df960b9d3fb2edd721ac748bea07aeb
 ---
 
-# group: validateProperties - Microsoft Graph beta | Microsoft Learn
+# group: validateProperties - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

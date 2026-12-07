@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-09T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: 47b99484cb6600e27912739d9cad033839f849ac
 ---
 
-# reportRoot: getOneDriveActivityUserDetail - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getOneDriveActivityUserDetail - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

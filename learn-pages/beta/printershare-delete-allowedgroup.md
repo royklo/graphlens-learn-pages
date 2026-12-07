@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-09T00:00:00.0000000Z
 updated_at: 2026-05-11T23:47:00.0000000Z
-git_commit_id: 53adb336f94c204292156c8ea2b7114e1663b550
 ---
 
-# Delete allowedGroup from printerShare - Microsoft Graph beta | Microsoft Learn
+# Delete allowedGroup from printerShare - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

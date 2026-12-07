@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-12T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: a93425dce158005dff9e08339571afc28a74204f
 ---
 
-# webPart: getPosition - Microsoft Graph beta | Microsoft Learn
+# webPart: getPosition - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

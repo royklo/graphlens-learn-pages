@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-07-06T00:00:00.0000000Z
 updated_at: 2025-08-06T00:47:00.0000000Z
-git_commit_id: 6239a11941896f414aa4d0b8719b562229b6fdc7
 ---
 
-# List customAppScopes (UnifiedRbacApplicationMultiple) - Microsoft Graph beta | Microsoft Learn
+# List customAppScopes (UnifiedRbacApplicationMultiple) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

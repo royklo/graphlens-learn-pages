@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
 ---
 
-# Get awsIdentityAccessManagementKeyAgeFinding - Microsoft Graph beta | Microsoft Learn
+# Get awsIdentityAccessManagementKeyAgeFinding - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

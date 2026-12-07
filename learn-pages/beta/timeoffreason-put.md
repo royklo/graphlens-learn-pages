@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-19T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: b54ccddc21d41ee240f4bc742cd8f41407acee41
 ---
 
-# Replace timeOffReason - Microsoft Graph beta | Microsoft Learn
+# Replace timeOffReason - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 794eebae57c177ff0ac780acd800f65b5724c642
 ---
 
-# timeOffRequest: approve - Microsoft Graph beta | Microsoft Learn
+# timeOffRequest: approve - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: eade462481c2dfe62064b0ab3d82b2f346e876c2
 ---
 
-# reportRoot: getSkypeForBusinessParticipantActivityUserCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getSkypeForBusinessParticipantActivityUserCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

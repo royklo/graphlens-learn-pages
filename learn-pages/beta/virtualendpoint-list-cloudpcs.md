@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-14T00:00:00.0000000Z
 updated_at: 2026-05-12T23:36:00.0000000Z
-git_commit_id: 52fb07ddd31235d674ba39d3edd2a2dd0f4dde8c
 ---
 
-# List cloudPCs - Microsoft Graph beta | Microsoft Learn
+# List cloudPCs - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -166,7 +164,7 @@ Content-Type: application/json
             "deviceRegionName": "eastus2",
             "statusDetails": {
                 "code": "intuneEnrollFailed",
-                "message": "We can’t complete MEM enrollment of this Cloud PC. Check MEM policy settings and retry. If that doesn’t work, contact Customer support.",
+                "message": "We can’t complete MEM enrollment of this Cloud PC. Check MEM policy settings and retry. If that doesn’t work, contact Customer support.",
                 "additionalInformation": [
                     {
                         "name": "retriable",
@@ -206,7 +204,7 @@ Content-Type: application/json
             "deviceRegionName": "eastus2",
             "statusDetails": {
                 "code": "intuneEnrollFailed",
-                "message": "We can’t complete MEM enrollment of this Cloud PC. Check MEM policy settings and retry. If that doesn’t work, contact Customer support.",
+                "message": "We can’t complete MEM enrollment of this Cloud PC. Check MEM policy settings and retry. If that doesn’t work, contact Customer support.",
                 "additionalInformation": [
                     {
                         "name": "retriable",

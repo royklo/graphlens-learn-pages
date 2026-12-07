@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-29T00:00:00.0000000Z
 updated_at: 2026-10-10T00:49:00.0000000Z
-git_commit_id: 124efc66f742e019dfffcddffd6499110793571c
 ---
 
-# Create auditLogQuery - Microsoft Graph beta | Microsoft Learn
+# Create auditLogQuery - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

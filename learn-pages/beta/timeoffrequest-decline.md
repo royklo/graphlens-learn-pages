@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 62f33d82d9160b789c41a29f67b6aaff7122d29c
 ---
 
-# timeOffRequest: decline - Microsoft Graph beta | Microsoft Learn
+# timeOffRequest: decline - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: d6999244015e9dfff4a93ed3c04a3030ce784740
 ---
 
-# Get agedAccountsPayable - Microsoft Graph beta | Microsoft Learn
+# Get agedAccountsPayable - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

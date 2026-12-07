@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
+git_commit_id: 7eb9127a2e57d3a35b72798880f4c78d0a128ff9
 ---
 
-# Delete paymentTerms - Microsoft Graph beta
+# Delete paymentTerms - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

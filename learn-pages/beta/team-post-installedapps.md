@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-27T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
 ---
 
-# Add app to team - Microsoft Graph beta | Microsoft Learn
+# Add app to team - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -106,7 +104,8 @@ To get the list of resource-specific permissions required by the app, get the ap
 POST https://graph.microsoft.com/beta/teams/7023576d-9e40-47ca-9cf2-daae6838e785/installedApps
 Content-Type: application/json
 
-{"teamsApp@odata.bind" : "https://graph.microsoft.com/beta/appCatalogs/teamsApps/7023576d-9e40-47ca-9cf2-daae6838e785",
+{
+	"teamsApp@odata.bind" : "https://graph.microsoft.com/beta/appCatalogs/teamsApps/7023576d-9e40-47ca-9cf2-daae6838e785",
     "consentedPermissionSet": {
         "resourceSpecificPermissions": [
         {

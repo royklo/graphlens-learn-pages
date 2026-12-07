@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: 33f42133cb46e3431ffcc3e6ddb33f129b3e67e2
 ---
 
-# reportRoot: getSharePointSiteUsageStorage - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getSharePointSiteUsageStorage - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

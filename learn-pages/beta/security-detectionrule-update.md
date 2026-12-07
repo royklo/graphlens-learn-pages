@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-25T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: 4c41b0d39399ba286991ef54871cb7afcc3b25dc
 ---
 
-# Update detectionRule - Microsoft Graph beta | Microsoft Learn
+# Update detectionRule - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

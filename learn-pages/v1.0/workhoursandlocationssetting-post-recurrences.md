@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-19T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: 6e01866aad220c69b7edb1e4d86b745cda8d61a8
 ---
 
-# Create workPlanRecurrence - Microsoft Graph v1.0 | Microsoft Learn
+# Create workPlanRecurrence - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

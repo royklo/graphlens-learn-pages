@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
+git_commit_id: 731368bc8cb890b0514a673840a5e08ece2ce4c5
 ---
 
-# Delete workflow - Microsoft Graph beta
+# Delete workflow - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.identityGovernance
 

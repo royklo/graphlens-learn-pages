@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
+git_commit_id: 4acb613ff37e36b901a0d9cc3558c9e9add3d0b6
 ---
 
-# Get excludedAccountTarget - Microsoft Graph beta
+# Get excludedAccountTarget - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

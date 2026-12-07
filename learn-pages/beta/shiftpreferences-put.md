@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 24f26e433e66444ab5ae48c0683de7ce475cb74a
 ---
 
-# Update shiftPreferences - Microsoft Graph beta | Microsoft Learn
+# Update shiftPreferences - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

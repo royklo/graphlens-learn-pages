@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 609a32a7f3b232d60a84836dde697c481065778d
 ---
 
-# Update openShift - Microsoft Graph beta | Microsoft Learn
+# Update openShift - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

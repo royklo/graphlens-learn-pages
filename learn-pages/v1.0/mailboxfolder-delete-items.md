@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-08-18T00:00:00.0000000Z
 updated_at: 2026-10-22T00:39:00.0000000Z
+git_commit_id: f9189da856cbe87cdc255cb530a5ad711f7083c4
 ---
 
-# Delete mailboxItem - Microsoft Graph v1.0
+# Delete mailboxItem - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

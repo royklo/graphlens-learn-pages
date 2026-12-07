@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-10T00:00:00.0000000Z
 updated_at: 2025-11-18T00:40:00.0000000Z
-git_commit_id: 5833457c99ddeab3a3da6fc044e79ef974de9da1
 ---
 
-# Update sensor - Microsoft Graph beta | Microsoft Learn
+# Update sensor - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

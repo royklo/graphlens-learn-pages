@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-01-13T00:00:00.0000000Z
 updated_at: 2026-09-23T00:47:00.0000000Z
+git_commit_id: 45260c8157400f3604ada7f9e392b117606b09b6
 ---
 
-# cloudPcReports: retrieveCloudPcTenantMetricsReport - Microsoft Graph beta
+# cloudPcReports: retrieveCloudPcTenantMetricsReport - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

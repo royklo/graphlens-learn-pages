@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-13T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: dcd46963843429816a61fbe74af384e0bd3e66e1
 ---
 
-# security: getHuntingSchema - Microsoft Graph beta | Microsoft Learn
+# security: getHuntingSchema - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

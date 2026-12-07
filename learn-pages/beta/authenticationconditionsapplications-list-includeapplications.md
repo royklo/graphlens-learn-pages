@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-06T00:00:00.0000000Z
 updated_at: 2025-11-13T10:32:00.0000000Z
-git_commit_id: b22910642f2464336204104c2a6863d4b0a7b4d9
 ---
 
-# List includeApplications (for a user flow) - Microsoft Graph beta | Microsoft Learn
+# List includeApplications (for a user flow) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

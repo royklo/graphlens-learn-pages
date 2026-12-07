@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-26T00:00:00.0000000Z
 updated_at: 2026-06-03T00:52:00.0000000Z
-git_commit_id: 9299e59a80247218cd3e578455bcf27d443e6c6b
 ---
 
-# Get driveExclusionUnit - Microsoft Graph beta | Microsoft Learn
+# Get driveExclusionUnit - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-11T00:00:00.0000000Z
 updated_at: 2026-08-28T20:30:00.0000000Z
-git_commit_id: 4a9839ac5cd1094741ce81ff85b00321fbe31f50
 ---
 
-# Create team - Microsoft Graph beta | Microsoft Learn
+# Create team - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -386,9 +384,9 @@ POST https://graph.microsoft.com/beta/teams
 Content-Type: application/json
 
 {
-    "templateDefinition@odata.bind": "https://graph.microsoft.com/beta/teamwork/teamTemplates/com.microsoft.teams.template.ManageAProject/definitions/Y29tLm1pY3Jvc29mdC50ZWFtcy50ZW1wbGF0ZS5NYW5hZ2VBUHJvamVjdCMjUHVibGljIyNhci1TQQ==",
-    "displayName": "My Sample Team",
-    "description": "My Sample Team’s Description"
+    "templateDefinition@odata.bind": "https://graph.microsoft.com/beta/teamwork/teamTemplates/com.microsoft.teams.template.ManageAProject/definitions/Y29tLm1pY3Jvc29mdC50ZWFtcy50ZW1wbGF0ZS5NYW5hZ2VBUHJvamVjdCMjUHVibGljIyNhci1TQQ==",
+    "displayName": "My Sample Team",
+    "description": "My Sample Team’s Description"
 }
 ```
 

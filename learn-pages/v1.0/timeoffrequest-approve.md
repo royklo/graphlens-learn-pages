@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-18T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 694c8a6013aa3813a29d20b453c538ce9d919769
 ---
 
-# timeOffRequest: approve - Microsoft Graph v1.0 | Microsoft Learn
+# timeOffRequest: approve - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

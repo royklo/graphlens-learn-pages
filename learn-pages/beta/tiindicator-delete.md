@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2026-03-06T00:32:00.0000000Z
-git_commit_id: 6e2f18d75745cdd670bd51e659cb5415dbf987f7
 ---
 
-# Delete threat intelligence indicator (deprecated) - Microsoft Graph beta | Microsoft Learn
+# Delete threat intelligence indicator (deprecated) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2025-11-13T10:32:00.0000000Z
-git_commit_id: b22910642f2464336204104c2a6863d4b0a7b4d9
 ---
 
-# unenforcedMfaAwsUserFinding: aggregatedSummary - Microsoft Graph beta | Microsoft Learn
+# unenforcedMfaAwsUserFinding: aggregatedSummary - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

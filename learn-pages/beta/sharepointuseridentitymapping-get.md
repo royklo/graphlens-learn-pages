@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-30T00:00:00.0000000Z
 updated_at: 2025-12-20T00:40:00.0000000Z
-git_commit_id: 5fbc493234bf7e6a17da5599f6d6d064c68c4d49
 ---
 
-# Get sharePointUserIdentityMapping - Microsoft Graph beta | Microsoft Learn
+# Get sharePointUserIdentityMapping - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

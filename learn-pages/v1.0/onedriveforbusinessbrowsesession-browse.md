@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-10-22T00:00:00.0000000Z
 updated_at: 2026-11-07T00:45:00.0000000Z
+git_commit_id: a8358583929f790e98131024c808920232a6d542
 ---
 
-# oneDriveForBusinessBrowseSession: browse - Microsoft Graph v1.0
+# oneDriveForBusinessBrowseSession: browse - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

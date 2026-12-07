@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-27T00:00:00.0000000Z
 updated_at: 2026-10-08T00:36:00.0000000Z
-git_commit_id: e9c13d50e19996364d077d27eee8f16e25c659d2
 ---
 
-# permission: revokeGrants - Microsoft Graph beta | Microsoft Learn
+# permission: revokeGrants - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

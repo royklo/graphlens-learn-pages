@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: 9d51673b489a5fc1cb0638c8ed5bae5e765b20d5
 ---
 
-# reportRoot: getOneDriveUsageAccountCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getOneDriveUsageAccountCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

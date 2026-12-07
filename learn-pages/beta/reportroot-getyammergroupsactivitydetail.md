@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: f8dab9ae4b7e31aaf495adaa7e22f7bbefe395bd
 ---
 
-# reportRoot: getYammerGroupsActivityDetail - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getYammerGroupsActivityDetail - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

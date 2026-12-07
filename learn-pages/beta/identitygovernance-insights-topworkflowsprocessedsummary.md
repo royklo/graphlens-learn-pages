@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-28T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
-git_commit_id: 731368bc8cb890b0514a673840a5e08ece2ce4c5
 ---
 
-# insights: topWorkflowsProcessedSummary - Microsoft Graph beta | Microsoft Learn
+# insights: topWorkflowsProcessedSummary - Microsoft Graph beta
 
 Namespace: microsoft.graph.identityGovernance
 

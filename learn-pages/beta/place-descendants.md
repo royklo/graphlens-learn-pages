@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-09T00:00:00.0000000Z
 updated_at: 2025-11-20T17:31:00.0000000Z
-git_commit_id: e22a92bac6e4b0ae9eb7a9c3cc5393587a17fa7b
 ---
 
-# place: descendants - Microsoft Graph beta | Microsoft Learn
+# place: descendants - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

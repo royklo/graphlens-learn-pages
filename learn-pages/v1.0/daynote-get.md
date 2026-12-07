@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-01-17T00:00:00.0000000Z
 updated_at: 2025-02-04T01:58:00.0000000Z
+git_commit_id: d47b4c9226d14865e76e0a2dbe213402afebd3a2
 ---
 
-# Get dayNote - Microsoft Graph v1.0
+# Get dayNote - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: 83cd078ab3548175272d85374fc42b7e58c377bd
 ---
 
-# Create question - Microsoft Graph beta | Microsoft Learn
+# Create question - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

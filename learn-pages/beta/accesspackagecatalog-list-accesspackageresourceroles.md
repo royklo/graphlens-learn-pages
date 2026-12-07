@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-20T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
-git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
 ---
 
-# List accessPackageResourceRoles - Microsoft Graph beta | Microsoft Learn
+# List accessPackageResourceRoles - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

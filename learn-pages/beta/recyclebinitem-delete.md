@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-01T00:00:00.0000000Z
 updated_at: 2025-12-22T21:47:00.0000000Z
-git_commit_id: 6fa75d5c15ed916457f1326a1b61647215e58988
 ---
 
-# recycleBinItem: delete - Microsoft Graph beta | Microsoft Learn
+# recycleBinItem: delete - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

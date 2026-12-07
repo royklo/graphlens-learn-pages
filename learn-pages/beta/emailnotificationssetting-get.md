@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-05-29T00:00:00.0000000Z
 updated_at: 2025-09-02T02:45:00.0000000Z
-git_commit_id: 3d804db22f0952d5a3d4f58a1551a3a12e049e4a
 ---
 
-# Get emailNotificationsSetting - Microsoft Graph beta | Microsoft Learn
+# Get emailNotificationsSetting - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

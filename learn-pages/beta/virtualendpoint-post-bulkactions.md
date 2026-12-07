@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-27T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: bc55f83438a4eb2f27fdcb8c3ac6eca280d50ac4
 ---
 
-# Create cloudPcBulkAction - Microsoft Graph beta | Microsoft Learn
+# Create cloudPcBulkAction - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

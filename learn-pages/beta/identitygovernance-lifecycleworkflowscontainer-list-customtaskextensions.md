@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-05-19T00:43:00.0000000Z
-git_commit_id: b8b61ce91083e5b62b14da231314b1739c0dd5f0
 ---
 
-# List customTaskExtensions - Microsoft Graph beta | Microsoft Learn
+# List customTaskExtensions - Microsoft Graph beta
 
 Namespace: microsoft.graph.identityGovernance
 

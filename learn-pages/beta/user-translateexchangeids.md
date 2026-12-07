@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-06-03T09:03:00.0000000Z
-git_commit_id: 34385171cd243a3937b21b76bcd95ff9f6366a77
 ---
 
-# user: translateExchangeIds - Microsoft Graph beta | Microsoft Learn
+# user: translateExchangeIds - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

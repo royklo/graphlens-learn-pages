@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-09T00:00:00.0000000Z
 updated_at: 2026-06-17T17:54:00.0000000Z
-git_commit_id: 08783c59fd7ebeb0bf7494c5d93fa710c2c03e3c
 ---
 
-# Get tenantAppManagementPolicy - Microsoft Graph beta | Microsoft Learn
+# Get tenantAppManagementPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

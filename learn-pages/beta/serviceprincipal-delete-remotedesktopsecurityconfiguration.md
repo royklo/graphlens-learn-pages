@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-02T00:00:00.0000000Z
 updated_at: 2026-04-22T00:40:00.0000000Z
-git_commit_id: 816738a74741902680bb3cc1525655ec8149d2b6
 ---
 
-# Delete remoteDesktopSecurityConfiguration - Microsoft Graph beta | Microsoft Learn
+# Delete remoteDesktopSecurityConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

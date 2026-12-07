@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-11T00:00:00.0000000Z
 updated_at: 2025-12-10T00:42:00.0000000Z
-git_commit_id: dbe5ebee9e2d82c4b8b67387340067e932c3cd18
 ---
 
-# List eDiscovery caseOperation objects - Microsoft Graph beta | Microsoft Learn
+# List eDiscovery caseOperation objects - Microsoft Graph beta
 
 Namespace: microsoft.graph.ediscovery
 

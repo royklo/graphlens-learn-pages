@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-24T00:00:00.0000000Z
 updated_at: 2025-04-09T23:38:00.0000000Z
-git_commit_id: 537e25df6c5a48f42ae31e2d5fb222fddfcb4104
 ---
 
-# sitePage: createFromTemplate - Microsoft Graph beta | Microsoft Learn
+# sitePage: createFromTemplate - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

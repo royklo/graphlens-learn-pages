@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-01-19T00:00:00.0000000Z
 updated_at: 2026-03-25T18:45:00.0000000Z
+git_commit_id: 9d7c5b28da19b22c2266144cd84d643f761adcf5
 ---
 
-# configurationBaseline: createSnapshot - Microsoft Graph beta
+# configurationBaseline: createSnapshot - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

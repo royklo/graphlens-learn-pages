@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 231c0cf9b3e61ffd38232c3c5f2535edf220030f
 ---
 
-# Replace shift - Microsoft Graph beta | Microsoft Learn
+# Replace shift - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

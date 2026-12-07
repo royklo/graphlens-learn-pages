@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-05T00:00:00.0000000Z
 updated_at: 2026-05-06T00:32:00.0000000Z
-git_commit_id: c7d1445c50fac1363bb58dee3eef8e5d8d52e1cc
 ---
 
-# Update todoTask - Microsoft Graph beta | Microsoft Learn
+# Update todoTask - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

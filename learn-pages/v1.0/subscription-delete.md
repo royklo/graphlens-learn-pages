@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-04-07T22:18:00.0000000Z
+git_commit_id: 21697e2b8a5734da63402b5298de0ee1d7230641
 ---
 
-# Delete subscription - Microsoft Graph v1.0
+# Delete subscription - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

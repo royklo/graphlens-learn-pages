@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-01-06T23:15:00.0000000Z
-git_commit_id: fe878cc577b0cf8a3d20f9aa13406f07db9b974d
 ---
 
-# reportRoot: getOffice365ActivationsUserCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getOffice365ActivationsUserCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

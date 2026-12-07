@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-25T00:00:00.0000000Z
 updated_at: 2026-11-21T00:41:00.0000000Z
-git_commit_id: 183ce6867c9a0193c5000c1a53d2e544815cf002
 ---
 
-# lifecyclePolicy: impact - Microsoft Graph beta | Microsoft Learn
+# lifecyclePolicy: impact - Microsoft Graph beta
 
 Namespace: microsoft.graph.identityGovernance
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-18T00:00:00.0000000Z
 updated_at: 2026-01-12T22:37:00.0000000Z
-git_commit_id: 96c36746472357ef5d1330cde5610b1fa2afca41
 ---
 
-# teamsAppInstallation: upgrade - Microsoft Graph beta | Microsoft Learn
+# teamsAppInstallation: upgrade - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

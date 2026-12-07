@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-02T00:00:00.0000000Z
 updated_at: 2026-04-20T22:56:00.0000000Z
-git_commit_id: be1df6750cd25944985d17b6bdef7ea85f2218ff
 ---
 
-# Get targetDeviceGroup - Microsoft Graph beta | Microsoft Learn
+# Get targetDeviceGroup - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

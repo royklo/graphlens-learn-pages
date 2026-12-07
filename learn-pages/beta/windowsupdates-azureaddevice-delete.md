@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-27T00:00:00.0000000Z
 updated_at: 2026-01-29T00:35:00.0000000Z
-git_commit_id: 9cd11e83ad1f1cbd03e17fd0f583f23c95229a46
 ---
 
-# Delete azureADDevice - Microsoft Graph beta | Microsoft Learn
+# Delete azureADDevice - Microsoft Graph beta
 
 Namespace: microsoft.graph.windowsUpdates
 

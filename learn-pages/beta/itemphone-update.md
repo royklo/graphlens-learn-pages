@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-26T00:00:00.0000000Z
 updated_at: 2025-12-03T00:23:00.0000000Z
-git_commit_id: e8eace7fa9bfa9e7afacfe9f5dec1ba42ffd493f
 ---
 
-# Update itemphone - Microsoft Graph beta | Microsoft Learn
+# Update itemphone - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

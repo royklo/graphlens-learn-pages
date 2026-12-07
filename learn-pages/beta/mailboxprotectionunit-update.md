@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-04T00:00:00.0000000Z
 updated_at: 2026-04-07T01:12:00.0000000Z
-git_commit_id: 185fba9b2f462d3b06a80644bcba1dd6c744bb87
 ---
 
-# Update mailboxProtectionUnit - Microsoft Graph beta | Microsoft Learn
+# Update mailboxProtectionUnit - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

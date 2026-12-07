@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-07-03T00:37:00.0000000Z
-git_commit_id: 88bd129b06bfefd0fbd94e7f079ce2afed03963f
 ---
 
-# List attributeSets - Microsoft Graph beta | Microsoft Learn
+# List attributeSets - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

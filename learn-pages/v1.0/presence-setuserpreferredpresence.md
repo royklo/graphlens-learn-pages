@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-09-25T04:09:00.0000000Z
+git_commit_id: d2b841c399a04e71442d1652f92039a4d1d2df0a
 ---
 
-# presence: setUserPreferredPresence - Microsoft Graph v1.0
+# presence: setUserPreferredPresence - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

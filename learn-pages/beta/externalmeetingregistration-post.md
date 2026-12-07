@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-10-15T00:00:00.0000000Z
 updated_at: 2024-11-27T15:54:00.0000000Z
+git_commit_id: 08d755f4ed08f99b9b9457bb223c6c8c60c88dba
 ---
 
-# Create externalMeetingRegistration - Microsoft Graph beta
+# Create externalMeetingRegistration - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

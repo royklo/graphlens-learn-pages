@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-11-24T00:41:00.0000000Z
-git_commit_id: 3e48eca285b4a8e96078483ffe33c8bb567a4fff
 ---
 
-# accessPackageAssignmentRequest: filterByCurrentUser - Microsoft Graph beta | Microsoft Learn
+# accessPackageAssignmentRequest: filterByCurrentUser - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

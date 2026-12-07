@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2026-10-22T00:39:00.0000000Z
+git_commit_id: 1a41fe1d73e794ae4221c2a7293795d70f0674b3
 ---
 
-# Create remoteNetwork - Microsoft Graph beta
+# Create remoteNetwork - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.networkaccess
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-12-05T00:41:00.0000000Z
-git_commit_id: 2b6c50ff23fbd53bb8042147860d7f4423021dc7
 ---
 
-# Update eventMessage - Microsoft Graph beta | Microsoft Learn
+# Update eventMessage - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

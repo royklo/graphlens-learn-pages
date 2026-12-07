@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: ae305aa39ebb3f296da2e9c713b0f72badc9e6e5
 ---
 
-# Update retentionEventType - Microsoft Graph beta | Microsoft Learn
+# Update retentionEventType - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

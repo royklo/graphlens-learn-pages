@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-09-13T00:00:00.0000000Z
 updated_at: 2026-06-26T00:35:00.0000000Z
+git_commit_id: f9d21ac9f14fb08ebd53d8aee1a28314624e2ce0
 ---
 
-# Upsert group - Microsoft Graph beta
+# Upsert group - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

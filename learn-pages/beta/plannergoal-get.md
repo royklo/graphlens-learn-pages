@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-21T00:00:00.0000000Z
 updated_at: 2026-09-02T00:40:00.0000000Z
-git_commit_id: 5a7088511abae654b5251c4f6c1e84bc57c43ba0
 ---
 
-# Get plannerGoal - Microsoft Graph beta | Microsoft Learn
+# Get plannerGoal - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

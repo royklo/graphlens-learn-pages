@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-05-21T00:47:00.0000000Z
-git_commit_id: 1985481294be66f173f910600bdd013e90cdad4a
 ---
 
-# Delete departmentTemplate - Microsoft Graph v1.0 | Microsoft Learn
+# Delete departmentTemplate - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

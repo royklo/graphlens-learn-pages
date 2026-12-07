@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-09-18T00:00:00.0000000Z
 updated_at: 2026-06-29T10:07:00.0000000Z
-git_commit_id: 9dc90379a0013cb2988e0477e80e6df3f125a153
 ---
 
-# List transcripts-online meetings - Microsoft Graph beta | Microsoft Learn
+# List transcripts-online meetings - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

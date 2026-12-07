@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-08T00:00:00.0000000Z
 updated_at: 2026-11-04T00:35:00.0000000Z
-git_commit_id: 1e3926044121a90fb1d575f7321aa198307c007f
 ---
 
-# Update teamworkSection - Microsoft Graph beta | Microsoft Learn
+# Update teamworkSection - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

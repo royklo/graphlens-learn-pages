@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-07-14T00:39:00.0000000Z
+git_commit_id: 05250b43e8accac48050e713384c286911cfb104
 ---
 
-# Update externalItem - Microsoft Graph beta
+# Update externalItem - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.externalConnectors
 

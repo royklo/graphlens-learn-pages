@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-25T00:00:00.0000000Z
 updated_at: 2025-11-17T18:04:00.0000000Z
-git_commit_id: ffed7dee2e1228bdd54136177de727193663578d
 ---
 
-# Delete a user - Microsoft Graph beta | Microsoft Learn
+# Delete a user - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-06T00:00:00.0000000Z
 updated_at: 2026-05-07T00:18:00.0000000Z
-git_commit_id: 3ef1cc9876667cbbd87843898f6eebff54a68473
 ---
 
-# List Exchange settings - Microsoft Graph beta | Microsoft Learn
+# List Exchange settings - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

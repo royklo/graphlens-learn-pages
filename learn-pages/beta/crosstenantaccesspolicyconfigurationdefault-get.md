@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2026-03-31T00:45:00.0000000Z
-git_commit_id: 8d309c5fa35592f3b897800efc435f6341edbb54
 ---
 
-# Get crossTenantAccessPolicyConfigurationDefault - Microsoft Graph beta | Microsoft Learn
+# Get crossTenantAccessPolicyConfigurationDefault - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

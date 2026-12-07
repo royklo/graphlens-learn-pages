@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-10-15T00:00:00.0000000Z
 updated_at: 2026-05-14T00:20:00.0000000Z
+git_commit_id: 11eac1f8e557a44c143a4ad7dbb50b0fcb38407f
 ---
 
-# List groups - Microsoft Graph v1.0
+# List groups - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-05T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 2564e90377b05b85333127fbaee5644caff0b2dc
 ---
 
-# accessPackageAssignmentRequest: cancel - Microsoft Graph beta | Microsoft Learn
+# accessPackageAssignmentRequest: cancel - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

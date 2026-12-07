@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-06T00:00:00.0000000Z
 updated_at: 2026-09-29T01:37:00.0000000Z
-git_commit_id: 67682b6c559b4a0ec6e661dddb9d4b6447a9e426
 ---
 
-# userProtectionScopeContainer: compute - Microsoft Graph beta | Microsoft Learn
+# userProtectionScopeContainer: compute - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

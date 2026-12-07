@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-02-25T00:00:00.0000000Z
 updated_at: 2025-12-29T21:32:00.0000000Z
-git_commit_id: af71d640a88a6448886a2e661ec034de4dabd075
 ---
 
-# mailFolder: updateAllMessagesReadState - Microsoft Graph beta | Microsoft Learn
+# mailFolder: updateAllMessagesReadState - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

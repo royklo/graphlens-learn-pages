@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-09-20T01:33:00.0000000Z
-git_commit_id: 8885efe1c710d12fd48c16ac2385eab1783000fa
 ---
 
-# Get workbookComment - Microsoft Graph beta | Microsoft Learn
+# Get workbookComment - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

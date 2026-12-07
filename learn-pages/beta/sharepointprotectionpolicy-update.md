@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-26T00:00:00.0000000Z
 updated_at: 2026-12-05T00:41:00.0000000Z
-git_commit_id: 2f154294cb1f0af54d939c8fd5515b0ac17cf538
 ---
 
-# Update sharePointProtectionPolicy - Microsoft Graph beta | Microsoft Learn
+# Update sharePointProtectionPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

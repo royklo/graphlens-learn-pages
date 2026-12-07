@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-10T00:00:00.0000000Z
 updated_at: 2026-09-25T00:35:00.0000000Z
-git_commit_id: 62e6da2d5f8651cbdc81c9a5a92a48ba7fd1108d
 ---
 
-# Get governanceInvitation - Microsoft Graph beta | Microsoft Learn
+# Get governanceInvitation - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

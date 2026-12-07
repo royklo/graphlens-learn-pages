@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-02-06T00:03:00.0000000Z
+git_commit_id: d54f9b65f222f204f093cc4db45c1eae491aacf6
 ---
 
-# Follow drive item - Microsoft Graph v1.0
+# Follow drive item - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

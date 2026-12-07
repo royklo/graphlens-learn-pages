@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-04-28T10:37:00.0000000Z
-git_commit_id: e0301418a60df5d2b8fb6bc716c46237be11a9bd
 ---
 
-# Get metadata for a list - Microsoft Graph beta | Microsoft Learn
+# Get metadata for a list - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

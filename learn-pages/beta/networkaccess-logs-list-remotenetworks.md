@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-04-08T00:00:00.0000000Z
 updated_at: 2025-12-02T00:35:00.0000000Z
-git_commit_id: 9cf0c66b58e879e19cc0d99684b531922ad35808
 ---
 
-# List remoteNetworkHealthEvent objects - Microsoft Graph beta | Microsoft Learn
+# List remoteNetworkHealthEvent objects - Microsoft Graph beta
 
 Namespace: microsoft.graph.networkaccess
 

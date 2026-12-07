@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-06-17T14:55:00.0000000Z
+git_commit_id: 9381de722447f9f66269a6199419b062fa8303bb
 ---
 
-# Update simulation - Microsoft Graph v1.0
+# Update simulation - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

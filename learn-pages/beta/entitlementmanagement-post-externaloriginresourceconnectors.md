@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-23T00:00:00.0000000Z
 updated_at: 2026-07-29T00:35:00.0000000Z
-git_commit_id: 1004c585a265af862e0af427ed0ef48b5638523c
 ---
 
-# Create externalOriginResourceConnector - Microsoft Graph beta | Microsoft Learn
+# Create externalOriginResourceConnector - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

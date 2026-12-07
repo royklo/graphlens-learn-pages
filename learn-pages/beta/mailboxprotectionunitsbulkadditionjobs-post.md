@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-22T00:00:00.0000000Z
 updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
 ---
 
-# Create mailboxProtectionUnitsBulkAdditionJob - Microsoft Graph beta | Microsoft Learn
+# Create mailboxProtectionUnitsBulkAdditionJob - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

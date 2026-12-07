@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-10-02T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
+git_commit_id: ac5e3408b1733b2eed6cd414cf0cc9176d226d90
 ---
 
-# Update conditionalAccessPolicyRule - Microsoft Graph beta
+# Update conditionalAccessPolicyRule - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

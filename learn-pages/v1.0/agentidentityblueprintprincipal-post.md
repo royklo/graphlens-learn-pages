@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-02-26T00:00:00.0000000Z
 updated_at: 2026-05-29T00:36:00.0000000Z
+git_commit_id: 684527d52bf0afb5f3da8a162ffcd79d06929bdd
 ---
 
-# Create agentIdentityBlueprintPrincipal object - Microsoft Graph v1.0
+# Create agentIdentityBlueprintPrincipal object - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

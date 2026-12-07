@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-01-08T23:59:00.0000000Z
+git_commit_id: c03b91d7953293f0cad86ef442f29398f359b69c
 ---
 
-# Delete deviceManagementConfigurationChoiceSettingCollectionDefinition - Microsoft Graph beta
+# Delete deviceManagementConfigurationChoiceSettingCollectionDefinition - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

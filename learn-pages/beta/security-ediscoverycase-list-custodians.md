@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-06-11T00:00:00.0000000Z
 updated_at: 2026-01-29T00:35:00.0000000Z
+git_commit_id: 042c7a7c1bf70767d5da87182205758b9f315042
 ---
 
-# List ediscoveryCustodian - Microsoft Graph beta
+# List ediscoveryCustodian - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.security
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-11T00:00:00.0000000Z
 updated_at: 2026-05-14T00:20:00.0000000Z
-git_commit_id: 90b4773e1dd61222be4e5feea3cfeeb162115c9f
 ---
 
-# List a user's oauth2PermissionGrants - Microsoft Graph v1.0 | Microsoft Learn
+# List a user's oauth2PermissionGrants - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

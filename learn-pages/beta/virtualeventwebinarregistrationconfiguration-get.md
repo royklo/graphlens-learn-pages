@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-14T00:00:00.0000000Z
 updated_at: 2026-05-23T00:38:00.0000000Z
-git_commit_id: b9d6b5ee397f10455b20d2e22eb4e3b89dc2b3ae
 ---
 
-# Get virtualEventWebinarRegistrationConfiguration - Microsoft Graph beta | Microsoft Learn
+# Get virtualEventWebinarRegistrationConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

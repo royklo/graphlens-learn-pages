@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-12T00:00:00.0000000Z
 updated_at: 2026-03-21T00:39:00.0000000Z
-git_commit_id: ac8623553c5627e7bdf1daa25d1173d60fd64d81
 ---
 
-# Create or update sharePointMigrationTask - Microsoft Graph beta | Microsoft Learn
+# Create or update sharePointMigrationTask - Microsoft Graph beta
 
 Create or update a [sharePointMigrationTask](resources/sharepointmigrationtask) to migrate a resource from the source organization to the target organization, using the sharePointMigrationTaskParameters. The resource can be a user, a group, or a site.
 

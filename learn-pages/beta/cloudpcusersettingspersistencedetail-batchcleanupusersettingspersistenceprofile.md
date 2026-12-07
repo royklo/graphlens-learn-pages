@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-10-20T00:00:00.0000000Z
 updated_at: 2026-05-12T23:36:00.0000000Z
+git_commit_id: 41cd2886dbf387cc3e85d621bf33c5da55337672
 ---
 
-# cloudPCUserSettingsPersistenceDetail: batchCleanupUserSettingsPersistenceProfile - Microsoft Graph beta
+# cloudPCUserSettingsPersistenceDetail: batchCleanupUserSettingsPersistenceProfile - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

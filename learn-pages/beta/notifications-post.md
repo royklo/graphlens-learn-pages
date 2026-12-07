@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-08-28T20:30:00.0000000Z
-git_commit_id: 4a9839ac5cd1094741ce81ff85b00321fbe31f50
 ---
 
-# Create and send a notification - Microsoft Graph beta | Microsoft Learn
+# Create and send a notification - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -91,8 +89,12 @@ Content-type: application/json
         }
     },
     "targetPolicy": {
-        "platformTypes": ["windows","ios","android"
-        ]},
+        "platformTypes": [
+	"windows",
+	"ios",
+	"android"
+        ]
+	},
     "priority": "High",
     "groupName": "TestGroup",
     "displayTimeToLive": "60"

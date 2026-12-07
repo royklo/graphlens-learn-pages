@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-03-14T00:00:00.0000000Z
 updated_at: 2026-07-03T00:37:00.0000000Z
+git_commit_id: 88bd129b06bfefd0fbd94e7f079ce2afed03963f
 ---
 
-# Create resourceRoleScope - Microsoft Graph v1.0
+# Create resourceRoleScope - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

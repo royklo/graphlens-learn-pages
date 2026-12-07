@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-26T00:00:00.0000000Z
 updated_at: 2026-05-23T00:38:00.0000000Z
-git_commit_id: 606a2c4e8d98346761aa354bc4a7e6c458d94b16
 ---
 
-# Get virtualEventSession - Microsoft Graph beta | Microsoft Learn
+# Get virtualEventSession - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

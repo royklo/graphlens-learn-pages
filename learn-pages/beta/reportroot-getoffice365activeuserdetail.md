@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-22T00:00:00.0000000Z
 updated_at: 2025-12-23T15:56:00.0000000Z
-git_commit_id: d0eb6cd1ab199454fa9b4d5e5b5856761f042324
 ---
 
-# reportRoot: getOffice365ActiveUserDetail - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getOffice365ActiveUserDetail - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

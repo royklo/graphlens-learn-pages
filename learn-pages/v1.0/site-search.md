@@ -1,8 +1,10 @@
 ---
+ms.date: 2017-09-10T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
+git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
 ---
 
-# Search for sites - Microsoft Graph v1.0
+# Search for sites - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-04-07T22:18:00.0000000Z
+git_commit_id: 9457d214a76a937894f10214bc7813882bbde483
 ---
 
-# directoryObject: validateProperties - Microsoft Graph v1.0
+# directoryObject: validateProperties - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

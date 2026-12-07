@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-06-11T00:00:00.0000000Z
 updated_at: 2026-02-26T00:39:00.0000000Z
+git_commit_id: 4dcf72161df8af8459a458607f9f6b24d26b5381
 ---
 
-# Delete ediscoveryHoldPolicy - Microsoft Graph beta
+# Delete ediscoveryHoldPolicy - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.security
 

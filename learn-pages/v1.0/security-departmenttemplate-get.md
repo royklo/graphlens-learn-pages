@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-05-21T00:47:00.0000000Z
-git_commit_id: d07ac84effdfead14675a5a79273554fd615b10b
 ---
 
-# Get departmentTemplate - Microsoft Graph v1.0 | Microsoft Learn
+# Get departmentTemplate - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

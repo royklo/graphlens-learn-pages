@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-31T00:00:00.0000000Z
 updated_at: 2025-01-17T20:18:00.0000000Z
-git_commit_id: 83dd049f883a342e57c28a62f5c6cd22140933a2
 ---
 
-# Add deviceTemplate owner - Microsoft Graph beta | Microsoft Learn
+# Add deviceTemplate owner - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

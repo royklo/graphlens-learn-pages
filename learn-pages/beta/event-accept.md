@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-08-28T20:30:00.0000000Z
+git_commit_id: 4a9839ac5cd1094741ce81ff85b00321fbe31f50
 ---
 
-# event: accept - Microsoft Graph beta
+# event: accept - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

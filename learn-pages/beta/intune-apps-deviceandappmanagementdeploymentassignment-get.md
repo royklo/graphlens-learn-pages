@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-03-10T23:02:00.0000000Z
-git_commit_id: a92f9867eb8a68a86436a02a67c80a1748f6772a
 ---
 
-# Get deviceAndAppManagementDeploymentAssignment - Microsoft Graph beta | Microsoft Learn
+# Get deviceAndAppManagementDeploymentAssignment - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

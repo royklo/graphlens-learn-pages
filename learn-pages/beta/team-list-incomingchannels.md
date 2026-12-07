@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-17T00:00:00.0000000Z
 updated_at: 2026-04-20T22:56:00.0000000Z
-git_commit_id: 055d1e5d6f8a685b77c48934cbf47e6d215dc69d
 ---
 
-# List incomingChannels - Microsoft Graph beta | Microsoft Learn
+# List incomingChannels - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

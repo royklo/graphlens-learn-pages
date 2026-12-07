@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-06T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 34ef8ea6c2bf64ee9c61d6f60324981d2abc9d43
 ---
 
-# Create accessPackageResourceRoleScope - Microsoft Graph beta | Microsoft Learn
+# Create accessPackageResourceRoleScope - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: c498be3d9acea6c54b711b93068c75c8ecad5fac
 ---
 
-# reportRoot: getSharePointSiteUsageSiteCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getSharePointSiteUsageSiteCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

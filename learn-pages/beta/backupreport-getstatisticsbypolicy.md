@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-09T00:00:00.0000000Z
 updated_at: 2026-10-22T00:39:00.0000000Z
-git_commit_id: c02d0c4b28f9b76063a9c72fcdedab587b523688
 ---
 
-# backupReport: getStatisticsByPolicy - Microsoft Graph beta | Microsoft Learn
+# backupReport: getStatisticsByPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

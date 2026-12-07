@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-02-26T00:00:00.0000000Z
 updated_at: 2026-05-19T00:43:00.0000000Z
+git_commit_id: 0430a1ec87a888cc4ac1206d90b622993afe29b8
 ---
 
-# Create agentIdentity - Microsoft Graph v1.0
+# Create agentIdentity - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

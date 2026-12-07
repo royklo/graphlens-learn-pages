@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-22T00:00:00.0000000Z
 updated_at: 2025-11-17T18:04:00.0000000Z
-git_commit_id: b314cb0e5649750a37407eb921e105a270da97e5
 ---
 
-# servicePrincipal: delta - Microsoft Graph beta | Microsoft Learn
+# servicePrincipal: delta - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

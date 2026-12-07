@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-17T00:00:00.0000000Z
 updated_at: 2026-09-02T22:41:00.0000000Z
-git_commit_id: ae0b902f77d6a1d66a86cad1c4fd91e3f1d98c56
 ---
 
-# Create workflow - Microsoft Graph beta | Microsoft Learn
+# Create workflow - Microsoft Graph beta
 
 Namespace: microsoft.graph.identityGovernance
 

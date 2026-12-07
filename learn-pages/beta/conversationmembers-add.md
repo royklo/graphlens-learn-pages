@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-16T00:00:00.0000000Z
 updated_at: 2025-12-03T17:24:00.0000000Z
-git_commit_id: 3b4e8a75672258801713a345f2b94cd5ea7393ed
 ---
 
-# conversationMember: add - Microsoft Graph beta | Microsoft Learn
+# conversationMember: add - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

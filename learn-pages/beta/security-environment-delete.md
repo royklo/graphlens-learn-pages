@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-26T00:00:00.0000000Z
 updated_at: 2026-08-14T00:41:00.0000000Z
-git_commit_id: 3a7207094fe4919c0edb61470bee44ce2dfbdff0
 ---
 
-# Delete environment - Microsoft Graph beta | Microsoft Learn
+# Delete environment - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

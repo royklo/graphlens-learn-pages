@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-10-10T00:49:00.0000000Z
+git_commit_id: 4129ab4d535a3307f2b7f621386eeadda5ebed35
 ---
 
-# Update calendargroup - Microsoft Graph v1.0
+# Update calendargroup - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

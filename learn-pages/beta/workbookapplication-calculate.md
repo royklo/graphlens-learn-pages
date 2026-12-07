@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-01-10T00:09:00.0000000Z
-git_commit_id: 99bd558a93d0915edc6505140750faf2f72d357e
 ---
 
-# workbookApplication: calculate - Microsoft Graph beta | Microsoft Learn
+# workbookApplication: calculate - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-12-02T00:35:00.0000000Z
-git_commit_id: fa48a2aed2b269e9b4842571ea64a003dc35d922
 ---
 
-# Update organizationalBrandingLocalization - Microsoft Graph beta | Microsoft Learn
+# Update organizationalBrandingLocalization - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

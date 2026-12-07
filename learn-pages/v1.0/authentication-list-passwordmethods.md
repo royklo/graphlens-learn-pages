@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-06-07T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
+git_commit_id: 6de9996cdbb93dc311527dd5089ebaadb40bf3fc
 ---
 
-# List passwordMethods - Microsoft Graph v1.0
+# List passwordMethods - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

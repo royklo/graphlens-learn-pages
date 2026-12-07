@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-10-22T00:39:00.0000000Z
-git_commit_id: 898c4dbba312364c515a017735d034754c67dabd
 ---
 
-# Create single-value extended property - Microsoft Graph beta | Microsoft Learn
+# Create single-value extended property - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

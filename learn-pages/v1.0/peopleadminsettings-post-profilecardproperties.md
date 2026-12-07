@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-05-19T00:00:00.0000000Z
 updated_at: 2026-06-17T14:55:00.0000000Z
+git_commit_id: 9381de722447f9f66269a6199419b062fa8303bb
 ---
 
-# Create profileCardProperty - Microsoft Graph v1.0
+# Create profileCardProperty - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

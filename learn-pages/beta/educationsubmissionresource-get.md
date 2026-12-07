@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-10-07T23:59:00.0000000Z
-git_commit_id: 725b1a598f00bfea4cc4302ebaf13a9ee90018f1
 ---
 
-# Get educationSubmissionResource - Microsoft Graph beta | Microsoft Learn
+# Get educationSubmissionResource - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

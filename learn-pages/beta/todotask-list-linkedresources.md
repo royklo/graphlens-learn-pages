@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-18T00:00:00.0000000Z
 updated_at: 2026-05-22T00:35:00.0000000Z
-git_commit_id: b0ed9f2bc1ec4d4e9edcc5459e558bac3ab8db82
 ---
 
-# List linkedResources - Microsoft Graph beta | Microsoft Learn
+# List linkedResources - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

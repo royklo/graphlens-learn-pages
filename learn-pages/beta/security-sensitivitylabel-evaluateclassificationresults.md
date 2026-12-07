@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-04-28T10:37:00.0000000Z
-git_commit_id: 13555d0990f463ef70c008f4f75f14611dc959f0
 ---
 
-# sensitivityLabel: evaluateClassificationResults - Microsoft Graph beta | Microsoft Learn
+# sensitivityLabel: evaluateClassificationResults - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-05-05T00:00:00.0000000Z
 updated_at: 2026-05-06T00:32:00.0000000Z
-git_commit_id: 9b023885d9f0ef83b89c007fe631ad80f8053a25
 ---
 
-# List subscriptions - Microsoft Graph beta | Microsoft Learn
+# List subscriptions - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

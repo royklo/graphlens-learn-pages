@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-08T00:00:00.0000000Z
 updated_at: 2025-11-18T20:03:00.0000000Z
-git_commit_id: ae0f8d7722883fd067e8fcda559d2cfb694fe43b
 ---
 
-# governanceResource: register (deprecated) - Microsoft Graph beta | Microsoft Learn
+# governanceResource: register (deprecated) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-08-14T00:00:00.0000000Z
 updated_at: 2026-01-21T15:54:00.0000000Z
-git_commit_id: a0e840beee710133f863d1a10495a3587094f543
 ---
 
-# teamsPolicyUserAssignment: assign - Microsoft Graph beta | Microsoft Learn
+# teamsPolicyUserAssignment: assign - Microsoft Graph beta
 
 Namespace: microsoft.graph.teamsAdministration
 

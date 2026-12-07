@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-18T00:00:00.0000000Z
 updated_at: 2026-06-20T00:34:00.0000000Z
-git_commit_id: 814fa7f6fa376ab81d3f456de4b3811d97be7659
 ---
 
-# List webinars - Microsoft Graph beta | Microsoft Learn
+# List webinars - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

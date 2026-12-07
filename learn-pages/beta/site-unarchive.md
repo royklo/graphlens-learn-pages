@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-15T00:00:00.0000000Z
 updated_at: 2025-12-22T21:47:00.0000000Z
-git_commit_id: 6fa75d5c15ed916457f1326a1b61647215e58988
 ---
 
-# site: unarchive - Microsoft Graph beta | Microsoft Learn
+# site: unarchive - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

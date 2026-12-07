@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-12T00:00:00.0000000Z
 updated_at: 2025-12-03T17:24:00.0000000Z
-git_commit_id: 6991cc9e7e4b781525f3ff899c69305f2f06a805
 ---
 
-# Create webPart - Microsoft Graph beta | Microsoft Learn
+# Create webPart - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

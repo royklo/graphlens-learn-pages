@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-04-15T00:00:00.0000000Z
 updated_at: 2026-04-28T10:37:00.0000000Z
+git_commit_id: e0301418a60df5d2b8fb6bc716c46237be11a9bd
 ---
 
-# Delete attachment - Microsoft Graph beta
+# Delete attachment - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

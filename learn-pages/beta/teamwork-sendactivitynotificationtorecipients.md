@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-12-16T00:36:00.0000000Z
-git_commit_id: a7daa0ead3ad02cf0c530066104ddecf4f6f7346
 ---
 
-# teamwork: sendActivityNotificationToRecipients - Microsoft Graph beta | Microsoft Learn
+# teamwork: sendActivityNotificationToRecipients - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

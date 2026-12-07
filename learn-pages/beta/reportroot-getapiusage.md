@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-03-10T00:00:00.0000000Z
 updated_at: 2025-04-16T18:09:00.0000000Z
-git_commit_id: c741866a4ca17d630203f6269a89c7997286c7fa
 ---
 
-# reportRoot: getApiUsage - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getApiUsage - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

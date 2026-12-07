@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-21T00:00:00.0000000Z
 updated_at: 2026-11-03T00:35:00.0000000Z
-git_commit_id: 1cb2961f010f8d6421ced4678dfa8ca9a61840e2
 ---
 
-# Get applicable catalog - Microsoft Graph beta | Microsoft Learn
+# Get applicable catalog - Microsoft Graph beta
 
 Namespace: microsoft.graph.windowsUpdates
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-31T00:00:00.0000000Z
 updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: e3541b6190a3533077f0f9b7009d17d6bfeab853
 ---
 
-# Delete includeGroup - Microsoft Graph beta | Microsoft Learn
+# Delete includeGroup - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

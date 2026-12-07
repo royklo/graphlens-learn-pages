@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-11T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
-# Create custodians - Microsoft Graph beta | Microsoft Learn
+# Create custodians - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

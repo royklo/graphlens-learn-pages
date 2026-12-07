@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-16T00:00:00.0000000Z
 updated_at: 2025-07-23T10:06:00.0000000Z
+git_commit_id: 82d0912dd8dd5a5f9a5e51d471f9c7f248f8e118
 ---
 
-# Update authenticationEventsFlow - Microsoft Graph beta
+# Update authenticationEventsFlow - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

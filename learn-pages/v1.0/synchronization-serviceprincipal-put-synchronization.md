@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-13T00:00:00.0000000Z
 updated_at: 2026-07-03T00:37:00.0000000Z
+git_commit_id: 2c24426c4f536be26be202ec7b5b4faaa9833683
 ---
 
-# Add synchronization secrets - Microsoft Graph v1.0
+# Add synchronization secrets - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

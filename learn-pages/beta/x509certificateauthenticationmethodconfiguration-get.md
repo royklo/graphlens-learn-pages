@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-07T00:00:00.0000000Z
 updated_at: 2026-10-07T00:39:00.0000000Z
-git_commit_id: c41a6eacf23dc5d894f1275e32a049b49cbac05a
 ---
 
-# Get x509CertificateAuthenticationMethodConfiguration - Microsoft Graph beta | Microsoft Learn
+# Get x509CertificateAuthenticationMethodConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

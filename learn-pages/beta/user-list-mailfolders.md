@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-10-07T06:16:00.0000000Z
-git_commit_id: c6cac05655e394ce35d8b25f540aecc5cfaf4cff
 ---
 
-# List mailFolders - Microsoft Graph beta | Microsoft Learn
+# List mailFolders - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

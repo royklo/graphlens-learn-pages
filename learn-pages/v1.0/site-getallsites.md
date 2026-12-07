@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-15T00:00:00.0000000Z
 updated_at: 2025-11-13T10:32:00.0000000Z
-git_commit_id: b22910642f2464336204104c2a6863d4b0a7b4d9
 ---
 
-# sites: getAllSites - Microsoft Graph v1.0 | Microsoft Learn
+# sites: getAllSites - Microsoft Graph v1.0
 
 List [sites](resources/site) across geographies in an organization. This API can also be used to enumerate all sites in a non-multi-geo tenant.
 

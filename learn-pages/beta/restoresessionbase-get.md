@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-10T00:00:00.0000000Z
 updated_at: 2026-09-11T21:50:00.0000000Z
-git_commit_id: dea208339008d0e86fe14f06ad027fe63324531f
 ---
 
-# Get restoreSessionBase - Microsoft Graph beta | Microsoft Learn
+# Get restoreSessionBase - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

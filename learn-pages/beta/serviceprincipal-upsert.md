@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2025-11-17T18:04:00.0000000Z
-git_commit_id: 2a2ee10de0ed85d36f2d0ed5869e0f84fc322e2a
 ---
 
-# Upsert servicePrincipal - Microsoft Graph beta | Microsoft Learn
+# Upsert servicePrincipal - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

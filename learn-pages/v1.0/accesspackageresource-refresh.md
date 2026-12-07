@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-03-24T00:00:00.0000000Z
 updated_at: 2025-05-14T02:55:00.0000000Z
+git_commit_id: 15b7ff979c0754edce630e8eb3fc38d414407b22
 ---
 
-# accessPackageResource: refresh - Microsoft Graph v1.0
+# accessPackageResource: refresh - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

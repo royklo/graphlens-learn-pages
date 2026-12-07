@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-11-02T00:00:00.0000000Z
 updated_at: 2026-11-24T00:41:00.0000000Z
+git_commit_id: 395df974bf884c7ba4a1e8780672e5b8ff68cd3e
 ---
 
-# List contents - Microsoft Graph beta
+# List contents - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.security.contentManagement
 

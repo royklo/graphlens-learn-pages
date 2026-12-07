@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-08T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 6fec901240ae4bf1a43a3ad52f9cb8b63da26d87
 ---
 
-# Create virtualEventWebinar - Microsoft Graph v1.0
+# Create virtualEventWebinar - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

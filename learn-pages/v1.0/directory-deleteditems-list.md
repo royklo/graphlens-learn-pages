@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-11-17T00:00:00.0000000Z
 updated_at: 2026-05-28T00:37:00.0000000Z
+git_commit_id: 860693a057966049ea476014e680d881700c78bd
 ---
 
-# List deletedItems (directory objects) - Microsoft Graph v1.0
+# List deletedItems (directory objects) - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

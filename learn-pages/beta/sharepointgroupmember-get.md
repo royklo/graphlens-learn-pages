@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-01-31T00:00:00.0000000Z
 updated_at: 2026-05-01T04:08:00.0000000Z
-git_commit_id: 4ab08a3d3e60e7d26d9038233d570333485c4f61
 ---
 
-# Get sharePointGroupMember - Microsoft Graph beta | Microsoft Learn
+# Get sharePointGroupMember - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

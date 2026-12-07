@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-09-13T01:21:00.0000000Z
+git_commit_id: 98ff67301e12b0aee7636364668592d90d460c96
 ---
 
-# Get a SharePoint Site - Microsoft Graph v1.0
+# Get a SharePoint Site - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-29T00:00:00.0000000Z
 updated_at: 2026-01-13T22:50:00.0000000Z
-git_commit_id: 9a54e75123a4a3c0a95e64d48d04063fa98f2c6e
 ---
 
-# List sensors - Microsoft Graph v1.0 | Microsoft Learn
+# List sensors - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

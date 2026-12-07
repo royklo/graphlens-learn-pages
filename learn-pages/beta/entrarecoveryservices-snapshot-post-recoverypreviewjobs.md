@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-03-04T00:00:00.0000000Z
 updated_at: 2026-08-15T00:32:00.0000000Z
-git_commit_id: aba19bb106a8d257fee73b8042363f16cb310e89
 ---
 
-# Create recoveryPreviewJob - Microsoft Graph beta | Microsoft Learn
+# Create recoveryPreviewJob - Microsoft Graph beta
 
 Namespace: microsoft.graph.entraRecoveryServices
 

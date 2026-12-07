@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-22T00:00:00.0000000Z
 updated_at: 2026-07-03T00:37:00.0000000Z
-git_commit_id: 2c24426c4f536be26be202ec7b5b4faaa9833683
 ---
 
-# Update synchronizationTemplate - Microsoft Graph beta | Microsoft Learn
+# Update synchronizationTemplate - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

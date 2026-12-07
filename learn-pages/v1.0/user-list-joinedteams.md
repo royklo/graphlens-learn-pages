@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-19T00:00:00.0000000Z
 updated_at: 2025-12-16T00:36:00.0000000Z
+git_commit_id: 42eb29dbcfc59677791e65e337929e61025ef780
 ---
 
-# List joinedTeams - Microsoft Graph v1.0
+# List joinedTeams - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

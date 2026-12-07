@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-10T00:00:00.0000000Z
 updated_at: 2026-08-04T00:35:00.0000000Z
-git_commit_id: b569a7ae65107607011e3ac38ab617a8698e3cfc
 ---
 
-# Get verifiedIdProfile - Microsoft Graph beta | Microsoft Learn
+# Get verifiedIdProfile - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

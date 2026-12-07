@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-05T00:00:00.0000000Z
 updated_at: 2026-10-23T00:41:00.0000000Z
-git_commit_id: ac55420c62dedb229f52ac963c7fbc629c4adcb3
 ---
 
-# Delete ring - Microsoft Graph beta | Microsoft Learn
+# Delete ring - Microsoft Graph beta
 
 Namespace: microsoft.graph.windowsUpdates
 

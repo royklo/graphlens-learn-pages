@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-14T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
-git_commit_id: 6fae85c6de0caac3f8983049f416c4cb253b3099
 ---
 
-# List dayNote - Microsoft Graph beta | Microsoft Learn
+# List dayNote - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

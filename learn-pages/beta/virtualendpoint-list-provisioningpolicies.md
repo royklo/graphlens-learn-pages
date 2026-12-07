@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-19T00:00:00.0000000Z
 updated_at: 2026-07-29T00:35:00.0000000Z
-git_commit_id: 81b33d22bd6e0c616e8aa07481b40f9c07f94e20
 ---
 
-# List provisioningPolicies - Microsoft Graph beta | Microsoft Learn
+# List provisioningPolicies - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

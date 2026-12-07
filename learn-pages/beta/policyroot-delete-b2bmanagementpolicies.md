@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-27T00:00:00.0000000Z
 updated_at: 2026-03-24T16:02:00.0000000Z
-git_commit_id: 55c203565b34a91b9db0970f4c9a7bc02e06019f
 ---
 
-# Delete b2bManagementPolicy - Microsoft Graph beta | Microsoft Learn
+# Delete b2bManagementPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

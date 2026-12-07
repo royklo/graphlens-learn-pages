@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-06-14T00:00:00.0000000Z
 updated_at: 2026-07-24T00:34:00.0000000Z
+git_commit_id: 3f4d25c122b3b63a52794aef298a4e784e2eb3f0
 ---
 
-# cloudPC: shareSnapshot - Microsoft Graph beta
+# cloudPC: shareSnapshot - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

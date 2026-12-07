@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-05-07T00:00:00.0000000Z
 updated_at: 2026-03-19T00:37:00.0000000Z
-git_commit_id: 73bf211ffd3664cf871200461c72c04c292cf3a0
 ---
 
-# Get incidentTask - Microsoft Graph beta | Microsoft Learn
+# Get incidentTask - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

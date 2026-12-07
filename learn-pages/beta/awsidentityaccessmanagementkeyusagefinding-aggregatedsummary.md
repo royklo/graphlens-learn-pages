@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-26T00:00:00.0000000Z
 updated_at: 2025-05-07T01:58:00.0000000Z
-git_commit_id: 1f5035a8efda199e4b26780d5cfbe3c1462d403d
 ---
 
-# awsIdentityAccessManagementKeyUsageFinding: aggregatedSummary - Microsoft Graph beta | Microsoft Learn
+# awsIdentityAccessManagementKeyUsageFinding: aggregatedSummary - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

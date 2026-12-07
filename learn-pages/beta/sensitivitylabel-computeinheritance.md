@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-04-21T00:00:00.0000000Z
 updated_at: 2026-04-07T00:44:00.0000000Z
-git_commit_id: 657b32758221bbeed4a962e055593d8099399fb9
 ---
 
-# sensitivityLabel: computeInheritance - Microsoft Graph beta | Microsoft Learn
+# sensitivityLabel: computeInheritance - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

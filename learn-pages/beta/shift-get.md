@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
 ---
 
-# Get shift - Microsoft Graph beta | Microsoft Learn
+# Get shift - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -81,7 +79,22 @@ The following example shows the response.
 HTTP/1.1 200 OK
 Content-type: application/json
 
-{"id": "SHFT_ca485cdd-a42c-4b93-9e6a-6fa54fd45fe1","createdDateTime": "2019-06-06T20:15:38.9Z","lastModifiedDateTime": "2019-11-18T01:12:08.318Z","schedulingGroupId": "TAG_d18fd675-3ac8-41b2-8038-d17fdac8b0d3","userId": "a7b0c8c4-3f5c-492f-ab13-40f0e0f0ffa8","draftShift": null,"lastModifiedBy": {	"application": null,	"device": null,	"conversation": null,	"user": {		"id": "1c717a55-febd-4850-b5f6-101f3a29972c",		"displayName": "Sumanth Lingom"	}}
+{
+	"id": "SHFT_ca485cdd-a42c-4b93-9e6a-6fa54fd45fe1",
+	"createdDateTime": "2019-06-06T20:15:38.9Z",
+	"lastModifiedDateTime": "2019-11-18T01:12:08.318Z",
+	"schedulingGroupId": "TAG_d18fd675-3ac8-41b2-8038-d17fdac8b0d3",
+	"userId": "a7b0c8c4-3f5c-492f-ab13-40f0e0f0ffa8",
+	"draftShift": null,
+	"lastModifiedBy": {
+		"application": null,
+		"device": null,
+		"conversation": null,
+		"user": {
+			"id": "1c717a55-febd-4850-b5f6-101f3a29972c",
+			"displayName": "Sumanth Lingom"
+		}
+	}
 }
 ```
 

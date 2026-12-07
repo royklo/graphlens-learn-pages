@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-27T15:54:00.0000000Z
+git_commit_id: 9598b2270586b035db801cc85f47ccc08bccb0f9
 ---
 
-# chatMessage: setReaction - Microsoft Graph v1.0
+# chatMessage: setReaction - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

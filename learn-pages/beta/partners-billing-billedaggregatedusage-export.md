@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-09-02T00:00:00.0000000Z
 updated_at: 2026-10-30T00:40:00.0000000Z
+git_commit_id: 0302b571753f6dba74c6bdfe4918c447f8519bb8
 ---
 
-# billedAggregatedUsage: export - Microsoft Graph beta
+# billedAggregatedUsage: export - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.partners.billing
 

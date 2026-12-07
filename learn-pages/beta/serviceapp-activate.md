@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-26T00:00:00.0000000Z
 updated_at: 2026-05-28T00:37:00.0000000Z
-git_commit_id: 2bd6731068fd997b010d3c8749a69b4f8b978ad7
 ---
 
-# serviceApp: activate - Microsoft Graph beta | Microsoft Learn
+# serviceApp: activate - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

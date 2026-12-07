@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-29T00:00:00.0000000Z
 updated_at: 2026-04-10T00:35:00.0000000Z
-git_commit_id: a7e46f93f6c110d9f0867a67bf92337084fda3f3
 ---
 
-# Get deleted fileStorageContainer - Microsoft Graph beta | Microsoft Learn
+# Get deleted fileStorageContainer - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-06T00:00:00.0000000Z
 updated_at: 2026-06-06T00:39:00.0000000Z
+git_commit_id: 079340ab74ca3ef01af41b529b67f9840cfdf402
 ---
 
-# TableColumnCollection: add - Microsoft Graph v1.0
+# TableColumnCollection: add - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-10T00:00:00.0000000Z
 updated_at: 2026-10-03T00:46:00.0000000Z
-git_commit_id: fbe7ee229c390fedd2a2a1245b40b21221796c71
 ---
 
-# Delete workPlanOccurrence - Microsoft Graph beta | Microsoft Learn
+# Delete workPlanOccurrence - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

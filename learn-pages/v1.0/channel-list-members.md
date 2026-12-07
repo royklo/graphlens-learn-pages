@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-07-31T23:51:00.0000000Z
+git_commit_id: 02c9d3829a38ffe94a7f962248f4212044ab8631
 ---
 
-# List members of a channel - Microsoft Graph v1.0
+# List members of a channel - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

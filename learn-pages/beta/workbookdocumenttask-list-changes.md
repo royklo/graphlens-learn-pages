@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: caeacc8056b7fbd6dcd23ae52269497e7d70ef02
 ---
 
-# List workbookDocumentTaskChanges - Microsoft Graph beta | Microsoft Learn
+# List workbookDocumentTaskChanges - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-28T00:00:00.0000000Z
 updated_at: 2026-04-10T01:40:00.0000000Z
-git_commit_id: 83a884d94e87efdfab940da10d6ce8dc128336e6
 ---
 
-# Create custodian userSource - Microsoft Graph v1.0 | Microsoft Learn
+# Create custodian userSource - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.security
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-12-04T00:00:00.0000000Z
 updated_at: 2025-12-04T11:53:00.0000000Z
+git_commit_id: 08b242e8a85a03db4c4d1f41564cfc81632d5cd1
 ---
 
-# Delete federatedIdentityCredential - Microsoft Graph v1.0
+# Delete federatedIdentityCredential - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

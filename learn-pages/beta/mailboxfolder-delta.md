@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-06T00:00:00.0000000Z
 updated_at: 2026-10-08T00:36:00.0000000Z
-git_commit_id: debac01cf179dbf02b55e7647610319e880f47cf
 ---
 
-# mailboxFolder: delta - Microsoft Graph beta | Microsoft Learn
+# mailboxFolder: delta - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

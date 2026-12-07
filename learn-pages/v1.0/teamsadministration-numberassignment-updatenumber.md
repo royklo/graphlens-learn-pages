@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-07-23T00:00:00.0000000Z
 updated_at: 2026-12-01T00:42:00.0000000Z
-git_commit_id: 005ccc256c42735ef42b0f46ede6ae9d04728a22
 ---
 
-# numberAssignment: updateNumber - Microsoft Graph v1.0 | Microsoft Learn
+# numberAssignment: updateNumber - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.teamsAdministration
 

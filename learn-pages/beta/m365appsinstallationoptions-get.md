@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-19T00:00:00.0000000Z
 updated_at: 2026-05-14T23:58:00.0000000Z
-git_commit_id: 4edac1f62710eb01fbecbc6760ce8eb5b4dd0263
 ---
 
-# Get m365AppsInstallationOptions - Microsoft Graph beta | Microsoft Learn
+# Get m365AppsInstallationOptions - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

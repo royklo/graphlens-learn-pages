@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: 66e462da41608717e34ea1d9f9dea75e01f0e837
 ---
 
-# Create openShiftChangeRequest - Microsoft Graph beta | Microsoft Learn
+# Create openShiftChangeRequest - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

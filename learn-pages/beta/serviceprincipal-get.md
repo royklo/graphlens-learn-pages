@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-01T00:00:00.0000000Z
 updated_at: 2026-11-07T00:45:00.0000000Z
-git_commit_id: 97ce424521daf030cd5c2d42432c3601ac1d350e
 ---
 
-# Get servicePrincipal - Microsoft Graph beta | Microsoft Learn
+# Get servicePrincipal - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -201,7 +199,7 @@ Content-type: application/json
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read all class assignments without grades for all users without a signed-in user.",
+            "description": "Allows the app to read all class assignments without grades for all users without a signed-in user.",
             "displayName": "Read all class assignments without grades",
             "id": "6e0a958b-b7fc-4348-b7c4-a6ab9fd3dd0e",
             "isEnabled": true,

@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-05-21T00:47:00.0000000Z
+git_commit_id: a26178e7ffd01ab19e005e14374140e465b5d399
 ---
 
-# Get categoryTemplate - Microsoft Graph v1.0
+# Get categoryTemplate - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph.security
 

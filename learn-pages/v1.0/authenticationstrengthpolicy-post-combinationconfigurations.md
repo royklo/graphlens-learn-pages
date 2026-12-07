@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-06-25T00:00:00.0000000Z
 updated_at: 2026-02-24T00:29:00.0000000Z
+git_commit_id: e4dfd0910583982a429fe1aebccc4324d6a42eef
 ---
 
-# Create authenticationCombinationConfiguration - Microsoft Graph v1.0
+# Create authenticationCombinationConfiguration - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-11-17T00:48:00.0000000Z
+git_commit_id: 9aed1470e89cb5345e9f29edb08d0d6b7112efb3
 ---
 
-# reports: getGroupArchivedPrintJobs - Microsoft Graph v1.0
+# reports: getGroupArchivedPrintJobs - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-09-06T00:00:00.0000000Z
 updated_at: 2026-11-10T23:40:00.0000000Z
-git_commit_id: 63ee6155ea0513c814081f2ba1d1f35f66a59046
 ---
 
-# List slaPolicies - Microsoft Graph beta | Microsoft Learn
+# List slaPolicies - Microsoft Graph beta
 
 Namespace: microsoft.graph.security.caseManagement
 

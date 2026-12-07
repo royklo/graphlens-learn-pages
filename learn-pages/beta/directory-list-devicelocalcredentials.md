@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-25T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: d6999244015e9dfff4a93ed3c04a3030ce784740
 ---
 
-# List deviceLocalCredentialInfo - Microsoft Graph beta | Microsoft Learn
+# List deviceLocalCredentialInfo - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-20T00:00:00.0000000Z
 updated_at: 2026-11-10T23:40:00.0000000Z
-git_commit_id: 63ee6155ea0513c814081f2ba1d1f35f66a59046
 ---
 
-# List statuses - Microsoft Graph beta | Microsoft Learn
+# List statuses - Microsoft Graph beta
 
 Namespace: microsoft.graph.security.caseManagement
 

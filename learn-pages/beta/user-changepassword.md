@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-16T00:00:00.0000000Z
 updated_at: 2025-07-30T00:58:00.0000000Z
-git_commit_id: cf4504b5f1a10526b817f29d2467a898d7fba35a
 ---
 
-# user: changePassword - Microsoft Graph beta | Microsoft Learn
+# user: changePassword - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

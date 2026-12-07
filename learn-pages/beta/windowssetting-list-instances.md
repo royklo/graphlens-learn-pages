@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-19T00:00:00.0000000Z
 updated_at: 2026-06-06T00:39:00.0000000Z
-git_commit_id: 079340ab74ca3ef01af41b529b67f9840cfdf402
 ---
 
-# List instances - Microsoft Graph beta | Microsoft Learn
+# List instances - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

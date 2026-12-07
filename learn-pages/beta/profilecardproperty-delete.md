@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-19T00:00:00.0000000Z
 updated_at: 2025-07-28T19:25:00.0000000Z
-git_commit_id: a7f3f2d7848a379c55f4e287aa0c276874cd39e5
 ---
 
-# Delete profileCardProperty - Microsoft Graph beta | Microsoft Learn
+# Delete profileCardProperty - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

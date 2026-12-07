@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-08-18T10:45:00.0000000Z
-git_commit_id: 69d7d1ed1974bf4476ac054a14ea724cae24f32a
 ---
 
-# message: markAsNotJunk (deprecated) - Microsoft Graph beta | Microsoft Learn
+# message: markAsNotJunk (deprecated) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

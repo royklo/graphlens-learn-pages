@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-05-20T00:00:00.0000000Z
 updated_at: 2025-11-17T18:04:00.0000000Z
-git_commit_id: 28ad1448d4759873ccd00c31068cd61252f0138d
 ---
 
-# Create serviceprincipal - Microsoft Graph beta | Microsoft Learn
+# Create serviceprincipal - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

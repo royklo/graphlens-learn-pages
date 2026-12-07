@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-11T00:00:00.0000000Z
 updated_at: 2026-05-14T23:58:00.0000000Z
-git_commit_id: f50d416edb5a3d021c3bb3b33e39e2c5b02a6395
 ---
 
-# ediscoveryReviewSet: export - Microsoft Graph beta | Microsoft Learn
+# ediscoveryReviewSet: export - Microsoft Graph beta
 
 Namespace: microsoft.graph.security
 

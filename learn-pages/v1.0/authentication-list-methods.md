@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-13T00:00:00.0000000Z
 updated_at: 2026-11-17T00:48:00.0000000Z
-git_commit_id: da6d6e79cc7f51ae1f92d709059e85878904c9ff
 ---
 
-# List methods - Microsoft Graph v1.0 | Microsoft Learn
+# List methods - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

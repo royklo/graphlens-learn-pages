@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-05-29T00:00:00.0000000Z
 updated_at: 2026-04-13T23:28:00.0000000Z
+git_commit_id: 2f55843a823b25417c39e38a81974273b486f3ea
 ---
 
-# List chats - Microsoft Graph v1.0
+# List chats - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-02-06T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
+git_commit_id: a81664fb6be9cc5ccb05ce99484ca6afd9911475
 ---
 
-# tenantProtectionScopeContainer: compute - Microsoft Graph v1.0
+# tenantProtectionScopeContainer: compute - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

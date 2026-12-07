@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-16T00:00:00.0000000Z
 updated_at: 2025-12-16T00:36:00.0000000Z
-git_commit_id: 64f3c03af08992ee81550cfb936efa3a270fadaa
 ---
 
-# List joinedTeams - Microsoft Graph beta | Microsoft Learn
+# List joinedTeams - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

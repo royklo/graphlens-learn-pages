@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-06-20T00:34:00.0000000Z
-git_commit_id: 615355a6f4c4886be44a5ed10480740fe3ff4455
 ---
 
-# Create roleEligibilityScheduleRequests - Microsoft Graph beta | Microsoft Learn
+# Create roleEligibilityScheduleRequests - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

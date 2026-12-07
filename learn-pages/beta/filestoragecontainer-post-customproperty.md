@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-12T00:00:00.0000000Z
 updated_at: 2026-09-29T01:37:00.0000000Z
-git_commit_id: b856d7e93d32f42cf81289d801874c14b22ed089
 ---
 
-# Add custom properties to a fileStorageContainer - Microsoft Graph beta | Microsoft Learn
+# Add custom properties to a fileStorageContainer - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

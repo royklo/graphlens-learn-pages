@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-05-10T00:00:00.0000000Z
 updated_at: 2026-05-14T00:20:00.0000000Z
+git_commit_id: ebcc90c614c965aed201b7442bf7cc9bec8571cf
 ---
 
-# Update chart - Microsoft Graph v1.0
+# Update chart - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

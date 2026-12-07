@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-03-10T23:02:00.0000000Z
+git_commit_id: e1eecfcfba73deada5046596c18a0886a9556598
 ---
 
-# Update mobileAppTroubleshootingEvent - Microsoft Graph beta
+# Update mobileAppTroubleshootingEvent - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

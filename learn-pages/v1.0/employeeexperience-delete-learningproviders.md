@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2024-11-21T04:12:00.0000000Z
+git_commit_id: 779effa8b80144c1e867acdfc87ac85d234c41e7
 ---
 
-# Delete learningProvider - Microsoft Graph v1.0
+# Delete learningProvider - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

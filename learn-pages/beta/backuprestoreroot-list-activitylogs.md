@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-12T00:00:00.0000000Z
 updated_at: 2026-10-16T00:45:00.0000000Z
-git_commit_id: f1a411a23cc2be9c720c1af2750e3043291e2852
 ---
 
-# List activityLogs - Microsoft Graph beta | Microsoft Learn
+# List activityLogs - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

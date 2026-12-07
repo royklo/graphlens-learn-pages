@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-08-25T00:00:00.0000000Z
 updated_at: 2026-11-21T00:41:00.0000000Z
+git_commit_id: 183ce6867c9a0193c5000c1a53d2e544815cf002
 ---
 
-# connectivity: getWebCategoryByUrl - Microsoft Graph beta
+# connectivity: getWebCategoryByUrl - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.networkaccess
 

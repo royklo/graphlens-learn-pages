@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-04-01T00:00:00.0000000Z
 updated_at: 2026-07-01T00:38:00.0000000Z
-git_commit_id: a8a19854e5872945f1385fd288c1b1b8f6d17087
 ---
 
-# customDataProvidedResourceUploadSession: uploadFile - Microsoft Graph beta | Microsoft Learn
+# customDataProvidedResourceUploadSession: uploadFile - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

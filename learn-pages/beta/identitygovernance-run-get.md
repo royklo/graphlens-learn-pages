@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-02-06T20:02:00.0000000Z
+git_commit_id: 3e46064b965650a60a7ee664b258c55234d5f1f9
 ---
 
-# Get run - Microsoft Graph beta
+# Get run - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.identityGovernance
 

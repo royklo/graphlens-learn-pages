@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-26T00:00:00.0000000Z
 updated_at: 2026-05-11T23:47:00.0000000Z
-git_commit_id: 53adb336f94c204292156c8ea2b7114e1663b550
 ---
 
-# Update printConnector - Microsoft Graph beta | Microsoft Learn
+# Update printConnector - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

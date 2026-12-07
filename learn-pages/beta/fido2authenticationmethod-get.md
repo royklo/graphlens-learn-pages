@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-10-15T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: b07bc4d343f8f3fba20bd783b7e020ae1414cacc
 ---
 
-# Get fido2AuthenticationMethod - Microsoft Graph beta | Microsoft Learn
+# Get fido2AuthenticationMethod - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

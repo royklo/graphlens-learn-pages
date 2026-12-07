@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-17T00:00:00.0000000Z
 updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
 ---
 
-# outlookTaskFolder: permanentDelete - Microsoft Graph beta | Microsoft Learn
+# outlookTaskFolder: permanentDelete - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

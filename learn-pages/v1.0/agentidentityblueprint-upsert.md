@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-02-26T00:00:00.0000000Z
 updated_at: 2026-03-14T00:49:00.0000000Z
+git_commit_id: a9e3802621154f02e15dc9f92eb087ae1c9be27c
 ---
 
-# Upsert agentIdentityBlueprint - Microsoft Graph v1.0
+# Upsert agentIdentityBlueprint - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

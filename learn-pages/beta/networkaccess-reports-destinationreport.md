@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-03-25T18:45:00.0000000Z
+git_commit_id: 7c59bd31ac5e2c097f080a85664a74ccc5173173
 ---
 
-# reports: destinationReport - Microsoft Graph beta
+# reports: destinationReport - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph.networkaccess
 

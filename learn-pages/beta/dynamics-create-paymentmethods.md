@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: c4b78de87f69198738c633e3d547069f09bf9cab
 ---
 
-# Create paymentMethods - Microsoft Graph beta | Microsoft Learn
+# Create paymentMethods - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-11-19T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
+git_commit_id: ace28590d96809db6965fcc621975b09e5778a74
 ---
 
-# Get entitlementManagementSettings - Microsoft Graph beta
+# Get entitlementManagementSettings - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

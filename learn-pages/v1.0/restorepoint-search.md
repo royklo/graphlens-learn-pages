@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-09-30T00:00:00.0000000Z
 updated_at: 2026-10-28T00:48:00.0000000Z
+git_commit_id: b9941239d498cda2c3339737a475772d648bdc95
 ---
 
-# restorePoint: search - Microsoft Graph v1.0
+# restorePoint: search - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

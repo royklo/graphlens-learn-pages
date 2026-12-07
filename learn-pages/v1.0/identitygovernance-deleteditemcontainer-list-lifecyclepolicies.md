@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-11-02T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
+git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
-# List deleted lifecyclePolicies - Microsoft Graph v1.0
+# List deleted lifecyclePolicies - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph.identityGovernance
 

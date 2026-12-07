@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
-git_commit_id: a86d22d73811ca4895583354f57781afbfe23ee2
 ---
 
-# swapShiftsChangeRequest: approve - Microsoft Graph beta | Microsoft Learn
+# swapShiftsChangeRequest: approve - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-11-08T00:36:00.0000000Z
-git_commit_id: c5bdea5b2d849451be9b260f1f9bbf3d27997198
 ---
 
-# Create teamworkTag - Microsoft Graph beta | Microsoft Learn
+# Create teamworkTag - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -69,7 +67,13 @@ Content-Type: application/json
 
 {
   "displayName": "Finance",
-  "members":[{	"userId":"92f6952f-61ca-4a94-8910-508a240bc167"},{	"userId":"085d800c-b86b-4bfc-a857-9371ad1caf29"}
+  "members":[
+	{
+		"userId":"92f6952f-61ca-4a94-8910-508a240bc167"
+	},
+	{
+		"userId":"085d800c-b86b-4bfc-a857-9371ad1caf29"
+	}
   ]
 }
 ```

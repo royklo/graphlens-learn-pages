@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-03-17T00:37:00.0000000Z
-git_commit_id: 8b52aa93c9c8d9618282f2219f9d0220adfbc038
 ---
 
-# Create officeSuiteApp - Microsoft Graph beta | Microsoft Learn
+# Create officeSuiteApp - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

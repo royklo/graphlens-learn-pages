@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-10-07T00:50:00.0000000Z
-git_commit_id: 34a47d9e5b9c9a766aa9ddeb21e16e304af42fa0
 ---
 
-# reportRoot: getSharePointActivityPages - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getSharePointActivityPages - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

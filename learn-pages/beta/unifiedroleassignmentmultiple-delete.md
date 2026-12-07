@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-08-20T01:15:00.0000000Z
-git_commit_id: 396a80c37ad843a3c75069ccfc2e812c404ec58e
 ---
 
-# Delete unifiedRoleAssignmentMultiple - Microsoft Graph beta | Microsoft Learn
+# Delete unifiedRoleAssignmentMultiple - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

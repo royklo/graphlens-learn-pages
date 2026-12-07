@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-06-05T00:00:00.0000000Z
 updated_at: 2026-10-22T00:39:00.0000000Z
+git_commit_id: 1a41fe1d73e794ae4221c2a7293795d70f0674b3
 ---
 
-# Get recoveryJob - Microsoft Graph v1.0
+# Get recoveryJob - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph.entraRecoveryServices
 

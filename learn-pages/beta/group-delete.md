@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-30T00:00:00.0000000Z
 updated_at: 2025-11-12T10:44:00.0000000Z
-git_commit_id: 370a726ead116c29c4d3e0e0bd484fd260d28bed
 ---
 
-# Delete group - Microsoft Graph API - Microsoft Graph beta | Microsoft Learn
+# Delete group - Microsoft Graph API - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

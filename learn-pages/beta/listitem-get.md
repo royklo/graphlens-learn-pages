@@ -1,10 +1,8 @@
 ---
-ms.date: 2017-09-11T00:00:00.0000000Z
 updated_at: 2026-05-11T23:47:00.0000000Z
-git_commit_id: 53adb336f94c204292156c8ea2b7114e1663b550
 ---
 
-# Get an entry from a SharePoint list - Microsoft Graph beta | Microsoft Learn
+# Get an entry from a SharePoint list - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

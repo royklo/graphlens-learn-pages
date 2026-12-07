@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-05-02T00:00:00.0000000Z
 updated_at: 2026-03-31T00:45:00.0000000Z
-git_commit_id: ecdf7e475616457df0bdff94a1ee951ffd1c61b9
 ---
 
-# Get profilePropertySetting - Microsoft Graph beta | Microsoft Learn
+# Get profilePropertySetting - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-26T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: 5d78a36767f6dbd8821f719f69d8d35e68e38dd8
 ---
 
-# Remove homeRealmDiscoveryPolicy - Microsoft Graph beta | Microsoft Learn
+# Remove homeRealmDiscoveryPolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

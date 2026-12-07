@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-07-26T00:00:00.0000000Z
 updated_at: 2026-02-16T23:37:00.0000000Z
+git_commit_id: fffd62cb0a53cb90d888e4af7ef1be9cf515209a
 ---
 
-# Get unifiedRoleAssignment - Microsoft Graph v1.0
+# Get unifiedRoleAssignment - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

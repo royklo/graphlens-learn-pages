@@ -1,8 +1,10 @@
 ---
+ms.date: 2025-04-30T00:00:00.0000000Z
 updated_at: 2026-03-31T00:45:00.0000000Z
+git_commit_id: ecdf7e475616457df0bdff94a1ee951ffd1c61b9
 ---
 
-# Create profileSource - Microsoft Graph beta
+# Create profileSource - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

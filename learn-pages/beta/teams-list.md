@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-01-03T00:39:00.0000000Z
-git_commit_id: fd84c0e8eceaf339fdcc1d435ca2263e15d20ecf
 ---
 
-# List teams - Microsoft Graph beta | Microsoft Learn
+# List teams - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

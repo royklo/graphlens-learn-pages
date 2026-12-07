@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-12-01T00:42:00.0000000Z
+git_commit_id: 16968f63e6301ad814fd8d9e8088f886977dbc5e
 ---
 
-# Update educationclass properties - Microsoft Graph beta
+# Update educationclass properties - Microsoft Graph beta | Microsoft Learn
 
 Namespace: microsoft.graph
 

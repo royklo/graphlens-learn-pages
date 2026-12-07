@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-10-24T00:35:00.0000000Z
-git_commit_id: ff88df7aa0f731a6c2e1a41e4971fb5095165be9
 ---
 
-# Update unifiedRoleManagementPolicyRule - Microsoft Graph beta | Microsoft Learn
+# Update unifiedRoleManagementPolicyRule - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,8 +1,10 @@
 ---
+ms.date: 2026-03-18T00:00:00.0000000Z
 updated_at: 2026-05-19T23:46:00.0000000Z
+git_commit_id: a5c8b1210f68b245c1fd9ced67706a9de173edca
 ---
 
-# chat: startMigration - Microsoft Graph v1.0
+# chat: startMigration - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

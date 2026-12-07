@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-10-23T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: 81b79579bd87e71ba1d8916f9f5d0550af5c7400
 ---
 
-# Permanently delete resourcePolicyAssignment - Microsoft Graph beta | Microsoft Learn
+# Permanently delete resourcePolicyAssignment - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

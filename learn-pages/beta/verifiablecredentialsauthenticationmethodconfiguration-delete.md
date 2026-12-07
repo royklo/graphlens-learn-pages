@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-10T00:00:00.0000000Z
 updated_at: 2025-11-18T16:57:00.0000000Z
-git_commit_id: 109e4e55f9e855140de4c298a7c45f5d85517795
 ---
 
-# Delete verifiableCredentialsAuthenticationMethodConfiguration - Microsoft Graph beta | Microsoft Learn
+# Delete verifiableCredentialsAuthenticationMethodConfiguration - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

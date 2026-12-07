@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-10T00:00:00.0000000Z
 updated_at: 2026-11-19T00:47:00.0000000Z
-git_commit_id: b1b8835b68ead47e797b61c26b658fc4b706a439
 ---
 
-# Create sharePointRestoreSession - Microsoft Graph beta | Microsoft Learn
+# Create sharePointRestoreSession - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
