@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-12T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
-git_commit_id: 896e7f9e65c6ce6dd96d3ca7c9ebe9a01fea169f
 ---
 
-# Get callRecord - Microsoft Graph v1.0 | Microsoft Learn
+# Get callRecord - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.callRecords
 

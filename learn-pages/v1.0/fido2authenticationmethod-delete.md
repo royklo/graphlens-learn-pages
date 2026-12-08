@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-07-28T00:00:00.0000000Z
 updated_at: 2025-07-31T23:51:00.0000000Z
-git_commit_id: 4b0e3c1d7311e3a02bf465c57c509dec9ba0c2f7
 ---
 
-# Delete fido2AuthenticationMethod - Microsoft Graph v1.0 | Microsoft Learn
+# Delete fido2AuthenticationMethod - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2017-09-10T00:00:00.0000000Z
 updated_at: 2026-05-06T00:32:00.0000000Z
-git_commit_id: 6ce30b222f4d381cfa9e7d3cf6cea4429ef0de78
 ---
 
-# Get SharePoint site by path - Microsoft Graph beta | Microsoft Learn
+# Get SharePoint site by path - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

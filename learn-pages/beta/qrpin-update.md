@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-03-04T00:00:00.0000000Z
 updated_at: 2026-12-03T00:49:00.0000000Z
-git_commit_id: d45c25cf1de9620de225ded064cb1930e0132239
 ---
 
-# Update qrPin - Microsoft Graph beta | Microsoft Learn
+# Update qrPin - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

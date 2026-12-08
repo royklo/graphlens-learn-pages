@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-04-07T22:18:00.0000000Z
-git_commit_id: 9457d214a76a937894f10214bc7813882bbde483
 ---
 
-# Get directoryObject - Microsoft Graph v1.0 | Microsoft Learn
+# Get directoryObject - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

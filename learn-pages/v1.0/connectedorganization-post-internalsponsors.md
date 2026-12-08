@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
-git_commit_id: ace28590d96809db6965fcc621975b09e5778a74
 ---
 
-# Add internalSponsors - Microsoft Graph v1.0 | Microsoft Learn
+# Add internalSponsors - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-07-31T00:00:00.0000000Z
 updated_at: 2026-05-27T00:38:00.0000000Z
-git_commit_id: 745c4efee1619eb3f30147ceb327001da4433c6b
 ---
 
-# Get platformCredentialAuthenticationMethod - Microsoft Graph beta | Microsoft Learn
+# Get platformCredentialAuthenticationMethod - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

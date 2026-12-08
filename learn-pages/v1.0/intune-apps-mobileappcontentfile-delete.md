@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2025-10-11T00:32:00.0000000Z
-git_commit_id: e345b7affa31798542828393bc40023465af9069
 ---
 
-# Delete mobileAppContentFile - Microsoft Graph v1.0 | Microsoft Learn
+# Delete mobileAppContentFile - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

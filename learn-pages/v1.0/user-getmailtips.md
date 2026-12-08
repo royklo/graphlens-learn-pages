@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-05-19T00:43:00.0000000Z
-git_commit_id: f9adaa163d2a616d8ce45266eda1b098ed1eabc9
 ---
 
-# user: getMailTips - Microsoft Graph v1.0 | Microsoft Learn
+# user: getMailTips - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

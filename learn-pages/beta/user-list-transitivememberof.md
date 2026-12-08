@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-22T00:00:00.0000000Z
 updated_at: 2025-08-05T02:51:00.0000000Z
-git_commit_id: 2ffbdb6b81303a3e036e8d396d2ebe8a91720b61
 ---
 
-# List a user's memberships (direct and transitive) - Microsoft Graph beta | Microsoft Learn
+# List a user's memberships (direct and transitive) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

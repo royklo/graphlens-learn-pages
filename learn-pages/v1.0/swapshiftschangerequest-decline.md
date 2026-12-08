@@ -1,8 +1,10 @@
 ---
+ms.date: 2024-09-18T00:00:00.0000000Z
 updated_at: 2025-06-26T03:30:00.0000000Z
+git_commit_id: 0647f6eaa17c6bab1f6638e136a32e70c2135ce0
 ---
 
-# swapShiftsChangeRequest: decline - Microsoft Graph v1.0
+# swapShiftsChangeRequest: decline - Microsoft Graph v1.0 | Microsoft Learn
 
 Namespace: microsoft.graph
 

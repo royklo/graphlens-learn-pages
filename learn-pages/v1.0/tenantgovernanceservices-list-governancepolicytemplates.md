@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-08-13T00:00:00.0000000Z
 updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: 70e42995c9d061fcde61d34397f0a02e0d5dd234
 ---
 
-# List governancePolicyTemplates - Microsoft Graph v1.0 | Microsoft Learn
+# List governancePolicyTemplates - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

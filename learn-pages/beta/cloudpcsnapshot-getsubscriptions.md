@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-05-12T23:36:00.0000000Z
-git_commit_id: 52fb07ddd31235d674ba39d3edd2a2dd0f4dde8c
 ---
 
-# cloudPCSnapshot: getSubscriptions - Microsoft Graph beta | Microsoft Learn
+# cloudPCSnapshot: getSubscriptions - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

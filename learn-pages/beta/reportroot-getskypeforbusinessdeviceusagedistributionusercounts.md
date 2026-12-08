@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: 648a49a1322ae8758cd1944b5ae09ed7e3a67140
 ---
 
-# reportRoot: getSkypeForBusinessDeviceUsageDistributionUserCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getSkypeForBusinessDeviceUsageDistributionUserCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

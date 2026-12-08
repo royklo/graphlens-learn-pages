@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-10-07T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: a3819bbf667f9c4588f7c8b5c587eae1cf3ff1bd
 ---
 
-# Get unifiedRoleDefinition - Microsoft Graph v1.0 | Microsoft Learn
+# Get unifiedRoleDefinition - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

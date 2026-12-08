@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-02T00:00:00.0000000Z
 updated_at: 2026-06-29T10:07:00.0000000Z
-git_commit_id: 9dc90379a0013cb2988e0477e80e6df3f125a153
 ---
 
-# List transcripts - Microsoft Graph v1.0 | Microsoft Learn
+# List transcripts - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

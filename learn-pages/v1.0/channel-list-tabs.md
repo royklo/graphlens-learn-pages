@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-09-16T00:00:00.0000000Z
 updated_at: 2025-12-29T21:32:00.0000000Z
-git_commit_id: ef95c588235738ee2e3e57aba89aeb4e8754f497
 ---
 
-# List tabs in channel - Microsoft Graph v1.0 | Microsoft Learn
+# List tabs in channel - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

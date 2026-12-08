@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-21T00:00:00.0000000Z
 updated_at: 2025-07-28T19:25:00.0000000Z
-git_commit_id: d143304d021a7721a005da63fc509d20e1f156a8
 ---
 
-# RangeSort: apply - Microsoft Graph v1.0 | Microsoft Learn
+# RangeSort: apply - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

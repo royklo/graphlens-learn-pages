@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: 9630aa7845c35948c9f8ada2fb86ef95fb56de6a
 ---
 
-# reportRoot: getTeamsTeamActivityDetail - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getTeamsTeamActivityDetail - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

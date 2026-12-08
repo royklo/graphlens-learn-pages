@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-04-21T00:00:00.0000000Z
 updated_at: 2026-03-05T03:29:00.0000000Z
-git_commit_id: 4811e8a2c8d897c5c45f5b0cfc8abbb2d0227a83
 ---
 
-# Get usageRightsIncluded - Microsoft Graph beta | Microsoft Learn
+# Get usageRightsIncluded - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

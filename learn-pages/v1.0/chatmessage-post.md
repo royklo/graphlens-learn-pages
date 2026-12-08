@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-23T00:00:00.0000000Z
 updated_at: 2026-05-19T23:46:00.0000000Z
-git_commit_id: a5c8b1210f68b245c1fd9ced67706a9de173edca
 ---
 
-# Send chatMessage in a channel or a chat - Microsoft Graph v1.0 | Microsoft Learn
+# Send chatMessage in a channel or a chat - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -570,7 +568,8 @@ The following example shows a request.
 POST https://graph.microsoft.com/v1.0/chats/19:2da4c29f6d7041eca70b638b43d45437@thread.v2/messages
 Content-type: application/json
 
-{"body": {
+{
+	"body": {
         "contentType": "html",
         "content": "<img height=\"297\" src=\"../hostedContents/1/$value\" width=\"297\">"
     },

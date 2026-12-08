@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
-git_commit_id: 4dafcb453d62cd1d22ca252693c667f0b0e1f69c
 ---
 
-# Delete taxAreas - Microsoft Graph beta | Microsoft Learn
+# Delete taxAreas - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

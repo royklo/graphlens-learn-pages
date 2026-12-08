@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-02T00:00:00.0000000Z
 updated_at: 2026-04-10T00:35:00.0000000Z
-git_commit_id: 49d42f58f2a1f55c7eb6a73c0cd5c610cb095bd9
 ---
 
-# Get applicationTemplate - Microsoft Graph beta | Microsoft Learn
+# Get applicationTemplate - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

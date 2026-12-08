@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-11T00:00:00.0000000Z
 updated_at: 2025-09-17T00:52:00.0000000Z
-git_commit_id: b9a10baf12bf9ad45bf4464fd1e50fb2962e3fdd
 ---
 
-# Get engagementAsyncOperation - Microsoft Graph beta | Microsoft Learn
+# Get engagementAsyncOperation - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

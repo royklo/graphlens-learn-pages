@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-07T00:00:00.0000000Z
 updated_at: 2026-08-03T15:31:00.0000000Z
-git_commit_id: 8c35c6f6a5f28b95d654ade1c3f5af8dbfee2b3b
 ---
 
-# Update Microsoft 365 capability for default policy - Microsoft Graph beta | Microsoft Learn
+# Update Microsoft 365 capability for default policy - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

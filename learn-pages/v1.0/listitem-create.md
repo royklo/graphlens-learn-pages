@@ -1,10 +1,8 @@
 ---
-ms.date: 2017-09-11T00:00:00.0000000Z
 updated_at: 2026-07-09T00:34:00.0000000Z
-git_commit_id: db29420096084592c1930f1e8e53b2a49edcfa62
 ---
 
-# Create a new entry in a SharePoint list - Microsoft Graph v1.0 | Microsoft Learn
+# Create a new entry in a SharePoint list - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: e3708fb4555e24bfa8a61ae33c61f57ef033f8fe
 ---
 
-# reportRoot: getTeamsDeviceUsageUserCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getTeamsDeviceUsageUserCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

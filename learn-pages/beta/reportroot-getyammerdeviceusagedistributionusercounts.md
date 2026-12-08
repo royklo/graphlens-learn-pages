@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: 8166dd1c4f653c5ba5b2b172b4858f0ecfe3916e
 ---
 
-# reportRoot: getYammerDeviceUsageDistributionUserCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getYammerDeviceUsageDistributionUserCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

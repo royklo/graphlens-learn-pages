@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-04-01T00:00:00.0000000Z
 updated_at: 2026-02-27T00:31:00.0000000Z
-git_commit_id: 223fa177765c8f9060977aaaf64216c2b8176343
 ---
 
-# Delete externalAuthenticationMethod - Microsoft Graph beta | Microsoft Learn
+# Delete externalAuthenticationMethod - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

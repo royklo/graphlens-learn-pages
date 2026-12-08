@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-21T00:00:00.0000000Z
 updated_at: 2024-12-06T03:14:00.0000000Z
-git_commit_id: c2b4384d7d045ac8450dd45f0f47538825f881d9
 ---
 
-# Update formatProtection - Microsoft Graph beta | Microsoft Learn
+# Update formatProtection - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

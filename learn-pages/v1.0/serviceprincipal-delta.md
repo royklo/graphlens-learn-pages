@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-22T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: 92c5ee5cc87d8a1814a37a5bbbc58752f4255067
 ---
 
-# servicePrincipal: delta - Microsoft Graph v1.0 | Microsoft Learn
+# servicePrincipal: delta - Microsoft Graph v1.0
 
 Get newly created, updated, or deleted service principals without having to perform a full read of the entire resource collection. For more information, see [Use delta query to track changes in Microsoft Graph data](/en-us/graph/delta-query-overview) for details.
 

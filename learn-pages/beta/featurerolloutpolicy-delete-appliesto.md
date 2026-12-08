@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2026-09-05T00:43:00.0000000Z
-git_commit_id: c423144b2d98a55ccdfc2c0a2a0e02dd104b27ac
 ---
 
-# Remove appliesTo - Microsoft Graph beta | Microsoft Learn
+# Remove appliesTo - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

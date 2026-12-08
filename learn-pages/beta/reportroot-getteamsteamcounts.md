@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2024-12-10T05:32:00.0000000Z
-git_commit_id: 5b55938acadd1b428da06bcca477e162a113810b
 ---
 
-# reportRoot: getTeamsTeamCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getTeamsTeamCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-01T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
 ---
 
-# Get servicePrincipal - Microsoft Graph v1.0 | Microsoft Learn
+# Get servicePrincipal - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -184,7 +182,7 @@ Content-type: application/json
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read all class assignments without grades for all users without a signed-in user.",
+            "description": "Allows the app to read all class assignments without grades for all users without a signed-in user.",
             "displayName": "Read all class assignments without grades",
             "id": "6e0a958b-b7fc-4348-b7c4-a6ab9fd3dd0e",
             "isEnabled": true,

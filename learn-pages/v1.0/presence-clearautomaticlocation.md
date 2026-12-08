@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-12-15T00:00:00.0000000Z
 updated_at: 2026-07-23T00:35:00.0000000Z
-git_commit_id: c245e77c0ef747f83622d82537ddd560fc867e68
 ---
 
-# presence: clearAutomaticLocation - Microsoft Graph v1.0 | Microsoft Learn
+# presence: clearAutomaticLocation - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

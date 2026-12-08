@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-10-26T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: 0af4404ded6c5b861b846b3b15d2e3b903a86c3c
 ---
 
-# Create workflow - Microsoft Graph v1.0 | Microsoft Learn
+# Create workflow - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.identityGovernance
 

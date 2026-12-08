@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-14T00:00:00.0000000Z
 updated_at: 2026-06-19T00:35:00.0000000Z
-git_commit_id: 41a8240c9e82349a6a695509e5b5cfd74e2a7fa5
 ---
 
-# Update educationOutcome - Microsoft Graph beta | Microsoft Learn
+# Update educationOutcome - Microsoft Graph beta
 
 Namespace: microsoft.graph
 
@@ -62,7 +60,15 @@ If **pointsGradeType** and **points** are updated to a negative or infinite valu
 HTTP/1.1 400 Bad Request
 Content-type: application/json
 
-{"error": {	"code": "badRequest",	"message": "Bad request.",	"innerError": {		"code": "invalidGrading",		"message": "Points must be less than 9999999 when using PointsGradeType."	}}
+{
+	"error": {
+		"code": "badRequest",
+		"message": "Bad request.",
+		"innerError": {
+			"code": "invalidGrading",
+			"message": "Points must be less than 9999999 when using PointsGradeType."
+		}
+	}
 }
 ```
 
@@ -72,7 +78,11 @@ If an invalid outcome ID is specified, a `404 Not Found` error is returned.
 HTTP/1.1 404 Not Found
 Content-type: application/json
 
-{"error": {	"code": "20241",	"message": "Entity not found. Outcome id: 05d0f76c-1dfa-4442-926c-1b094828b505"}
+{
+	"error": {
+		"code": "20241",
+		"message": "Entity not found. Outcome id: 05d0f76c-1dfa-4442-926c-1b094828b505"
+	}
 }
 ```
 

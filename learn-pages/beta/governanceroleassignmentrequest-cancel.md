@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-03-13T00:00:00.0000000Z
 updated_at: 2025-11-18T20:03:00.0000000Z
-git_commit_id: cfa96c25e996f1c5ac7105c4b69cc118638fe8f1
 ---
 
-# Cancel governanceRoleAssignmentRequest (deprecated) - Microsoft Graph beta | Microsoft Learn
+# Cancel governanceRoleAssignmentRequest (deprecated) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

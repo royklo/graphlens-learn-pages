@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-17T00:00:00.0000000Z
 updated_at: 2025-07-30T00:58:00.0000000Z
-git_commit_id: 2f5d2b6c5225b8b3762ec26c66acc8b0b7844ac7
 ---
 
-# Create invitation - Microsoft Graph beta | Microsoft Learn
+# Create invitation - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-07-29T00:00:00.0000000Z
 updated_at: 2026-08-03T15:31:00.0000000Z
-git_commit_id: 7b644be8cd3389036def76b10897c446e9f42d33
 ---
 
-# Create event - Microsoft Graph beta | Microsoft Learn
+# Create event - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

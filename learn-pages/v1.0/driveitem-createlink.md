@@ -1,10 +1,8 @@
 ---
-ms.date: 2017-09-10T00:00:00.0000000Z
 updated_at: 2026-08-04T00:35:00.0000000Z
-git_commit_id: 1d52c66b1bc7c5239297a2bd4552ae0e1d0452eb
 ---
 
-# Share a file with a link - Microsoft Graph v1.0 | Microsoft Learn
+# Share a file with a link - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

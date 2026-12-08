@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-05-19T00:43:00.0000000Z
-git_commit_id: f76a4e937a1315f1cf5be2f64c91c8bb438c4a43
 ---
 
-# cloudPC: getCloudPcLaunchInfo (deprecated) - Microsoft Graph beta | Microsoft Learn
+# cloudPC: getCloudPcLaunchInfo (deprecated) - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

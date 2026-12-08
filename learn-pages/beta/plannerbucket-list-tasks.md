@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-08-02T00:42:00.0000000Z
-git_commit_id: b772e27d7a00b8159be8ddd2dfcc4abbb7918b37
 ---
 
-# List plannerTask objects for a plannerBucket - Microsoft Graph beta | Microsoft Learn
+# List plannerTask objects for a plannerBucket - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

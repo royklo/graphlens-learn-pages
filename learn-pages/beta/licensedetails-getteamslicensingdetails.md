@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-10-17T01:47:00.0000000Z
-git_commit_id: 0d79ed48b7fa063a846aa9aeb7a3e570e6f07a5f
 ---
 
-# licenseDetails: getTeamsLicensingDetails - Microsoft Graph beta | Microsoft Learn
+# licenseDetails: getTeamsLicensingDetails - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

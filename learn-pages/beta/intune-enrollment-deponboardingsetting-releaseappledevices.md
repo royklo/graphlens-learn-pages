@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-08-01T00:00:00.0000000Z
 updated_at: 2026-03-23T13:01:00.0000000Z
-git_commit_id: 0340b4f161c820ea2a3300a1917d44e31206ed77
 ---
 
-# releaseAppleDevices action - Microsoft Graph beta | Microsoft Learn
+# releaseAppleDevices action - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

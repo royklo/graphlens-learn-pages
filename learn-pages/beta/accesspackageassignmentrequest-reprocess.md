@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-11-05T00:00:00.0000000Z
 updated_at: 2025-06-24T01:47:00.0000000Z
-git_commit_id: f8281350f1887c8bdec599f89e600dc030099899
 ---
 
-# accessPackageAssignmentRequest: reprocess - Microsoft Graph beta | Microsoft Learn
+# accessPackageAssignmentRequest: reprocess - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

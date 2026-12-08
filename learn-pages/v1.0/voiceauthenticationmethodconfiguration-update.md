@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-10-31T00:35:00.0000000Z
-git_commit_id: b5b5290096362d242f0e80842ade40f30f1ebc7e
 ---
 
-# Update voiceAuthenticationMethodConfiguration - Microsoft Graph v1.0 | Microsoft Learn
+# Update voiceAuthenticationMethodConfiguration - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

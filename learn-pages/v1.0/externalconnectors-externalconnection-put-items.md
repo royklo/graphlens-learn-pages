@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-07-24T00:34:00.0000000Z
-git_commit_id: cf7f58e8bd080906a01d33fa6371fec221799629
 ---
 
-# Create externalItem - Microsoft Graph v1.0 | Microsoft Learn
+# Create externalItem - Microsoft Graph v1.0
 
 Namespace: microsoft.graph.externalConnectors
 

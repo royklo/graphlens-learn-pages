@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-01-21T00:00:00.0000000Z
 updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: 70e42995c9d061fcde61d34397f0a02e0d5dd234
 ---
 
-# cloudPcExternalPartner: deployAgent - Microsoft Graph beta | Microsoft Learn
+# cloudPcExternalPartner: deployAgent - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

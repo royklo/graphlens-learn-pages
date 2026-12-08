@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-17T00:00:00.0000000Z
 updated_at: 2026-04-23T00:36:00.0000000Z
-git_commit_id: 809e0d916a8e58879dfaaac3c6151922c630c6aa
 ---
 
-# Create openTypeExtension - Microsoft Graph beta | Microsoft Learn
+# Create openTypeExtension - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

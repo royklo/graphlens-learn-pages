@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-06-05T00:00:00.0000000Z
 updated_at: 2026-10-22T00:39:00.0000000Z
-git_commit_id: 1a41fe1d73e794ae4221c2a7293795d70f0674b3
 ---
 
-# Create threatIntelligencePolicy - Microsoft Graph beta | Microsoft Learn
+# Create threatIntelligencePolicy - Microsoft Graph beta
 
 Namespace: microsoft.graph.networkaccess
 
