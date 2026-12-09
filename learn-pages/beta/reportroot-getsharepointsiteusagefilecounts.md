@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-05T00:00:00.0000000Z
 updated_at: 2025-01-07T23:03:00.0000000Z
-git_commit_id: 4071650dc278745d0bdb9199bd532f044008a134
 ---
 
-# reportRoot: getSharePointSiteUsageFileCounts - Microsoft Graph beta | Microsoft Learn
+# reportRoot: getSharePointSiteUsageFileCounts - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

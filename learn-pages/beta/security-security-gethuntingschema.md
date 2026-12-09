@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-13T00:36:00.0000000Z
+updated_at: 2026-12-09T00:35:00.0000000Z
 ---
 
 # security: getHuntingSchema - Microsoft Graph beta
@@ -10,14 +10,18 @@ Important
 
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
-Retrieve the advanced hunting schema accessible to the signed-in user, including the tables and functions the user is authorized to query and invoke in [advanced hunting](/en-us/microsoft-365/security/defender/advanced-hunting-overview?view=o365-worldwide&amp;preserve-view=true) with Microsoft Defender XDR.
+Retrieve the advanced hunting schema accessible to the caller, including tables and functions available for [advanced hunting](/en-us/microsoft-365/security/defender/advanced-hunting-overview?view=o365-worldwide&amp;preserve-view=true) with Microsoft Defender XDR. This API supports delegated access on behalf of a signed-in user and application-only access without a signed-in user.
 
-The returned schema reflects the user's effective permissions. Each user within a tenant may have a different effective schema depending on their role and access level.
+For delegated access, the returned schema reflects the signed-in user's effective permissions. Each user within a tenant may have a different effective schema depending on their role and access level.
+
+For application-only access, the application must have the **ThreatHunting.Read.All** application permission granted for the tenant. The returned schema is evaluated in the tenant's application authorization context, rather than against a signed-in user's roles, and reflects the hunting tables and functions available to that context. Saved function metadata includes tenant-shared saved functions, not a user's private saved functions.
+
+This function returns both table and function metadata in a [huntingSchemaResult](resources/security-huntingschemaresult). To retrieve only table metadata as a collection, use [getHuntingSchemaTables](security-security-gethuntingschematables).
 
 Common use cases include:
 
-- **Preventing unauthorized queries**: Determine which tables and functions a user can access before executing Kusto queries, reducing the risk of authorization failures.
-- **Permission-aware query generation**: Enable applications and tools to construct queries dynamically based on the user's effective schema.
+- **Preventing unauthorized queries**: Determine which tables and functions the caller can access before executing Kusto queries, reducing the risk of authorization failures.
+- **Permission-aware query generation**: Enable applications and tools to construct queries dynamically based on the caller's effective schema.
 
 ## API availability
 
@@ -39,7 +43,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 Important
 
-The signed-in user must also be assigned a [Microsoft Defender XDR Unified RBAC role](/en-us/microsoft-365/security/defender/manage-rbac) that grants permission to run advanced hunting queries, or one of the following Microsoft Entra ID roles which provide only the least privilege necessary: **Security Reader**, **Security Operator**, **Security Administrator**.
+For delegated access, the signed-in user must also be assigned a [Microsoft Defender XDR Unified RBAC role](/en-us/microsoft-365/security/defender/manage-rbac) that grants permission to run advanced hunting queries, or one of the following Microsoft Entra ID roles which provide only the least privilege necessary: **Security Reader**, **Security Operator**, **Security Administrator**. This signed-in-user role requirement doesn't apply to application-only access, which is authorized using the application's granted application permission.
 
 ## HTTP request
 

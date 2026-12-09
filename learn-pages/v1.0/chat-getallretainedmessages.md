@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-14T00:00:00.0000000Z
 updated_at: 2026-04-03T00:31:00.0000000Z
-git_commit_id: bd3956727f4041f1f829fad8a1bc835cd04487dd
 ---
 
-# chat: getAllRetainedMessages - Microsoft Graph v1.0 | Microsoft Learn
+# chat: getAllRetainedMessages - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-07-30T00:00:00.0000000Z
 updated_at: 2025-09-04T23:33:00.0000000Z
-git_commit_id: ae0c5756d9042f5c5643f6c722e9be251504559d
 ---
 
-# List assigned tokenLifetimePolicies - Microsoft Graph v1.0 | Microsoft Learn
+# List assigned tokenLifetimePolicies - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

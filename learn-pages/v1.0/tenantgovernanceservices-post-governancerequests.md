@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-08-13T00:00:00.0000000Z
-updated_at: 2026-10-28T00:48:00.0000000Z
-git_commit_id: 70e42995c9d061fcde61d34397f0a02e0d5dd234
+updated_at: 2026-12-08T00:48:00.0000000Z
 ---
 
-# Create governanceRequest - Microsoft Graph v1.0 | Microsoft Learn
+# Create governanceRequest - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
@@ -57,7 +55,7 @@ You can specify the following properties when creating a **governanceRequest**.
 | Property | Type | Description |
 | --- | --- | --- |
 | governedTenantId | String | The Microsoft Entra tenant ID of the governed tenant. Required. |
-| tenantGovernancePolicyTemplate@odata.bind | [microsoft.graph.tenantGovernancePolicyTemplate](resources/tenantgovernanceservices-tenantgovernancepolicytemplate) | Provide the governance policy template ID that is used to generate the `policySnapshot`. Required. |
+| governancePolicyTemplate@odata.bind | [microsoft.graph.tenantGovernancePolicyTemplate](resources/tenantgovernanceservices-tenantgovernancepolicytemplate) | Provide the governance policy template ID that is used to generate the `policySnapshot`. Required. |
 
 ## Response
 
@@ -75,7 +73,7 @@ Content-Type: application/json
 
 {
   "governedTenantId": "bbbbcccc-1111-dddd-2222-eeee3333ffff",
-  "tenantGovernancePolicyTemplate@odata.bind": "https://graph.microsoft.com/v1.0/directory/tenantGovernance/governancePolicyTemplates/d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4"
+  "governancePolicyTemplate@odata.bind": "https://graph.microsoft.com/v1.0/directory/tenantGovernance/governancePolicyTemplates/d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4"
 }
 ```
 

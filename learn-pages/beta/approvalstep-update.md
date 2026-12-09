@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2026-07-04T00:35:00.0000000Z
-git_commit_id: ace28590d96809db6965fcc621975b09e5778a74
 ---
 
-# Update approvalStep - Microsoft Graph beta | Microsoft Learn
+# Update approvalStep - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

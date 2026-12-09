@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-11-25T00:00:00.0000000Z
 updated_at: 2026-05-12T23:36:00.0000000Z
-git_commit_id: 08ac8dfcf73a73b9a374f0d90a1c5c28f95450cb
 ---
 
-# cloudPC: retrieveCloudPcLaunchDetail - Microsoft Graph v1.0 | Microsoft Learn
+# cloudPC: retrieveCloudPcLaunchDetail - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

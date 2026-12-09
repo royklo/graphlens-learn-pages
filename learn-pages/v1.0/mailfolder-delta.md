@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-06-21T00:00:00.0000000Z
 updated_at: 2026-11-13T00:36:00.0000000Z
-git_commit_id: 31ea9fe5dc7d422ba17919791d378f1166e4c078
 ---
 
-# mailFolder: delta - Microsoft Graph v1.0 | Microsoft Learn
+# mailFolder: delta - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

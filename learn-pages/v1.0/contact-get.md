@@ -1,10 +1,8 @@
 ---
-ms.date: 2026-02-27T00:00:00.0000000Z
 updated_at: 2026-03-12T22:45:00.0000000Z
-git_commit_id: 709598140317f39d6518190b6e4da6904c910249
 ---
 
-# Get contact - Microsoft Graph v1.0 | Microsoft Learn
+# Get contact - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

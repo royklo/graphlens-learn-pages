@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-09T00:35:00.0000000Z
 ---
 
 # List replies - Microsoft Graph beta
@@ -87,6 +87,8 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and a collection of [chatmessage](resources/chatmessage) objects in the response body.
 
+Each reply message can include the read-only **@microsoft.graph.hasReplies** instance annotation, which indicates whether the message is known to have replies. The annotation is omitted when reply existence is unknown. The `Prefer: odata.include-annotations` header isn't required. For details, see [Instance attributes](resources/chatmessage#instance-attributes).
+
 ## Examples
 
 ### Example 1: List replies to a message in a channel
@@ -133,6 +135,7 @@ Content-type: application/json
             "webUrl": "https://teams.microsoft.com/l/message/19%3A4a95f7d8db4c4e7fae857bcebe0623e6%40thread.tacv2/1616989753153?groupId=fbe2bf47-16c8-47cf-b4a5-4b9b187c508b&tenantId=2432b57b-0abd-43db-aa7b-16eadd115d34&createdTime=1616989753153&parentMessageId=1616989510408",
             "policyViolation": null,
             "eventDetail": null,
+            "@microsoft.graph.hasReplies": false,
             "from": {
                 "application": null,
                 "device": null,
@@ -176,6 +179,7 @@ Content-type: application/json
             "webUrl": "https://teams.microsoft.com/l/message/19%3A4a95f7d8db4c4e7fae857bcebe0623e6%40thread.tacv2/1616989750004?groupId=fbe2bf47-16c8-47cf-b4a5-4b9b187c508b&tenantId=2432b57b-0abd-43db-aa7b-16eadd115d34&createdTime=1616989750004&parentMessageId=1616989510408",
             "policyViolation": null,
             "eventDetail": null,
+            "@microsoft.graph.hasReplies": false,
             "from": {
                 "application": null,
                 "device": null,
@@ -219,6 +223,7 @@ Content-type: application/json
             "webUrl": "https://teams.microsoft.com/l/message/19%3A4a95f7d8db4c4e7fae857bcebe0623e6%40thread.tacv2/1616989747416?groupId=fbe2bf47-16c8-47cf-b4a5-4b9b187c508b&tenantId=2432b57b-0abd-43db-aa7b-16eadd115d34&createdTime=1616989747416&parentMessageId=1616989510408",
             "policyViolation": null,
             "eventDetail": null,
+            "@microsoft.graph.hasReplies": false,
             "from": {
                 "application": null,
                 "device": null,

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-08T00:48:00.0000000Z
 ---
 
 # Update chatMessage - Microsoft Graph beta
@@ -22,13 +22,11 @@ Note
 
 Application requests that update **policyViolation** require a [license](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-365-security-compliance-licensing-guidance#microsoft-purview-data-loss-prevention-graph-apis-for-teams-data-loss-prevention-dlp-and-for-teams-export) that includes the Microsoft Communications DLP [service plan](/en-us/azure/active-directory/enterprise-users/licensing-service-plan-reference).
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

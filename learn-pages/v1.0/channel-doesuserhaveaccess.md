@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-04-04T00:00:00.0000000Z
 updated_at: 2025-11-04T01:50:00.0000000Z
-git_commit_id: e5ebea901659b213ad2963b6fce2088b521d90f0
 ---
 
-# channel: doesUserHaveAccess - Microsoft Graph v1.0 | Microsoft Learn
+# channel: doesUserHaveAccess - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

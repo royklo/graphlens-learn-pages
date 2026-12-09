@@ -1,10 +1,8 @@
 ---
-ms.date: 2025-10-27T00:00:00.0000000Z
 updated_at: 2026-11-21T00:41:00.0000000Z
-git_commit_id: fd4e2845db3c936648384403a19a91cd062687e1
 ---
 
-# List agentIdentity objects - Microsoft Graph beta | Microsoft Learn
+# List agentIdentity objects - Microsoft Graph beta
 
 Namespace: microsoft.graph
 

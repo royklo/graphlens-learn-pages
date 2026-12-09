@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-12-10T00:00:00.0000000Z
 updated_at: 2024-12-17T17:17:00.0000000Z
-git_commit_id: b1aa283809432372e93e20102cbcbbed4bc17b0b
 ---
 
-# Update recycleBinSettings - Microsoft Graph v1.0 | Microsoft Learn
+# Update recycleBinSettings - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 

@@ -1,10 +1,8 @@
 ---
-ms.date: 2024-10-15T00:00:00.0000000Z
 updated_at: 2026-11-10T23:40:00.0000000Z
-git_commit_id: 67345af5ad2a414998f12aa0ae6dda4031d35b32
 ---
 
-# List siteProtectionUnits - Microsoft Graph v1.0 | Microsoft Learn
+# List siteProtectionUnits - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
