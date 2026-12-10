@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-07-01T00:38:00.0000000Z
+updated_at: 2026-12-10T00:42:00.0000000Z
 ---
 
 # security: runHuntingQuery - Microsoft Graph beta
@@ -62,7 +62,7 @@ If you're using non-ANSI characters in your query, for example, to query email s
 
 ## Request body
 
-In the request body, provide a JSON object for the `query` parameter, and optionally include a `timespan` parameter and a `workspaceId` parameter.
+In the request body, provide **query** and optionally **timespan**. You can also specify **workspaceId** in the [global service](/en-us/graph/deployments). Omit **workspaceId** when you call this API in a [national cloud](/en-us/graph/deployments).
 
 | Parameter | Type | Description | Example |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Content-type: application/json
 
 #### Request
 
-The following example specifies a KQL query and targets a specific Log Analytics workspace by passing the optional **workspaceId** parameter.
+The following example targets a specific Log Analytics workspace in the [global service](/en-us/graph/deployments) by passing the optional **workspaceId** parameter.
 
 # [HTTP](#tab/http)
 ```http

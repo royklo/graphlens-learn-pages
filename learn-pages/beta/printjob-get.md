@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-07-23T10:06:00.0000000Z
+updated_at: 2026-12-10T00:42:00.0000000Z
 ---
 
 # Get printJob - Microsoft Graph beta
@@ -24,16 +24,29 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
-> 
-> **Note:** For an app with delegated permissions to cancel other users' jobs, the signed-in user must be a member of the Printer Administrator role.
-
-For an app with application permissions to retrieve users' jobs, the app needs a permission that grants [Get printer](printer-get) access along with one of the application permissions described in the Permissions table.
+The following permissions apply to all endpoints to get a print job by ID. Additional permission requirements apply based on the resource from which you get the print job.
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
 | Delegated (work or school account) | PrintJob.ReadBasic | PrintJob.Read, PrintJob.Read.All, PrintJob.ReadBasic.All, PrintJob.ReadWrite, PrintJob.ReadWrite.All, PrintJob.ReadWriteBasic, PrintJob.ReadWriteBasic.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
 | Application | PrintJob.ReadBasic.All | PrintJob.Read.All, PrintJob.ReadWrite.All, PrintJob.ReadWriteBasic.All |
+
+**For a printer:**
+
+When you get a job by ID from a printer with application permissions, the app also needs a permission that grants [Get printer](printer-get) access, along with one of the application permissions in the previous table.
+
+**For a printer share:**
+
+You can't get a job from a printer share using application permissions. Delegated access also requires `PrinterShare.ReadBasic.All`, `PrinterShare.Read.All`, or `PrinterShare.ReadWrite.All`.
+
+**For a pull print printer:**
+
+For delegated access, the following role requirement applies.
+
+Important
+
+For delegated access using work or school accounts, the signed-in user must have a tenant-wide assignment to a supported [Microsoft Entra role](/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json). *Printer Administrator* is the least privileged role supported for this operation.
 
 ## HTTP request
 
@@ -49,9 +62,17 @@ To get a job from a printer share:
 GET /print/shares/{id}/jobs/{id}
 ```
 
+To get a job from a pull print printer:
+
+```http
+GET /print/pullPrintPrinters/{pullPrintPrinterId}/jobs/{printJobId}
+```
+
 ## Optional query parameters
 
 This method supports some of the OData query parameters to help customize the response. For general information, see [OData query parameters](/en-us/graph/query-parameters).
+
+For a pull print printer, this method supports `$select` and `$expand`. For `$expand`, only the **documents** relationship is supported.
 
 ## Request headers
 
@@ -221,6 +242,51 @@ Content-type: application/json
       "size": 276604
     }
   ]
+}
+```
+
+### Example 4: Get a print job from a pull print printer
+
+The following example shows how to get a print job that's submitted to a pull print printer.
+
+#### Request
+
+The following example shows a request.
+
+```http
+GET https://graph.microsoft.com/beta/print/pullPrintPrinters/15037699-acf2-2dbb-b20c-897053051345/jobs/5182
+```
+
+#### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here might be shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#print/pullPrintPrinters('15037699-acf2-2dbb-b20c-897053051345')/jobs/$entity",
+  "id": "5182",
+  "createdDateTime": "2026-11-19T00:00:00.0000000Z",
+  "createdBy": {
+    "id": "87d349ed-44d7-43e1-9a83-5f2406dee5bd",
+    "displayName": "John Smith",
+    "userPrincipalName": "john.smith@contoso.com"
+  },
+  "status": {
+    "state": "paused",
+    "description": "The job is held until it's released at a printer.",
+    "details": ["releaseWait"],
+    "isAcquiredByPrinter": false
+  },
+  "configuration": {},
+  "redirectedTo": null,
+  "redirectedFrom": null,
+  "isFetchable": false
 }
 ```
 

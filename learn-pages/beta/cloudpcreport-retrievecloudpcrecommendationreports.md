@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-05-12T23:36:00.0000000Z
+updated_at: 2026-12-10T00:42:00.0000000Z
 ---
 
 # cloudPcReport: retrieveCloudPcRecommendationReports - Microsoft Graph beta
@@ -168,7 +168,6 @@ The following example shows how to get detailed usage category reports for indiv
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/deviceManagement/virtualEndpoint/report/retrieveCloudPcRecommendationReports
 Content-Type: application/json
@@ -183,16 +182,14 @@ Content-Type: application/json
     "ServicePlanId",
     "ServicePlanName",
     "UsageInsight",
-    "RecommendedPlanId",
-    "RecommendedPlanName"
+    "RecommendedServicePlanId",
+    "RecommendedServicePlanName"
   ],
   "search": "",
   "skip": 0,
   "top": 15
 }
 ```
-
----
 
 #### Response
 
@@ -233,11 +230,11 @@ Content-Type: application/octet-stream
       "PropertyType": "String"
     },
     {
-      "Column": "RecommendedPlanId",
+      "Column": "RecommendedServicePlanId",
       "PropertyType": "String"
     },
     {
-      "Column": "RecommendedPlanName",
+      "Column": "RecommendedServicePlanName",
       "PropertyType": "String"
     }
   ],

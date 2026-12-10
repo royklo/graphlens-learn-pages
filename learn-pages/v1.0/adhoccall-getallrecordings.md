@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-21T00:41:00.0000000Z
+updated_at: 2026-12-09T00:35:00.0000000Z
 ---
 
 # adhocCall: getAllRecordings - Microsoft Graph v1.0
@@ -25,6 +25,10 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated (work or school account) | Not supported. | Not supported. |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
 | Application | CallRecordings.Read.All | Not available. |
+
+Note
+
+Ad hoc calls aren't online meetings; therefore, [application access policies](/en-us/graph/cloud-communication-online-meeting-application-access-policy) don't apply to this API. An app with the `CallRecordings.Read.All` application permission can call this API for any user in the tenant, even if an application access policy limits which users' online meetings the app can access. With application permissions, each response includes only recordings of ad hoc calls in which the user specified in the request started the recording.
 
 ## HTTP request
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-18T00:35:00.0000000Z
+updated_at: 2026-12-10T00:42:00.0000000Z
 ---
 
 # security: runHuntingQuery - Microsoft Graph v1.0
@@ -51,7 +51,7 @@ If you're using non-ANSI characters in your query, for example to query email su
 
 ## Request body
 
-In the request body, provide a JSON object with the `Query` property, and optionally include the `Timespan` and `workspaceId` properties.
+In the request body, provide **Query** and optionally **Timespan**. You can also specify **workspaceId** in the [global service](/en-us/graph/deployments). Omit **workspaceId** when you call this API in a [national cloud](/en-us/graph/deployments).
 
 | Parameter | Type | Description | Example |
 | --- | --- | --- | --- |
