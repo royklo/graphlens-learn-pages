@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-07-08T00:34:00.0000000Z
+updated_at: 2026-12-11T00:38:00.0000000Z
 ---
 
 # Create subscription - Microsoft Graph beta
@@ -83,6 +83,7 @@ Note
 | [presence](resources/presence) | Presence.Read.All | Not supported. | Not supported. |
 | [printer](resources/printer) | Not supported. | Not supported. | Printer.Read.All, Printer.ReadWrite.All |
 | [printTaskDefinition](resources/printtaskdefinition) | Not supported. | Not supported. | PrintTaskDefinition.ReadWrite.All |
+| [pullPrintPrinter](resources/pullprintprinter) | Not supported. | Not supported. | PullPrintPrinter.Read.All |
 | [security alert](resources/alert) | SecurityEvents.ReadWrite.All | Not supported. | SecurityEvents.ReadWrite.All |
 | [shift](resources/shift)`/teams/{id}/schedule/shifts`Changes to any shift in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
 | [swapShiftsChangeRequest](resources/swapshiftschangerequest)`/teams/{id}/schedule/swapShiftsChangeRequests`Changes to any swap shift request in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
@@ -247,6 +248,7 @@ The following are valid values for the resource property.
 | [presence](resources/presence) | `/communications/presences/{id}` (single user), `/communications/presences?$filter=id in ('{id}','{id}',…)` (multiple users) |
 | [printer](resources/printer) | `print/printers/{id}/jobs` |
 | [printTaskDefinition](resources/printtaskdefinition) | `print/taskDefinitions/{id}/tasks` |
+| [pullPrintPrinter](resources/pullprintprinter) | `print/pullPrintPrinters/{id}/jobs` |
 | [team](resources/team) | `/teams`, `/teams/{id}` |
 | [user](resources/user) | `users` |
 | [todoTask](resources/todotask) | `/me/todo/lists/{todoTaskListId}/tasks` |

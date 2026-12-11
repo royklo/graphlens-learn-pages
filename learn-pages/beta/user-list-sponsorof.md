@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-26T00:36:00.0000000Z
+updated_at: 2026-12-11T00:38:00.0000000Z
 ---
 
 # List sponsorOf - Microsoft Graph beta
@@ -39,7 +39,7 @@ GET /users/{id | userPrincipalName}/sponsorOf
 
 ## Optional query parameters
 
-This method supports the `$filter`, `$count`, `$select`, `$expand`, `$top`, and `$skip`[OData query parameters](/en-us/graph/query-parameters) to help customize the response.
+This method supports the `$filter`, `$count`, `$select`, `$expand`, and `$top`[OData query parameters](/en-us/graph/query-parameters) to help customize the response.
 
 ## Request headers
 

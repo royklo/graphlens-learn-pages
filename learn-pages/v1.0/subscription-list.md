@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-04-07T22:18:00.0000000Z
+updated_at: 2026-12-11T00:38:00.0000000Z
 ---
 
 # List subscriptions - Microsoft Graph v1.0
@@ -61,6 +61,7 @@ This API supports the following permission scopes; to learn more, including how 
 | [presence](resources/presence) | Presence.Read.All, Subscription.Read.All | Not supported | Not supported |
 | [printer](resources/printer) | Not supported | Not supported | Printer.Read.All, Printer.ReadWrite.All |
 | [printTaskDefinition](resources/printtaskdefinition) | Not supported | Not supported | PrintTaskDefinition.ReadWrite.All |
+| [pullPrintPrinter](resources/pullprintprinter) | Not supported | Not supported | PullPrintPrinter.Read.All |
 | [security alert](resources/alert) | SecurityEvents.ReadWrite.All, Subscription.Read.All | Not supported | SecurityEvents.ReadWrite.All |
 | [shift](resources/shift)(/teams/{id}/schedule/shifts)Changes to any shift in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
 | [swapShiftsChangeRequest](resources/swapshiftschangerequest)(/teams/{id}/schedule/swapShiftsChangeRequests) Changes to any swap shift request in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |

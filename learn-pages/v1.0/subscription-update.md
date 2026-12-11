@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-04T00:35:00.0000000Z
+updated_at: 2026-12-11T00:38:00.0000000Z
 ---
 
 # Update subscription - Microsoft Graph v1.0
@@ -63,6 +63,7 @@ Depending on the resource and the permission type (delegated or application) req
 | [presence](resources/presence) | Presence.Read.All | Not supported. | Not supported. |
 | [printer](resources/printer) | Not supported | Not supported | Printer.Read.All, Printer.ReadWrite.All |
 | [printTaskDefinition](resources/printtaskdefinition) | Not supported | Not supported | PrintTaskDefinition.ReadWrite.All |
+| [pullPrintPrinter](resources/pullprintprinter) | Not supported | Not supported | PullPrintPrinter.Read.All |
 | [security alert](resources/alert) | SecurityEvents.ReadWrite.All | Not supported | SecurityEvents.ReadWrite.All |
 | [shift](resources/shift)(/teams/{id}/schedule/shifts)Changes to any shift in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |
 | [swapShiftsChangeRequest](resources/swapshiftschangerequest)(/teams/{id}/schedule/swapShiftsChangeRequests) Changes to any swap shift request in a team. | Schedule.Read.All, Schedule.ReadWrite.All | Not supported. | Schedule.Read.All, Schedule.ReadWrite.All |

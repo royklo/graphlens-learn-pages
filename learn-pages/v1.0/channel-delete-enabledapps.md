@@ -1,12 +1,12 @@
 ---
-updated_at: 2026-04-07T22:18:00.0000000Z
+updated_at: 2026-12-11T00:38:00.0000000Z
 ---
 
 # Remove teamsApp - Microsoft Graph v1.0
 
 Namespace: microsoft.graph
 
-Remove a [teamsApp](resources/teamsapp) that disables an [app](resources/teamsapp) in the specified [channel](resources/channel) within a [team](resources/team). This operation is allowed only for channels with a **membershipType** value of `shared`.
+Remove a [teamsApp](resources/teamsapp) that disables an [app](resources/teamsapp) in the specified [channel](resources/channel) within a [team](resources/team). This operation is allowed only for channels with a **membershipType** value of `shared` or `private`.
 
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
