@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-21T00:41:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # security: getRunHuntingQuery - Microsoft Graph beta
@@ -53,9 +53,12 @@ The signed-in user also needs one of the following roles:
 GET /security/getRunHuntingQuery(query='{query}',timespan='{timespan}',workspaceId={workspaceId})
 ```
 
+> 
+> **Note:** Only the **query** parameter is required. Omit either or both optional parameters from the URL rather than passing empty values. If you specify **workspaceId** without **timespan**, the query uses the default time window. Specify **workspaceId** as an unquoted GUID.
+
 ## Function parameters
 
-In the request URL, provide the following query parameters with values.
+In the request URL, provide the function parameters inside the parentheses.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -63,7 +66,7 @@ In the request URL, provide the following query parameters with values.
 | timespan | String | Optional. The interval of time over which to query data, in ISO 8601 format. The default value is 30 days. If a time filter is specified in both the query and the **timespan** parameter, the shorter time span is applied. |
 | workspaceId | Guid | Optional. The GUID of a specific Log Analytics workspace to target. If omitted, the service uses the caller's primary workspace. If the workspace isn't found or not accessible, the service falls back to the caller's primary workspace. |
 
-The following examples show the possible formats for the `timespan` parameter:
+The following examples show the possible formats for the **timespan** parameter:
 
 - **Date/Date**: "2026-02-01T08:00:00Z/2026-02-15T08:00:00Z" - Start and end dates.
 - **Duration/endDate**: "P30D/2026-02-15T08:00:00Z" - A period before the end date.

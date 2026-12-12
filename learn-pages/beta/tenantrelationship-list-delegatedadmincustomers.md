@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-10-13T00:42:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # List delegatedAdminCustomers - Microsoft Graph beta
@@ -39,6 +39,8 @@ GET /tenantRelationships/delegatedAdminCustomers
 This method supports the `$select`, `$filter`, `$top`, `$orderby`, `$count`, and `$skipToken`[OData query parameters](/en-us/graph/query-parameters) to help customize the response.
 
 `$top` supports up to 300 objects.
+
+The **viewpoint** property is omitted unless explicitly selected and is `null` when selected on this method. Caller-relative role filtering is supported only through [filterByCurrentUser](delegatedadmincustomer-filterbycurrentuser), which discovers the signed-in user's assigned GDAP customers and roles.
 
 ## Request headers
 

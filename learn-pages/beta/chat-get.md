@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-03-21T00:39:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # Get chat - Microsoft Graph beta
@@ -44,7 +44,7 @@ GET /chats/{chat-id}
 
 ## Optional query parameters
 
-This operation doesn't currently support [OData query parameters](/en-us/graph/query-parameters) to customize the response.
+This method supports the `$select`[OData query parameter](/en-us/graph/query-parameters#select-parameter) to help customize the response.
 
 ## Request headers
 
@@ -464,6 +464,51 @@ Content-type: application/json
   "isHiddenForAllMembers": false,
   "migrationMode": "InProgress",
   "originalCreatedDateTime": "2022-05-28T10:00:00+00:00"
+}
+```
+
+### Example 7: Get a chat that was migrated to a channel
+
+The following example shows how to retrieve a chat and select its migration details.
+
+#### Request
+
+The following example shows a request.
+
+```http
+GET https://graph.microsoft.com/beta/chats/19:b8577894a63548969c5c92bb9c80c5e1@thread.v2?$select=id,topic,channelMigrationDetails
+```
+
+#### Response
+
+The following example shows the response. The **targetChannel** property identifies the destination channel and its team.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#chats(id,topic,channelMigrationDetails)/$entity",
+  "id": "19:b8577894a63548969c5c92bb9c80c5e1@thread.v2",
+  "topic": "Project planning",
+  "channelMigrationDetails": {
+    "targetChannel": {
+      "teamId": "2ab9c796-2902-45f8-b712-7c5a63cf41c4",
+      "channelId": "19:4a9d26a7d34a4c26a3bb82e4864b408a@thread.tacv2"
+    },
+    "migratedAtDateTime": "2026-10-06T22:35:09.481Z",
+    "initiator": {
+      "application": null,
+      "device": null,
+      "user": {
+        "@odata.type": "#microsoft.graph.teamworkUserIdentity",
+        "id": "8c0a1a67-50ce-4114-bb6c-da9c5dbcf6ca",
+        "displayName": null,
+        "userIdentityType": "aadUser",
+        "tenantId": "b33cbe9f-8ebe-4f2a-912b-7e2a427f477f"
+      }
+    }
+  }
 }
 ```
 

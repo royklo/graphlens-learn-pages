@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-10-13T00:42:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # Get delegatedAdminCustomer - Microsoft Graph beta
@@ -37,6 +37,8 @@ GET /tenantRelationships/delegatedAdminCustomers/{delegatedAdminCustomerId}
 ## Optional query parameters
 
 This method supports the `$select` OData query parameter to retrieve specific user properties, including those that are not returned by default.
+
+The **viewpoint** property is omitted unless explicitly selected and is `null` when selected on this method. To discover the signed-in user's assigned GDAP customers and roles, use [filterByCurrentUser](delegatedadmincustomer-filterbycurrentuser).
 
 ## Request headers
 

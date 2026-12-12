@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-07-23T10:06:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # List calendars - Microsoft Graph beta
@@ -11,6 +11,9 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Get all the user's calendars (`/calendars` navigation property), get the calendars from the default calendar group or from a specific calendar group.
+
+> 
+> **Note:** This API also returns all the shared calendars.
 
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 

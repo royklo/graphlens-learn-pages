@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-07-23T10:06:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # List assignmentRequests - Microsoft Graph v1.0
@@ -78,16 +78,17 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and a collection of [accessPackageAssignmentRequest](resources/accesspackageassignmentrequest) objects in the response body.
 
+This general list operation withholds detailed **resourceRoleRiskAnalysisResults**. Administrator privileges, filters, and expansions don't enable detail inclusion. An empty or omitted SoD collection must not be interpreted as confirmation that there are no separation-of-duties (SoD) conflicts.
+
+For eligible detailed reads, use [item GET](accesspackageassignmentrequest-get) as the stored requestor or an inclusion-enabled [filterByCurrentUser](accesspackageassignmentrequest-filterbycurrentuser) view. Those paths still enforce their normal authorization and tenant requirements.
+
 ## Examples
 
 ### Request
 
-# [HTTP](#tab/http)
 ```http
 GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests
 ```
-
----
 
 ### Response
 
@@ -107,6 +108,7 @@ Content-Type: application/json
       "status": "Delivered",
       "createdDateTime": "2019-10-25T22:55:11.623Z",
       "completedDateTime": "2019-10-26T22:55:11.623Z",
+      "resourceRoleRiskAnalysisResults": [],
       "schedule": {
         "@odata.type": "microsoft.graph.entitlementManagementSchedule"
       }
