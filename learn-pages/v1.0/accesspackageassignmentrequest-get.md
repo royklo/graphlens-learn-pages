@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-11-13T10:32:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # Get accessPackageAssignmentRequest - Microsoft Graph v1.0
@@ -67,18 +67,21 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and the requested [accessPackageAssignmentRequest](resources/accesspackageassignmentrequest) object in the response body.
 
+Detailed **resourceRoleRiskAnalysisResults** are included only when the signed-in user's object ID matches the request's stored requestor, subject to normal authorization, tenant feature availability, licensing, and available analysis data. An administrator who submitted the request can qualify as its stored requestor, but administrator or approver status alone doesn't enable detail inclusion through this method. Application permission to read the request doesn't guarantee access to detailed results.
+
+Approvers should use [filterByCurrentUser](accesspackageassignmentrequest-filterbycurrentuser) with `on='approver'` to retrieve details through the approver view. A filter or expansion doesn't override the caller and read-path checks. Missing, empty, reduced, or withheld results don't establish that access is free of separation-of-duties (SoD) conflicts.
+
 ## Examples
 
-### Request
+### Example 1: Get an assignment request
 
-# [HTTP](#tab/http)
+#### Request
+
 ```msgraph
 GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/{accessPackageAssignmentRequestId}
 ```
 
----
-
-### Response
+#### Response
 
 > 
 > **Note:** The response object shown here might be shortened for readability.
@@ -97,6 +100,68 @@ Content-Type: application/json
   "schedule": {
     "@odata.type": "microsoft.graph.entitlementManagementSchedule"
   }
+}
+```
+
+### Example 2: Get SoD results as the stored requestor
+
+The signed-in user is the request's stored requestor and satisfies the authorization and tenant requirements for detailed results. The service returns a single request object.
+
+#### Request
+
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/e2332990-c64f-4596-ae27-fd394b2e9296
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+  "resourceRoleRiskAnalysisResults": [
+    {
+      "riskAnalysisResults": [
+        {
+          "externalReferenceUrl": null,
+          "violations": [
+            {
+              "description": "Role maintenance and role assignment permissions conflict.",
+              "level": "High"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Example 3: Get a request with an empty SoD collection
+
+An eligible stored requestor can receive an empty collection when no results are stored. Empty results can also reflect withheld or reduced information and must not be interpreted as confirmation that there are no SoD conflicts.
+
+#### Request
+
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/e2332990-c64f-4596-ae27-fd394b2e9296
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+  "resourceRoleRiskAnalysisResults": []
 }
 ```
 

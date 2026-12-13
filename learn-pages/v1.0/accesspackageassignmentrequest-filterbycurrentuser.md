@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-07-03T00:37:00.0000000Z
+updated_at: 2026-12-12T00:41:00.0000000Z
 ---
 
 # accessPackageAssignmentRequest: filterByCurrentUser - Microsoft Graph v1.0
@@ -36,7 +36,7 @@ The following table shows the parameters that can be used with this function.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| on | [accessPackageAssignmentRequestFilterByCurrentUserOptions](resources/accesspackageassignmentrequestfilterbycurrentuseroptions) | The list of user options that can be used to filter on the access package assignment requests list. |
+| `on` | [accessPackageAssignmentRequestFilterByCurrentUserOptions](resources/accesspackageassignmentrequestfilterbycurrentuseroptions) | Required. The user relationship used to filter the access package assignment requests list. |
 
 ## Request headers
 
@@ -52,18 +52,21 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and an [accessPackageAssignmentRequest](resources/accesspackageassignmentrequest) collection in the response body.
 
+Detailed **resourceRoleRiskAnalysisResults** are included through `on='approver'`, `on='createdBy'`, and `on='requestForOthers'`, subject to each view's authorization, tenant feature availability, licensing, and available analysis data. The `targetOrRequestor` view and other relationship views withhold detailed findings, even when the signed-in user is the stored requestor. Administrator status, an ID filter, or an expansion doesn't override these checks.
+
+Filtering by an ID still returns a collection; it doesn't invoke [item GET](accesspackageassignmentrequest-get). An empty **value** collection means that no accessible matching request was returned. It differs from an accessible request with an empty **resourceRoleRiskAnalysisResults** collection. Missing, empty, reduced, or withheld results don't establish that access is free of separation-of-duties (SoD) conflicts.
+
 ## Examples
 
-### Request
+### Example 1: Get requests for the signed-in target
 
-# [HTTP](#tab/http)
+#### Request
+
 ```http
 GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/filterByCurrentUser(on='target')
 ```
 
----
-
-### Response
+#### Response
 
 > 
 > **Note:** The response object shown here might be shortened for readability.
@@ -84,6 +87,80 @@ Content-Type: application/json
       "schedule": {
         "@odata.type": "microsoft.graph.entitlementManagementSchedule"
       }
+    }
+  ]
+}
+```
+
+### Example 2: Get SoD results through the approver view
+
+The signed-in user is an authorized approver and satisfies the tenant requirements for detailed results.
+
+#### Request
+
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/filterByCurrentUser(on='approver')?$filter=id eq 'e2332990-c64f-4596-ae27-fd394b2e9296'
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "value": [
+    {
+      "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+      "resourceRoleRiskAnalysisResults": [
+        {
+          "riskAnalysisResults": [
+            {
+              "externalReferenceUrl": null,
+              "violations": [
+                {
+                  "description": "Development and system administration permissions conflict.",
+                  "level": "Medium"
+                },
+                {
+                  "description": "Role maintenance and role assignment permissions conflict.",
+                  "level": "High"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Example 3: Get requests through a view that withholds SoD details
+
+The `targetOrRequestor` view doesn't expose detailed SoD findings. The empty collection in this example illustrates withheld results, not a completed analysis with zero conflicts.
+
+#### Request
+
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/filterByCurrentUser(on='targetOrRequestor')?$filter=id eq 'e2332990-c64f-4596-ae27-fd394b2e9296'&$expand=requestor,assignment($expand=accessPackage,target)
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "value": [
+    {
+      "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+      "resourceRoleRiskAnalysisResults": []
     }
   ]
 }
