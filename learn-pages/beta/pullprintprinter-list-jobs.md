@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-10T00:42:00.0000000Z
+updated_at: 2026-12-15T00:42:00.0000000Z
 ---
 
 # List jobs - Microsoft Graph beta
@@ -11,6 +11,14 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Get a list of the [print jobs](resources/printjob) that are queued for a [pullPrintPrinter](resources/pullprintprinter). Jobs sent to a pull print printer are held until a user releases them at a member printer.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

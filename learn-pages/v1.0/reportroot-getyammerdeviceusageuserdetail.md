@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-06-19T00:35:00.0000000Z
+updated_at: 2026-12-15T00:42:00.0000000Z
 ---
 
 # reportRoot: getYammerDeviceUsageUserDetail function - Microsoft Graph v1.0
@@ -9,7 +9,7 @@ Namespace: microsoft.graph
 Get details about Yammer device usage by user.
 
 > 
-> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer device usage](https://support.office.com/client/Yammer-device-usage-b793ffdd-effa-43d0-849a-b1ca2e899f38).
+> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer device usage](/en-us/microsoft-365/admin/activity-reports/viva-engage-device-usage-report-ww).
 
 ## API availability
 
@@ -81,7 +81,9 @@ The CSV file has the following headers for columns.
 
 ## Examples
 
-### Example 1: getYammerDeviceUsageUserDetail by period
+### Example 1: Get Yammer device usage details by user for a specified period
+
+The following example shows how to get the Yammer device usage details by user for a specified period.
 
 #### Request
 
@@ -113,18 +115,17 @@ Content-Type: application/octet-stream
 Report Refresh Date,User Principal Name,Display Name,User State,State Change Date,Last Activity Date,Used Web,Used Windows Phone,Used Android Phone,Used iPhone,Used iPad,Used Others,Report Period
 ```
 
-### Example 2: getYammerDeviceUsageUserDetail by date
+### Example 2: Get Yammer device usage details by user for a specific date
+
+The following example shows how to get the Yammer device usage details by user for a specific date.
 
 #### Request
 
-If called with the `date` parameter, the report is scoped to usage on the given date.
+If called with the **date** parameter, the report is scoped to usage on the given date.
 
-# [HTTP](#tab/http)
 ```msgraph
-GET https://graph.microsoft.com/v1.0/reports/getYammerDeviceUsageUserDetail(date='2018-03-05')
+GET https://graph.microsoft.com/v1.0/reports/getYammerDeviceUsageUserDetail(date=2018-03-05)
 ```
-
----
 
 #### Response
 

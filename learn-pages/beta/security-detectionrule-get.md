@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-10-07T00:39:00.0000000Z
+updated_at: 2026-12-15T00:42:00.0000000Z
 ---
 
 # Get detectionRule - Microsoft Graph beta
@@ -146,7 +146,17 @@ Content-Type: application/json
       ]
     },
     "incidentConfiguration": {
-      "isExcludedFromIncidentCorrelation": true
+      "isExcludedFromIncidentCorrelation": false,
+      "alertGroupingConfiguration": {
+        "isEnabled": true,
+        "lookbackDuration": "PT5H",
+        "matchingMethod": "selected",
+        "groupByEntities": "machine, user",
+        "groupByAlertFields": "displayName, severity",
+        "groupByCustomFields": [
+          "applicationName"
+        ]
+      }
     }
   }
 }

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-06-19T00:35:00.0000000Z
+updated_at: 2026-12-15T00:42:00.0000000Z
 ---
 
 # reportRoot: getYammerGroupsActivityDetail - Microsoft Graph v1.0
@@ -9,7 +9,7 @@ Namespace: microsoft.graph
 Get details about Yammer groups activity by group.
 
 > 
-> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer groups activity](https://support.office.com/client/Yammer-groups-activity-report-94dd92ec-ea73-43c6-b51f-2a11fd78aa31).
+> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer groups activity](/en-us/microsoft-365/admin/activity-reports/viva-engage-groups-activity-report-ww).
 
 ## API availability
 
@@ -80,7 +80,9 @@ The CSV file has the following headers for columns.
 
 ## Examples
 
-### Example 1: getYammerGroupsActivityDetail by period
+### Example 1: Get Yammer groups activity detail by period
+
+The following example shows how to get the Yammer groups activity detail by period.
 
 #### Request
 
@@ -102,18 +104,17 @@ HTTP/1.1 302 Found
 Location: https://reports.office.com/data/download/JDFKdf2_eJXKS034dbc7e0t__XDe
 ```
 
-### Example 2: getYammerGroupsActivityDetail by date
+### Example 2: Get Yammer groups activity detail by date
+
+The following example shows how to get the Yammer groups activity detail by date.
 
 #### Request
 
 If called with a `date`, the report is scoped to activity on the given date.
 
-# [HTTP](#tab/http)
 ```msgraph
-GET https://graph.microsoft.com/v1.0/reports/getYammerGroupsActivityDetail(date='2018-03-05')
+GET https://graph.microsoft.com/v1.0/reports/getYammerGroupsActivityDetail(date=2018-03-05)
 ```
-
----
 
 #### Response
 
