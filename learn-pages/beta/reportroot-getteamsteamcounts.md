@@ -1,5 +1,5 @@
 ---
-updated_at: 2024-12-10T05:32:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # reportRoot: getTeamsTeamCounts - Microsoft Graph beta
@@ -12,13 +12,11 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 Get the number of teams of a particular type in an instance of Microsoft Teams.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ✅ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

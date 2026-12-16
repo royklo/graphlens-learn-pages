@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-15T00:42:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # Update detectionRule - Microsoft Graph beta
@@ -75,13 +75,74 @@ To update custom alert grouping, specify the complete **detectionAction**/**inci
 
 To change the lookback window, update **schedule**/**lookback** with an ISO 8601 duration that is at least **schedule**/**frequency**. To change event grouping, update **detectionAction**/**alertTemplate**/**eventGroupingKind** with `alertPerEvent` or `singleAlert`. The `singleAlert` setting groups matching events within one scheduled execution, not across executions.
 
+To update entity mappings, supply **detectionAction**/**alertTemplate**/**entityMappings** with the complete configuration that you want to retain. The supplied configuration replaces the stored mappings; mapping objects aren't merged individually. Omitting **entityMappings** leaves the stored mappings unchanged. An empty configuration (`"entityMappings": {}`) clears the mappings. See [entityMappingConfiguration](resources/security-entitymappingconfiguration).
+
 ## Response
 
 If successful, this method returns a `200 OK` response code and a [microsoft.graph.security.detectionRule](resources/security-detectionrule) object in the response body.
 
 ## Examples
 
-### Request
+### Example 1: Replace entity mappings and identify a Teams message by thread ID
+
+The following example updates the rule from [Create a detectionRule](security-rulesroot-post-detectionrules#example-1-create-a-rule-with-dns-registry-key-teams-message-and-ai-agent-mappings). It retains the host mapping and identifies the Teams message by **threadIdColumn** without supplying **teamsMessageSourceIdColumn**. The rule's query already projects `DeviceId` and `ChatThreadId`.
+
+The DNS, registry key, and AI agent mappings aren't included, so they're removed.
+
+#### Request
+
+```http
+PATCH https://graph.microsoft.com/beta/security/rules/detectionRules/entity-investigation
+Content-Type: application/json
+
+{
+  "detectionAction": {
+    "alertTemplate": {
+      "entityMappings": {
+        "hosts": [
+          { "deviceIdColumn": "DeviceId" }
+        ],
+        "teamsMessages": [
+          { "threadIdColumn": "ChatThreadId" }
+        ]
+      }
+    }
+  }
+}
+```
+
+#### Response
+
+The following example shows the response.
+
+> 
+> **Note:** The response object shown here is shortened for readability.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.type": "#microsoft.graph.security.detectionRule",
+  "id": "entity-investigation",
+  "detectionAction": {
+    "alertTemplate": {
+      "entityMappings": {
+        "hosts": [
+          { "deviceIdColumn": "DeviceId" }
+        ],
+        "teamsMessages": [
+          { "threadIdColumn": "ChatThreadId" }
+        ]
+      }
+    }
+  }
+}
+```
+
+### Example 2: Update event grouping, lookback, and incident correlation
+
+#### Request
 
 The following example updates the scheduled-query lookback window and event grouping, and enables custom alert grouping without changing the automatic incident correlation setting.
 
@@ -115,7 +176,7 @@ Content-Type: application/json
 
 ---
 
-### Response
+#### Response
 
 The following example shows the response.
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-10-22T00:39:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # Restore unifiedRoleDefinition - Microsoft Graph beta
@@ -12,13 +12,11 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 Restore a soft-deleted custom [unifiedRoleDefinition](resources/unifiedroledefinition) object to the active role definitions collection for Microsoft Entra directory role management.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

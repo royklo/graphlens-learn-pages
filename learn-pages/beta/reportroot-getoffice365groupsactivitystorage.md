@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-06-19T00:35:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # reportRoot: getOffice365GroupsActivityStorage - Microsoft Graph beta
@@ -15,13 +15,11 @@ Get the total storage used across all group mailboxes and group sites.
 > 
 > **Note:** For details about different report views and names, see [Microsoft 365 reports - Microsoft 365 groups](https://support.office.com/client/Office-365-groups-a27f1a99-3557-4f85-9560-a28e3d822a40).
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ✅ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 
