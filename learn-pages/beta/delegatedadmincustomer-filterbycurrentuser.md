@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-12T00:41:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # delegatedAdminCustomer: filterByCurrentUser - Microsoft Graph beta
@@ -15,6 +15,14 @@ Get the [delegatedAdminCustomer](resources/delegatedadmincustomer) objects that 
 The function includes customers with qualifying active, unexpired GDAP relationships and active access assignments through the user's security-group membership. Each customer appears once, with its existing customer resource **id**, not a user-specific access ID.
 
 Results are eventually consistent discovery, not proof of authorization for a downstream customer operation. Changes to group membership, relationships, or assignments might not be reflected immediately. Results don't provide snapshot consistency or an immediate-revocation guarantee.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

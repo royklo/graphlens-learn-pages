@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-05-06T00:32:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # Delete sharePointGroupMember - Microsoft Graph v1.0
@@ -8,13 +8,11 @@ Namespace: microsoft.graph
 
 Delete a [sharePointGroupMember](resources/sharepointgroupmember) object from a [sharePointGroup](resources/sharepointgroup). The deleted member immediately loses the permissions they inherit from the **sharePointGroup**. It may take several minutes for substrate-related functionality, such as search and Copilot, to reflect the deletion of the **sharePointGroupMember**.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-09-23T00:47:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # accessReviewInstance: batchApplyCustomDataProvidedResourceDecisions - Microsoft Graph v1.0
@@ -18,7 +18,7 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

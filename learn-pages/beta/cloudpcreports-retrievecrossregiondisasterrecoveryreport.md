@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-09-23T00:47:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # cloudPcReports: retrieveCrossRegionDisasterRecoveryReport - Microsoft Graph beta
@@ -54,7 +54,7 @@ The following table shows the parameters that you can use with this action.
 | filter | String | OData `$filter` syntax. The supported filters are: `and`, `or`, `lt`, `le`, `gt`, `ge`, and `eq`. |
 | groupBy | String collection | Specifies how to group the reports. If used, must have the same content as the **select** parameter. |
 | orderBy | String collection | Specifies how to sort the reports. |
-| reportName | cloudPcDisasterRecoveryReportName | Indicates the name of the Cloud PC disaster recovery report. The possible values are: `crossRegionDisasterRecoveryReport`, `disasterRecoveryReport`, `unknownFutureValue`. When **reportName** isn't initialized, `crossRegionDisasterRecoveryReport` is the default value. |
+| reportName | cloudPcDisasterRecoveryReportName | Indicates the report name. The possible values are: `crossRegionDisasterRecoveryReport` (deprecated), `disasterRecoveryReport`, `unknownFutureValue`. If **reportName** is omitted, the default value is `disasterRecoveryReport`. The `crossRegionDisasterRecoveryReport` member is deprecated and will stop returning data on February 16, 2027. Explicit requests using `crossRegionDisasterRecoveryReport` return `400 Bad Request`. |
 | search | String | Specifies a String to search. |
 | select | String collection | OData `$select` syntax. The selected columns of the reports. |
 | skip | Int32 | The number of records to skip. |
@@ -64,9 +64,9 @@ The following table shows the parameters that you can use with this action.
 
 | Member | Description |
 | --- | --- |
-| crossRegionDisasterRecoveryReport | Default. Indicates the report that shows the overview and details of Cloud PCs with cross-region disaster recovery configurations, health check, and status. |
-| disasterRecoveryReport | Indicates the report that shows the disaster recovery status of Cloud PCs with their associated category. |
+| disasterRecoveryReport | Default. Shows the disaster recovery status of Cloud PCs with their associated category. |
 | unknownFutureValue | Evolvable enumeration sentinel value. Don't use. |
+| crossRegionDisasterRecoveryReport (deprecated) | Shows cross-region disaster recovery configuration, health, and status. This enum member is deprecated and will stop returning data on February 16, 2027. Explicit requests using `crossRegionDisasterRecoveryReport` return `400 Bad Request`. Use `disasterRecoveryReport` instead, or omit **reportName** to use its default value. |
 
 ## Response
 
@@ -78,14 +78,13 @@ If successful, this action returns a `200 OK` response code and a Stream in the 
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 ```http
 POST https://graph.microsoft.com/beta/deviceManagement/virtualEndpoint/reports/retrievecrossregiondisasterrecoveryreport
 Content-Type: application/json
 Content-length: 199
 
 {
-  "reportName": "crossRegionDisasterRecoveryReport",
+  "reportName": "disasterRecoveryReport",
   "filter": "DisasterRecoveryStatus eq 'Active outage'",
   "select": [
     "Id",
@@ -107,8 +106,6 @@ Content-length: 199
   "top": 50
 }
 ```
-
----
 
 ### Response
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-26T00:36:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # accessReviewStage: acceptRecommendations - Microsoft Graph beta
@@ -20,7 +20,7 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

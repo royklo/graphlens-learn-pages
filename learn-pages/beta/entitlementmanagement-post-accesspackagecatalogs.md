@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-07-23T10:06:00.0000000Z
+updated_at: 2026-12-17T00:35:00.0000000Z
 ---
 
 # Create accessPackageCatalog - Microsoft Graph beta
@@ -56,6 +56,8 @@ POST /identityGovernance/entitlementManagement/accessPackageCatalogs
 ## Request body
 
 In the request body, supply a JSON representation of an [accessPackageCatalog](resources/accesspackagecatalog) object. Include the **displayname**, **description**, and **isExternallyVisible** properties.
+
+You can optionally include **uniqueName**, a client-provided name that's unique among access package catalogs in the tenant. The value can't be changed after it's set.
 
 ## Response
 

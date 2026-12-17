@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-10-22T00:39:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # List roleDefinitions - Microsoft Graph beta
@@ -12,13 +12,11 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 List custom [unifiedRoleDefinition](resources/unifiedroledefinition) objects that have been soft-deleted from Microsoft Entra directory role management. Built-in role definitions can't be deleted and aren't returned.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

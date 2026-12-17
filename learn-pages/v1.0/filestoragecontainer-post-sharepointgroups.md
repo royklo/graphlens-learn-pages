@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-05-06T00:32:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # Create sharePointGroup - Microsoft Graph v1.0
@@ -8,13 +8,11 @@ Namespace: microsoft.graph
 
 Create a new [sharePointGroup](resources/sharepointgroup) object. The **sharePointGroup** only exists within the scope of the [fileStorageContainer](resources/filestoragecontainer) in which it was created. To add permissions for the **sharePointGroup** on [driveItem](resources/driveitem) objects, you must use the [Create permission on a driveItem](driveitem-post-permissions) API. Up to 10,000 **sharePointGroup** objects can be created per **fileStorageContainer**. For more information on service limits, see [SharePoint online limits](/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits#sharepoint-groups).
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

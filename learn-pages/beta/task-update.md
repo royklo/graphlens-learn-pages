@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-17T00:48:00.0000000Z
+updated_at: 2026-12-17T00:35:00.0000000Z
 ---
 
 # Update task - Microsoft Graph beta
@@ -57,6 +57,7 @@ The following table specifies the properties that can be updated.
 | displayName | String | Title of the task. |
 | bucketId | String | ID of the bucket that the task belongs to. |
 | goalIds | String collection | IDs of the goals that the task is associated with. |
+| isFeatured | Boolean | Indicates whether the task is featured. Set to `true` to feature the task or `false` to unfeature it. If you omit **isFeatured**, the existing featured state of the task remains unchanged. To unfeature a task, explicitly send `"isFeatured": false`. Existing authorization requirements and ETag concurrency checks for the task apply. |
 | status | plannerTaskStatus | Indicates progress on the task. The possible values are: `notStarted`, `inProgress`, `completed`, `blocked`, `unknownFutureValue`. |
 | priority | Int32 | Priority of the task. Supported values range from 0 (urgent) to 10 (low). |
 | percentComplete | Int32 | Percentage of the task's completion, ranging from 0 to 100. |
@@ -93,7 +94,8 @@ Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.task",
-  "percentComplete": 25
+  "percentComplete": 25,
+  "isFeatured": false
 }
 ```
 
@@ -112,6 +114,7 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.task",
   "id": "86d64a5b-109d-39c9-dd43-d7fffb6a1670",
   "displayName": "Product launch",
+  "isFeatured": false,
   "planId": "b3d9f9a2-3e14-4a4b-9b2b-6b6d9e6a2f31",
   "bucketId": "9c9c7a3d-5b7f-45e9-9df9-9f8b0f7edc9a"
 }

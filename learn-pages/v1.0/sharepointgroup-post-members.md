@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-05-06T00:32:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # Create sharePointGroupMember - Microsoft Graph v1.0
@@ -8,13 +8,11 @@ Namespace: microsoft.graph
 
 Create a new [sharePointGroupMember](resources/sharepointgroupmember) object within a [sharePointGroup](resources/sharepointgroup). A **sharePointGroup** can have up to 5,000 users. For more information on service limits, see [SharePoint online limits](/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits#sharepoint-groups). Users and Microsoft 365 groups are supported as viable identities for **sharePointGroupMember**. The newly created **sharePointGroupMember** immediately inherits [driveItem](resources/driveitem) permissions that have been granted to the **sharePointGroup**. It may take several minutes for substrate-related functionality, such as search and Copilot, to reflect the addition of the new **sharePointGroupMember**.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-05-06T00:32:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # Update sharePointGroup - Microsoft Graph v1.0
@@ -8,13 +8,11 @@ Namespace: microsoft.graph
 
 Update the properties of a [sharePointGroup](resources/sharepointgroup) object.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

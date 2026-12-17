@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-06-19T00:35:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # onlineMeeting: createOrGet - Microsoft Graph v1.0
@@ -11,13 +11,11 @@ Create an [onlineMeeting](resources/onlinemeeting) object with a custom specifie
 > 
 > **Note**: The meeting doesn't show on the user's calendar.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ✅ | ✅ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

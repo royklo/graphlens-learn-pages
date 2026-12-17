@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-09-10T00:10:00.0000000Z
+updated_at: 2026-12-17T00:35:00.0000000Z
 ---
 
 # Get appManagementPolicy - Microsoft Graph beta
@@ -56,14 +56,12 @@ If successful, this method returns a `200 OK` response code and a single [appMan
 
 ### Request
 
-The following example shows a request. From the response, the app management policy defines the following restrictions for application and service principal objects:
-
-- Blocks creating of new passwords after 2019-10-19 at 10:37 AM UTC time.
-- Limits password secrets for apps created after 2019-10-19 at 10:37 AM UTC time to less than 4 days, 12 hours, 30 minutes and 5 seconds.
+The following example shows a request.
 
 # [HTTP](#tab/http)
 ```msgraph
 GET https://graph.microsoft.com/beta/policies/appManagementPolicies/{id}
+Prefer: include-unknown-enum-members
 ```
 
 ---
@@ -129,6 +127,29 @@ Content-type: application/json
                      "restrictForAppsCreatedAfterDateTime": "2024-01-01T10:37:00Z",
                      "excludeAppsReceivingV2Tokens": true,
                      "excludeSaml": true
+                  }
+               }
+            },
+            "servicePrincipalRestrictions": {
+               "credentials": {
+                  "credentialAddition": {
+                     "state": "audit",
+                     "isStateSetByMicrosoft": false,
+                     "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                     "excludePasswordCredentials": true,
+                     "excludeKeyCredentials": false,
+                     "excludeSaml": true,
+                     "excludeActors": {
+                        "customSecurityAttributes": []
+                     }
+                  },
+                  "foreignServicePrincipalCredentialAddition": {
+                     "state": "enabled",
+                     "isStateSetByMicrosoft": false,
+                     "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                     "excludeActors": {
+                        "customSecurityAttributes": []
+                     }
                   }
                }
             }

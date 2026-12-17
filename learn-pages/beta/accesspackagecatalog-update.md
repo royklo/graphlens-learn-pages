@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-07-23T10:06:00.0000000Z
+updated_at: 2026-12-17T00:35:00.0000000Z
 ---
 
 # Update accessPackageCatalog - Microsoft Graph beta
@@ -57,12 +57,13 @@ PATCH /identityGovernance/entitlementManagement/accessPackageCatalogs/{accessPac
 
 In the request body, supply a JSON representation of the [accessPackageCatalog](resources/accesspackagecatalog) object.
 
-The following table shows the properties that are required when you update the [accessPackageCatalog](resources/accesspackagecatalog).
+The following table shows the properties that can be supplied when you update the [accessPackageCatalog](resources/accesspackagecatalog).
 
 | Property | Type | Description |
 | --- | --- | --- |
-| displayName | String | The access package catalog name. |
 | description | String | The description of the access package catalog. |
+| displayName | String | The access package catalog name. |
+| uniqueName | String | A client-provided name that's unique among access package catalogs in the tenant. Can be set only if it hasn't already been set on this catalog. An existing value can't be changed. |
 
 ## Response
 

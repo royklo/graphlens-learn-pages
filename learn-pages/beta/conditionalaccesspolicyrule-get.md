@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-10-30T00:40:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # Get conditionalAccessPolicyRule - Microsoft Graph beta
@@ -11,6 +11,14 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Retrieve the properties and relationships of a [conditionalAccessPolicyRule](resources/conditionalaccesspolicyrule) object.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

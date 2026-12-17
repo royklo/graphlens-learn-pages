@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-17T00:35:00.0000000Z
 ---
 
 # resourcePolicyRoot: evaluatePolicy - Microsoft Graph beta
@@ -35,6 +35,10 @@ Choose the permission or permissions marked as least privileged for this API. Us
 Important
 
 For delegated access using work or school accounts, the signed-in user must be assigned a supported [Microsoft Entra role](/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json) or a custom role that grants the permissions required for this operation. *Resource Policy Evaluator* is the least privileged role supported for this operation.
+
+Note
+
+If the policy uses `fetchAsPolicy()` to read live Microsoft Graph data, the calling app also needs the `ResourcePolicyDefinition.ReadWrite.All` permission. For delegated access, the signed-in user also needs the [*Resource Policy Administrator*](/en-us/entra/identity/role-based-access-control/permissions-reference#resource-policy-administrator) or [*Global Administrator*](/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) role. Live reads use the permissions of the configured [customer-owned application](resources/privilegedreadsetting), so a policy might expose data that the caller can't otherwise read. To use simulated responses instead, supply a **fetchResponses** collection.
 
 ## HTTP request
 

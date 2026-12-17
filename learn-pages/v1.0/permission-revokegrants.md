@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-10-22T00:39:00.0000000Z
+updated_at: 2026-12-16T00:49:00.0000000Z
 ---
 
 # permission: revokeGrants - Microsoft Graph v1.0
@@ -14,13 +14,11 @@ Note
 
 This action is only supported on sharing links that are scoped to specific users.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 
