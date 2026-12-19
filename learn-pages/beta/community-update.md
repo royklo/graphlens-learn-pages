@@ -1,5 +1,5 @@
 ---
-updated_at: 2025-09-24T01:05:00.0000000Z
+updated_at: 2026-12-19T00:36:00.0000000Z
 ---
 
 # Update community - Microsoft Graph beta
@@ -52,7 +52,7 @@ The following table specifies the properties that can be updated.
 | Property | Type | Description |
 | --- | --- | --- |
 | description | String | The description of the community. Maximum length is 1024 characters. |
-| displayName | String | The name of the community. Maximum length is 255 characters. |
+| displayName | String | The name of the community. Maximum length is 255 characters. For more information about community naming requirements, see [Viva Engage and Microsoft 365 Groups](/en-us/viva/engage/engage-microsoft-365-groups#community-naming-requirements-and-microsoft-365-groups). |
 | privacy | [communityPrivacy](resources/community#communityprivacy-values) | Defines the privacy level of the community. The possible values are: `public`, `private`, `unknownFutureValue`. |
 
 ## Response

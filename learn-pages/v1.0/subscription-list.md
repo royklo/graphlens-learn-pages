@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-11T00:38:00.0000000Z
+updated_at: 2026-12-19T00:36:00.0000000Z
 ---
 
 # List subscriptions - Microsoft Graph v1.0
@@ -22,6 +22,8 @@ This API supports the following permission scopes; to learn more, including how 
 
 | Supported resource | Delegated (work or school account) | Delegated (personal Microsoft account) | Application |
 | --- | --- | --- | --- |
+| [aiInsights](/en-us/microsoft-365/copilot/extensibility/api/ai-services/meeting-insights/resources/callaiinsight)`/copilot/users/{userId}/onlineMeetings/getAllAiInsights` Copilot AI insights from meetings that a particular user is part of. | OnlineMeetingAiInsight.Read.All | Not supported. | OnlineMeetingAiInsight.Read.All |
+| [aiInsights](/en-us/microsoft-365/copilot/extensibility/api/ai-services/meeting-insights/resources/callaiinsight)`/copilot/users/{userId}/onlineMeetings/{onlineMeetingId}/aiInsights` Copilot AI insights for a particular meeting. | OnlineMeetingAiInsight.Read.All | Not supported. | OnlineMeetingAiInsight.Read.All |
 | [aiInteraction](/en-us/microsoft-365-copilot/extensibility/api/ai-services/interaction-export/resources/aiinteraction)`copilot/users/{userId}/interactionHistory/getAllEnterpriseInteractions` Copilot AI interactions that a particular user is part of. | AiEnterpriseInteraction.Read | Not supported. | AiEnterpriseInteraction.Read.All, AiEnterpriseInteraction.Read.User |
 | [aiInteraction](/en-us/microsoft-365-copilot/extensibility/api/ai-services/interaction-export/resources/aiinteraction)`copilot/interactionHistory/getAllEnterpriseInteractions` Copilot AI interactions in an organization. | Not supported. | Not supported. | AiEnterpriseInteraction.Read.All |
 | [callRecord](resources/callrecords-callrecord) (/communications/callRecords) | Not supported | Not supported | CallRecords.Read.All |
@@ -75,6 +77,12 @@ This API supports the following permission scopes; to learn more, including how 
 > **Note**: Permissions marked with \* use [resource-specific consent](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent).
 
 Response results are based on the context of the calling app. The following sections describe the common scenarios.
+
+### aiInsights
+
+Subscriptions on Copilot AI insights require a valid Copilot license that includes the following Copilot service plan:
+
+- **Microsoft 365 Copilot Chat**: 3f30311c-6b1e-48a4-ab79-725b469da960
 
 ### Basic scenarios
 
