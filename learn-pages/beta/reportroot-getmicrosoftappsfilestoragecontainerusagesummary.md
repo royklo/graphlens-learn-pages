@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-26T00:36:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # reportRoot: getMicrosoftAppsFileStorageContainerUsageSummary - Microsoft Graph beta
@@ -12,13 +12,11 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 Get storage usage data for SharePoint Embedded file storage containers in a tenant. The response follows a hierarchical structure: Tenant &gt; Geo &gt; App. Use `$expand` to include nested levels. This method is available in the global service only.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-19T00:36:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # reportRoot: getClipchampActivityUserCounts - Microsoft Graph beta
@@ -13,6 +13,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Get distinct active-user counts for Clipchamp Editor, Player, and either offering from the [reportRoot](resources/reportroot) resource for a selected reporting period.
 
 A user active in both offerings is counted once in **totalActiveUsers**. The total is the union of active users, not the sum of **editorActiveUsers** and **playerActiveUsers**, or the sum of daily counts.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

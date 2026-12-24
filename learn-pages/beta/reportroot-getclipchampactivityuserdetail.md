@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-19T00:36:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # reportRoot: getClipchampActivityUserDetail - Microsoft Graph beta
@@ -13,6 +13,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Get user-level Clipchamp activity from the [reportRoot](resources/reportroot) resource, including active days and last activity dates for the Editor and Player offerings for a selected period.
 
 A user active in both offerings has a separate activity entry for each offering. User principal names and display names are concealed when report settings for the tenant require it. Report data is scoped to the authenticated tenant.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

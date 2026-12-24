@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-17T00:35:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # resourcePolicyRoot: evaluatePolicy - Microsoft Graph beta
@@ -76,6 +76,8 @@ If successful, this action returns `200 OK` and a [policiesEvaluationResult](res
 
 ## Examples
 
+The responses are shortened to show the evaluation outcome.
+
 ### Example 1: Evaluate a compliant request
 
 #### Request
@@ -85,7 +87,7 @@ POST https://graph.microsoft.com/beta/admin/resourcePolicy/evaluatePolicy
 Content-Type: application/json
 
 {
-  "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n",
+  "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n",
   "resourceUri": "/beta/applications",
   "httpMethod": "post",
   "resourceBody": {
@@ -125,7 +127,7 @@ POST https://graph.microsoft.com/beta/admin/resourcePolicy/evaluatePolicy
 Content-Type: application/json
 
 {
-  "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n",
+  "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n",
   "resourceUri": "/beta/applications",
   "httpMethod": "post",
   "resourceBody": {
@@ -148,7 +150,7 @@ Content-Type: application/json
   "httpMethod": "post",
   "appliedPoliciesEffects": "deny",
   "isBlocked": false,
-  "message": "Resource is non-compliant with policies: PolicyEvaluation.",
+  "message": "Resource is non-compliant with policies: require_application_name.",
   "normalizedRequestInput": null,
   "details": [
     {
@@ -156,7 +158,6 @@ Content-Type: application/json
       "assignmentUniqueName": "PolicyEvaluation",
       "assignedPolicyDisplayName": "Require an application name",
       "appliedPolicyEffects": "deny",
-      "enforcementMode": null,
       "reasons": [
         "A display name is required."
       ],
@@ -213,7 +214,7 @@ Content-Type: application/json
   "httpMethod": "patch",
   "appliedPoliciesEffects": "deny",
   "isBlocked": true,
-  "message": "Resource is non-compliant with policies: PolicyEvaluation.",
+  "message": "Resource is non-compliant with policies: require_application_owner.",
   "normalizedRequestInput": null,
   "details": [
     {
@@ -221,7 +222,6 @@ Content-Type: application/json
       "assignmentUniqueName": "PolicyEvaluation",
       "assignedPolicyDisplayName": "Require an application owner",
       "appliedPolicyEffects": "deny",
-      "enforcementMode": "enforce",
       "reasons": [
         "The application must have at least one owner."
       ],

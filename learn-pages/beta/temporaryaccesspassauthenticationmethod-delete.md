@@ -26,9 +26,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | UserAuthenticationMethod.ReadWrite | UserAuthMethod-TAP.ReadWrite, UserAuthMethod-TAP.ReadWrite.All, UserAuthenticationMethod.ReadWrite.All |
+| Delegated (work or school account) | UserAuthMethod-TAP.ReadWrite | UserAuthMethod-TAP.ReadWrite.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-TAP.ReadWrite.All |
+| Application | UserAuthMethod-TAP.ReadWrite.All | UserAuthenticationMethod.ReadWrite.All |
 
 Important
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-19T00:35:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # fileStorageContainer: transferPrincipalOwnership - Microsoft Graph beta
@@ -14,13 +14,11 @@ Transfer the principal ownership of a user-owned [fileStorageContainer](resource
 
 This action is restricted to enterprise (non-MSA) tenants and user-owned containers only. The caller must be a tenant administrator with either the Global Administrator or SharePoint Embedded Administrator role.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-04-15T04:41:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # fileStorageContainer: unarchive - Microsoft Graph beta
@@ -14,13 +14,11 @@ Unarchive an archived [fileStorageContainer](resources/filestoragecontainer).
 
 This action updates the [archivalDetails](resources/sitearchivaldetails).
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

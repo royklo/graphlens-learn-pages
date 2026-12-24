@@ -30,7 +30,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | Not supported. | Not supported. |
+| Delegated (work or school account) | TeamworkTag.ReadWrite | Not available. |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
 | Application | TeamworkTag.ReadWrite.All | Not available. |
 

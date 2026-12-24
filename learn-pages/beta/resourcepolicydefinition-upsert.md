@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Upsert resourcePolicyDefinition - Microsoft Graph beta
@@ -68,6 +68,8 @@ For `Content-Type: text/plain`, supply the unescaped Rego policy as the entire r
 
 For either format, the unique name in the request URL must match the unique name in the Rego package. If the JSON body also specifies **uniqueName**, it must match as well. The package name supplies the version, such as `package graph.require_application_name["1.0.0"]`; applicability comes from `__metadata__.selector`. For details, see [resourcePolicyDefinition](resources/resourcepolicydefinition).
 
+When updating an existing definition, the [update versioning rules](resourcepolicydefinition-update) apply, including the major-version increase for **paramsSchema** changes and the restriction on changing the selected resource type. The initial `1.0.0` version requirement for [POST creation](resourcepolicydefinition-create) doesn't apply when this upsert operation creates a missing definition.
+
 ## Response
 
 If the object is created, this method returns `201 Created` and a [resourcePolicyDefinition](resources/resourcepolicydefinition) object. If the object is updated, it returns `204 No Content` with no response body.
@@ -85,7 +87,7 @@ Prefer: create-if-missing
 
 {
   "rule": {
-    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
+    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
   }
 }
 ```
@@ -109,11 +111,11 @@ Content-Type: application/json
   "deletedDateTime": null,
   "rule": {
     "appliesTo": {
-      "operations": "create,updateOrUpsert",
+      "operations": "create",
       "resourceName": "microsoft.graph.application",
       "includeDerivedTypes": true
     },
-    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
+    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
   },
   "paramsSchema": null
 }
@@ -130,7 +132,7 @@ Prefer: create-if-missing
 
 {
   "rule": {
-    "policy": "package graph.require_application_name[\"1.1.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
+    "policy": "package graph.require_application_name[\"1.1.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
   }
 }
 ```
@@ -160,7 +162,7 @@ __metadata__ := {
   "category": "identityAndTenant",
   "selector": {
     "resourceName": "microsoft.graph.application",
-    "operations": ["create", "updateOrUpsert"]
+    "operations": ["create"]
   }
 }
 

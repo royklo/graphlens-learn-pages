@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Get resourcePolicyDefinitionVersion - Microsoft Graph beta
@@ -43,6 +43,10 @@ GET /admin/resourcePolicy/definitions/{resourcePolicyDefinition-uniqueName}/prev
 GET /admin/resourcePolicy/builtInDefinitions/{resourcePolicyDefinition-uniqueName}/previousVersions/{resourcePolicyDefinitionVersion-version}
 ```
 
+## Optional query parameters
+
+This method doesn't support `$select`.
+
 ## Request headers
 
 | Name | Description |
@@ -79,7 +83,7 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.resourcePolicyDefinitionVersion",
   "version": "1.0.0",
   "lastModifiedDateTime": "2026-10-22T12:00:00Z",
-  "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n",
+  "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n",
   "paramsSchema": null
 }
 ```
@@ -107,7 +111,7 @@ __metadata__ := {
   "category": "identityAndTenant",
   "selector": {
     "resourceName": "microsoft.graph.application",
-    "operations": ["create", "updateOrUpsert"]
+    "operations": ["create"]
   }
 }
 

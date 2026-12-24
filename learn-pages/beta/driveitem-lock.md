@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-26T00:36:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # driveItem: lock - Microsoft Graph beta
@@ -20,13 +20,11 @@ A single endpoint handles both initial acquisition and refresh. The server deter
 
 Only exclusive locks are currently supported.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

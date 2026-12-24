@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-17T00:35:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # teamJoinRequest: reject - Microsoft Graph beta
@@ -13,6 +13,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Reject up to 20 pending [requests](resources/teamjoinrequest) to join a [team](resources/team). Each join request is removed, and the requester isn't added. Only team owners can call this API.
 
 This action returns one [teamJoinRequestActionResult](resources/teamjoinrequestactionresult) for each join request ID. The operation succeeds or fails independently for each join request.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

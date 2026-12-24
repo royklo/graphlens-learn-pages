@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-24T00:41:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Update installedContentItem - Microsoft Graph beta
@@ -13,6 +13,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Install a single [contentItem](resources/security-contentmanagement-contentitem) from a package into the calling tenant or update an existing [installedContentItem](resources/security-contentmanagement-installedcontentitem) under its parent [installedPackage](resources/security-contentmanagement-installedpackage).
 
 This operation uses caller-keyed upsert semantics: if the content item identified by `({packageId}, {contentId})` isn't yet installed in the tenant, the service creates the installation and returns `200 OK`; if the content item is already installed, the service updates it and returns `200 OK`. Conditional write headers (`ETag` and `If-Match`) aren't supported.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

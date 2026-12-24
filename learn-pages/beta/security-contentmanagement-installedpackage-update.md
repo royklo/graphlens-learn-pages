@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-24T00:41:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Update installedPackage - Microsoft Graph beta
@@ -13,6 +13,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Install a catalog [contentPackage](resources/security-contentmanagement-contentpackage) into the calling tenant or update an existing [installedPackage](resources/security-contentmanagement-installedpackage) to a target version.
 
 This operation uses caller-keyed upsert semantics: if the package identified by `{packageId}` isn't yet installed in the tenant, the service creates the installation and returns `200 OK`; if the package is already installed, the service updates it and returns `200 OK`. Conditional write headers (`ETag` and `If-Match`) aren't supported.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

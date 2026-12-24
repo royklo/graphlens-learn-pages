@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-19T00:36:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # reportRoot: getClipchampActivityUserCountsTrend - Microsoft Graph beta
@@ -13,6 +13,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Get daily distinct active-user counts for Clipchamp Editor, Player, and either offering from the [reportRoot](resources/reportroot) resource within a selected reporting period.
 
 Each entry describes activity on one UTC day, not a rolling period count. A user active in both offerings on a day is counted once in **totalActiveUsers** for that day. If you add the daily counts, you don't get the distinct-user total for the reporting period.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

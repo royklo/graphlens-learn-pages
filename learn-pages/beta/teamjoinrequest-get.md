@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-17T00:35:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Get teamJoinRequest - Microsoft Graph beta
@@ -12,13 +12,21 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 Get a pending [join request](resources/teamjoinrequest) for a [team](resources/team). Only team owners can call this API.
 
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | TeamMember.Read.All | TeamMember.ReadWrite.All |
+| Delegated (work or school account) | TeamMember.ReadWriteNonOwnerRole.All | TeamMember.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
 | Application | Not supported. | Not supported. |
 

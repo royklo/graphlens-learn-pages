@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-09-15T04:58:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # fileStorageContainer: getByUser - Microsoft Graph beta
@@ -16,13 +16,11 @@ Important
 
 - Only supported for delegated admin requests. Requests made without a user context (app-only authentication) or in a non-admin context aren't currently supported.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

@@ -24,9 +24,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | UserAuthenticationMethod.ReadWrite | UserAuthMethod-PlatformCred.ReadWrite, UserAuthMethod-PlatformCred.ReadWrite.All, UserAuthenticationMethod.ReadWrite.All |
+| Delegated (work or school account) | UserAuthMethod-PlatformCred.ReadWrite | UserAuthMethod-PlatformCred.ReadWrite.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-PlatformCred.ReadWrite.All |
+| Application | UserAuthMethod-PlatformCred.ReadWrite.All | UserAuthenticationMethod.ReadWrite.All |
 
 Important
 

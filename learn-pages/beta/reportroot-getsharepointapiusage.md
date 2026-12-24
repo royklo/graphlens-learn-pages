@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-21T00:41:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # reportRoot: getSharePointApiUsage - Microsoft Graph beta
@@ -24,13 +24,11 @@ Each report type must be enabled (onboarded) for the tenant before its data is a
 
 [!NOTE] CSV column headers use PascalCase (for example, `BilledStandardRequestCount`), and JSON properties use camelCase (for example, `billedStandardRequestCount`) to maintain consistency with other Microsoft Graph reporting APIs.
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

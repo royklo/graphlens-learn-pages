@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-24T00:41:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # List installedPackageContents - Microsoft Graph beta
@@ -11,6 +11,14 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 List [installedContentItem](resources/security-contentmanagement-installedcontentitem) resources across all installed packages in the calling tenant. This flat, query-only collection enables cross-package inventory queries; to read, update, or delete an individual installed content item, use the package-scoped route `/security/contentManagement/installedPackages/{packageId}/contents/{contentId}`.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

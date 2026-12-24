@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # resourcePolicyRoot: evaluateAssignedPolicies - Microsoft Graph beta
@@ -13,6 +13,8 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Evaluate the applicable assigned policies for a supplied API request using [resourcePolicyRoot](resources/resourcepolicyroot).
 
 This action doesn't perform the simulated API request. The reported effect and whether the request would be blocked are returned separately. Policy loading or evaluation errors can appear in the **errorDetails** property of entries in the **details** collection even when **isResultDetailed** is false.
+
+To supply simulated fetch responses, use [Evaluate policy](resourcepolicyroot-evaluatepolicy). This action doesn't support the **fetchResponses** parameter.
 
 ## API availability
 
@@ -68,7 +70,7 @@ If successful, this action returns `200 OK` and a [policiesEvaluationResult](res
 
 ## Examples
 
-These examples assume that the tenant has the following enabled assignments at scope `/`. Both policies apply to application creation and update operations.
+These examples assume that the tenant has the following enabled assignments at scope `/`. The name policy applies only to application creation. The audience policy applies to application creation and update operations. The responses are shortened to show the evaluation outcome.
 
 | Assignment unique name | Definition unique name | Policy requirement | Enforcement mode |
 | --- | --- | --- | --- |
@@ -117,7 +119,6 @@ Content-Type: application/json
       "assignmentUniqueName": "tenant_application_baseline",
       "assignedPolicyDisplayName": "Require an application name",
       "appliedPolicyEffects": "compliant",
-      "enforcementMode": "doNotEnforce",
       "reasons": null,
       "errorDetails": null
     },
@@ -126,7 +127,6 @@ Content-Type: application/json
       "assignmentUniqueName": "tenant_application_audience",
       "assignedPolicyDisplayName": "Require a single-tenant application",
       "appliedPolicyEffects": "deny",
-      "enforcementMode": "enforce",
       "reasons": [
         "Applications must use the AzureADMyOrg sign-in audience."
       ],
@@ -138,7 +138,7 @@ Content-Type: application/json
 
 ### Example 2: Inspect the normalized request input
 
-Set **includeNormalizedRequestInput** to `true` to inspect the input supplied to the policy engine. This example evaluates an application update that satisfies both assigned policies. The normalized input contains the API version, the caller's authentication context, the URI segments and resource keys, and the supplied resource body. The authentication context values reflect the caller of the evaluation API.
+Set **includeNormalizedRequestInput** to `true` to inspect the input supplied to the policy engine. This example evaluates an application update that satisfies the audience policy. The name policy doesn't apply to updates. The normalized input contains the API version, the caller's authentication context, the URI segments and resource keys, and the supplied resource body. The authentication context values reflect the caller of the evaluation API.
 
 #### Request
 
@@ -202,19 +202,9 @@ Content-Type: application/json
   "details": [
     {
       "@odata.type": "#microsoft.graph.policiesEvaluationDetail",
-      "assignmentUniqueName": "tenant_application_baseline",
-      "assignedPolicyDisplayName": "Require an application name",
-      "appliedPolicyEffects": "compliant",
-      "enforcementMode": "doNotEnforce",
-      "reasons": null,
-      "errorDetails": null
-    },
-    {
-      "@odata.type": "#microsoft.graph.policiesEvaluationDetail",
       "assignmentUniqueName": "tenant_application_audience",
       "assignedPolicyDisplayName": "Require a single-tenant application",
       "appliedPolicyEffects": "compliant",
-      "enforcementMode": "enforce",
       "reasons": null,
       "errorDetails": null
     }

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-15T00:42:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Update huntingSavedFunction - Microsoft Graph beta

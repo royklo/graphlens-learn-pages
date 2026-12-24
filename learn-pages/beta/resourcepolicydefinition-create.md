@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Create resourcePolicyDefinition - Microsoft Graph beta
@@ -64,7 +64,7 @@ For `Content-Type: application/json`, supply the following properties. JSON-esca
 
 For `Content-Type: text/plain`, supply the unescaped Rego policy as the entire body. The service derives **uniqueName** from the Rego package name.
 
-Both formats use the package format `graph.<uniqueName>["<semantic-version>"]`, such as `package graph.require_application_name["1.0.0"]`. The version comes from the package name, and applicability comes from `__metadata__.selector`. For details, see [resourcePolicyDefinition](resources/resourcepolicydefinition).
+Both formats use the package format `graph.<uniqueName>["<semantic-version>"]`, such as `package graph.require_application_name["1.0.0"]`. The initial version must be `1.0.0` when you create a definition with this POST method. The version comes from the package name, and applicability comes from `__metadata__.selector`. For details, see [resourcePolicyDefinition](resources/resourcepolicydefinition).
 
 ## Response
 
@@ -85,7 +85,7 @@ Content-Type: application/json
 {
   "uniqueName": "require_application_name",
   "rule": {
-    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
+    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
   }
 }
 ```
@@ -109,11 +109,11 @@ Content-Type: application/json
   "deletedDateTime": null,
   "rule": {
     "appliesTo": {
-      "operations": "create,updateOrUpsert",
+      "operations": "create",
       "resourceName": "microsoft.graph.application",
       "includeDerivedTypes": true
     },
-    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
+    "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
   },
   "paramsSchema": null
 }
@@ -137,7 +137,7 @@ __metadata__ := {
   "category": "identityAndTenant",
   "selector": {
     "resourceName": "microsoft.graph.application",
-    "operations": ["create", "updateOrUpsert"]
+    "operations": ["create"]
   }
 }
 

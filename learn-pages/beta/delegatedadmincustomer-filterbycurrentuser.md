@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-16T00:49:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # delegatedAdminCustomer: filterByCurrentUser - Microsoft Graph beta

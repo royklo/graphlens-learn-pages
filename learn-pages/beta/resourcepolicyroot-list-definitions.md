@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-03T00:49:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # List resourcePolicyDefinition objects - Microsoft Graph beta
@@ -43,6 +43,8 @@ GET /admin/resourcePolicy/definitions
 ## Optional query parameters
 
 For a policy definition, this method supports `$filter` on **category** and **rule/appliesTo/resourceName** (`eq`), and on **createdDateTime** and **lastModifiedDateTime** (`le`, `gt`). It supports `$expand` on **assignments** and **previousVersions**. For general information, see [OData query parameters](/en-us/graph/query-parameters).
+
+Expanding **assignments** also requires permission to read policy assignments. The least privileged combination is `ResourcePolicyDefinition.Read.All` and `ResourcePolicyAssignment.Read.All`.
 
 ## Request headers
 
@@ -88,11 +90,11 @@ Content-Type: application/json
       "deletedDateTime": null,
       "rule": {
         "appliesTo": {
-          "operations": "create,updateOrUpsert",
+          "operations": "create",
           "resourceName": "microsoft.graph.application",
           "includeDerivedTypes": true
         },
-        "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
+        "policy": "package graph.require_application_name[\"1.0.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
       },
       "paramsSchema": null
     }

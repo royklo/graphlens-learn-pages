@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-08-26T00:36:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # driveItem: releaseLock - Microsoft Graph beta
@@ -18,13 +18,11 @@ This API applies only to **driveItems** that represent files. Folders or other n
 
 Only the user who currently holds the lock can release it. The server identifies the lock from the file's current state (no lock identifier is required from the caller).
 
-## API availability
-
 This API is available in the following [national cloud deployments](/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

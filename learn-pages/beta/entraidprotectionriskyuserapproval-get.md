@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-03-21T00:39:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # Get entraIdProtectionRiskyUserApproval - Microsoft Graph beta
@@ -22,11 +22,11 @@ This API is available in the following [national cloud deployments](/en-us/graph
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/en-us/graph/permissions-reference).
 
-| Permission type | Least privileged permission | Higher privileged permissions |
+| Permission type | Least privileged permissions | Higher privileged permissions |
 | --- | --- | --- |
-| Delegated (work or school account) | Not supported. | Not supported. |
+| Delegated (work or school account) | EntitlementManagement.Read.All | EntitlementManagement.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | Not supported. | Not supported. |
+| Application | EntitlementManagement.Read.All | EntitlementManagement.ReadWrite.All |
 
 Important
 
