@@ -28,7 +28,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | --- | --- | --- |
 | Delegated (work or school account) | UserAuthMethod-Email.ReadWrite | UserAuthMethod-Email.ReadWrite.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All |
 | Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-Email.ReadWrite.All |
+| Application | UserAuthMethod-Email.ReadWrite.All | UserAuthenticationMethod.ReadWrite.All |
 
 Important
 

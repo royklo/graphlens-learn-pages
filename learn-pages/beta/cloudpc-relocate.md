@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-17T00:35:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # cloudPC: relocate - Microsoft Graph beta
@@ -26,6 +26,14 @@ The **relocate** action moves a Cloud PC without reprovisioning it. The followin
 - Restore points from the previous region or Azure network connection (ANC) are deleted after the relocation and are no longer accessible.
 - You can't change the **domainJoinType** of the Cloud PC.
 - The action doesn't update the provisioning policy. Consequently, a later policy-based action, such as reprovisioning, can return the Cloud PC to the region and network defined by the provisioning policy.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

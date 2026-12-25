@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-17T00:35:00.0000000Z
+updated_at: 2026-12-24T00:43:00.0000000Z
 ---
 
 # channelJoinRequest: approve - Microsoft Graph beta
@@ -13,6 +13,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Approve up to 20 pending [requests](resources/channeljoinrequest) to join a shared [channel](resources/channel). Each requester is added to the channel as a member, and the join request is removed. Only channel owners can call this API.
 
 This action returns one [channelJoinRequestActionResult](resources/channeljoinrequestactionresult) for each join request ID. The operation succeeds or fails independently for each join request.
+
+## API availability
+
+This API is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 (DOD) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 
